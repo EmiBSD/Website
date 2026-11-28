@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-11-28T20:25:00-03:00",
+  "repo": "Kernel",
+  "title": "A fault in a function called from the debugger now returns to its prompt, as in OpenBSD, instead of crashing the kernel; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-11-28T19:20:00-03:00",
   "repo": "Kernel",
   "title": "The virtio memory balloon is in the safe kernel, with a bug of OpenBSD's driver fixed; all tests green",

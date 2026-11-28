@@ -1,5 +1,5 @@
 {
-  "commit": "5df2b9bf",
+  "commit": "23d6e1eb",
   "date": "2026-11-28",
   "at": "N6 (the network stack) met on 2026-11-26; N7 (devices) under way, with arm64's interrupts, firmware, timer, device tree, shutdown and the virtio core already in the safe kernel",
   "crates": [
@@ -24,7 +24,7 @@
     {
       "name": "hal",
       "files": 132,
-      "unsafe": 247,
+      "unsafe": 249,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -37,7 +37,7 @@
       "name": "bsd",
       "label": "the LandingZone tree",
       "files": 835,
-      "unsafe": 6636,
+      "unsafe": 6634,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
