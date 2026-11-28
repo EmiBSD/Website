@@ -1,5 +1,5 @@
 {
-  "commit": "0de5ddff",
+  "commit": "5df2b9bf",
   "date": "2026-11-28",
   "at": "N6 (the network stack) met on 2026-11-26; N7 (devices) under way, with arm64's interrupts, firmware, timer, device tree, shutdown and the virtio core already in the safe kernel",
   "crates": [
@@ -37,7 +37,7 @@
       "name": "bsd",
       "label": "the LandingZone tree",
       "files": 835,
-      "unsafe": 6645,
+      "unsafe": 6636,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -168,12 +168,12 @@
       {
         "slice": "N7.2c",
         "what": "The cpu driver: ID registers and starting the secondary CPUs",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N7.3a",
-        "what": "virtio, the bus QEMU's devices sit on: the core and viornd (done), viomb (next)",
-        "state": "in progress"
+        "what": "virtio, the bus QEMU's devices sit on: the core, viornd and viomb",
+        "state": "done"
       },
       {
         "slice": "N7.3b",
