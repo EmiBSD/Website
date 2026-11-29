@@ -1,11 +1,11 @@
 {
-  "commit": "72d2e8c3",
-  "date": "2026-11-28",
-  "at": "N6 (the network stack) met on 2026-11-26; N7 (devices) under way, with arm64's interrupts, firmware, timer, device tree, processors, shutdown and the virtio core already in the safe kernel",
+  "commit": "a01a48a7",
+  "date": "2026-11-29",
+  "at": "N6 (the network stack) met on 2026-11-26; N7 (devices) under way, with arm64's interrupts, firmware, timer, device tree, processors, shutdown, the virtio core and the virtio network driver already in the safe kernel",
   "crates": [
     {
       "name": "kernel",
-      "files": 375,
+      "files": 392,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,21 +23,21 @@
     },
     {
       "name": "hal",
-      "files": 132,
+      "files": 148,
       "unsafe": 262,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
       "name": "lib",
-      "files": 120,
+      "files": 121,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern` and `libz`, under every layer"
     },
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 835,
-      "unsafe": 6569,
+      "files": 822,
+      "unsafe": 6502,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
