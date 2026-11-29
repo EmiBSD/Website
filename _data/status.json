@@ -1,7 +1,7 @@
 {
-  "commit": "1611ac47",
+  "commit": "72d2e8c3",
   "date": "2026-11-28",
-  "at": "N6 (the network stack) met on 2026-11-26; N7 (devices) under way, with arm64's interrupts, firmware, timer, device tree, shutdown and the virtio core already in the safe kernel",
+  "at": "N6 (the network stack) met on 2026-11-26; N7 (devices) under way, with arm64's interrupts, firmware, timer, device tree, processors, shutdown and the virtio core already in the safe kernel",
   "crates": [
     {
       "name": "kernel",
@@ -24,7 +24,7 @@
     {
       "name": "hal",
       "files": 132,
-      "unsafe": 251,
+      "unsafe": 262,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -37,7 +37,7 @@
       "name": "bsd",
       "label": "the LandingZone tree",
       "files": 835,
-      "unsafe": 6617,
+      "unsafe": 6569,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -168,7 +168,7 @@
       {
         "slice": "N7.2c",
         "what": "The cpu driver: ID registers and starting the secondary CPUs",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.3a",

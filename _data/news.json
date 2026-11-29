@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-11-29T01:55:00-03:00",
+  "repo": "Kernel",
+  "title": "arm64's processor driver is in the safe kernel, and `hw.model` now answers as on OpenBSD; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-11-29T00:40:00-03:00",
   "repo": "Kernel",
   "title": "arm64's secondary processors now start through the hardware layer, with the firmware's answer checked and an OpenBSD start-up race fixed; all tests green",
