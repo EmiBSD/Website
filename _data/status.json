@@ -1,11 +1,11 @@
 {
-  "commit": "a01a48a7",
+  "commit": "7d08d43c",
   "date": "2026-11-29",
-  "at": "N6 (the network stack) met on 2026-11-26; N7 (devices) under way, with arm64's interrupts, firmware, timer, device tree, processors, shutdown, the virtio core and the virtio network driver already in the safe kernel",
+  "at": "N6 (the network stack) met on 2026-11-26; N7 (devices) under way, with arm64's interrupts, firmware, timer, device tree, processors, shutdown, virtio, the network driver and the serial console already in the safe kernel",
   "crates": [
     {
       "name": "kernel",
-      "files": 392,
+      "files": 396,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 822,
-      "unsafe": 6502,
+      "files": 820,
+      "unsafe": 6476,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],

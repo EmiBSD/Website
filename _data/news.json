@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-11-29T07:40:00-03:00",
+  "repo": "Kernel",
+  "title": "arm64's serial console is in the safe kernel, and its boot line now reads as on OpenBSD; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-11-29T07:10:00-03:00",
   "repo": "Kernel",
   "title": "The virtio network driver is in the safe kernel, with eight OpenBSD bugs fixed on the way; all tests green",
