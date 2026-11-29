@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-11-28T22:15:00-03:00",
+  "repo": "Kernel",
+  "title": "arm64 processors affected by CVE-2025-10263 now get OpenBSD's workaround, which LandingZone had left out; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-11-28T20:25:00-03:00",
   "repo": "Kernel",
   "title": "A fault in a function called from the debugger now returns to its prompt, as in OpenBSD, instead of crashing the kernel; all tests green",
