@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-10T14:45:00-03:00",
+  "repo": "Kernel",
+  "title": "The keyboard, the mouse and the touchpad are in the safe kernel, so the whole console stack is now written there, ready for the switch-over; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-10T11:30:00-03:00",
   "repo": "Kernel",
   "title": "The console's display, its screens and the input multiplexer are in the safe kernel, with seven slips of OpenBSD's code fixed on the way; all tests green",

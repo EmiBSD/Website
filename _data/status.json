@@ -1,11 +1,11 @@
 {
-  "commit": "8a9a4811",
+  "commit": "ebf53886",
   "date": "2026-12-10",
-  "at": "N7 (devices) under way: the display and its multiplexer merged; keyboard (N7.9b4a) and mouse (N7.9b4b) in progress",
+  "at": "N7 (devices) under way: the whole console stack (display, keyboard, mouse) written into the safe kernel; the switch-over (N7.9b5) next",
   "crates": [
     {
       "name": "kernel",
-      "files": 410,
+      "files": 416,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -258,12 +258,12 @@
       {
         "slice": "N7.9b4a",
         "what": "The keyboard: wskbd, its keymaps and raw mode",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.9b4b",
         "what": "The mouse and touchpad: wsmouse and wstpad",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.9b5",
