@@ -1,7 +1,7 @@
 {
   "commit": "96114ae4",
   "date": "2026-12-10",
-  "at": "N7 (devices) under way: vlan's two fixes merged; the display and input multiplexer (N7.9b3) in progress",
+  "at": "N7 (devices) under way: the display and its multiplexer merged, checks running; keyboard (N7.9b4a) and mouse (N7.9b4b) in progress",
   "crates": [
     {
       "name": "kernel",
@@ -256,9 +256,14 @@
         "state": "in progress"
       },
       {
-        "slice": "N7.9b4",
-        "what": "The keyboard and the mouse: wskbd, wsmouse",
-        "state": "pending"
+        "slice": "N7.9b4a",
+        "what": "The keyboard: wskbd, its keymaps and raw mode",
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.9b4b",
+        "what": "The mouse and touchpad: wsmouse and wstpad",
+        "state": "in progress"
       },
       {
         "slice": "N7.9b5",
