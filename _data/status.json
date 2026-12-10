@@ -1,5 +1,5 @@
 {
-  "commit": "066394a3",
+  "commit": "163492da",
   "date": "2026-12-10",
   "at": "N7 (devices) under way: the console runs on the safe kernel's code",
   "crates": [
@@ -273,7 +273,7 @@
       {
         "slice": "N7.9b6",
         "what": "USB mouse, tablet and keyboard: a failed open no longer leaves the device busy (an OpenBSD slip)",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.9a/c",
