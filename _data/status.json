@@ -1,11 +1,11 @@
 {
-  "commit": "96114ae4",
+  "commit": "8a9a4811",
   "date": "2026-12-10",
-  "at": "N7 (devices) under way: the display and its multiplexer merged, checks running; keyboard (N7.9b4a) and mouse (N7.9b4b) in progress",
+  "at": "N7 (devices) under way: the display and its multiplexer merged; keyboard (N7.9b4a) and mouse (N7.9b4b) in progress",
   "crates": [
     {
       "name": "kernel",
-      "files": 407,
+      "files": 410,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -253,7 +253,7 @@
       {
         "slice": "N7.9b3",
         "what": "The display and the input multiplexer: wsdisplay, wsmux, the USL compat",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.9b4a",
