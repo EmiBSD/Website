@@ -278,7 +278,7 @@
       {
         "slice": "N7.9a/c",
         "what": "rasops, the fonts, and the frame buffers (simplefb, viogpu)",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N7.10",
