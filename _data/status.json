@@ -1,11 +1,11 @@
 {
-  "commit": "0d791641",
+  "commit": "38ef0eb2",
   "date": "2026-12-10",
   "at": "N6 (the network stack) met on 2026-11-26; N7 (devices) under way, with arm64's interrupts, firmware, timer, device tree, clocks, processors, shutdown, virtio, the network driver, vlan, the serial console and the console table already in the safe kernel",
   "crates": [
     {
       "name": "kernel",
-      "files": 401,
+      "files": 407,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
