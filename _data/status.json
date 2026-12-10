@@ -1,11 +1,11 @@
 {
-  "commit": "bfe9e10b",
+  "commit": "0d791641",
   "date": "2026-12-10",
-  "at": "N6 (the network stack) met on 2026-11-26; N7 (devices) under way, with arm64's interrupts, firmware, timer, device tree, clocks, processors, shutdown, virtio, the network driver, the serial console and the console table already in the safe kernel",
+  "at": "N6 (the network stack) met on 2026-11-26; N7 (devices) under way, with arm64's interrupts, firmware, timer, device tree, clocks, processors, shutdown, virtio, the network driver, vlan, the serial console and the console table already in the safe kernel",
   "crates": [
     {
       "name": "kernel",
-      "files": 400,
+      "files": 401,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -29,7 +29,7 @@
     },
     {
       "name": "lib",
-      "files": 125,
+      "files": 126,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern` and `libz`, under every layer"
     },
