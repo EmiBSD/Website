@@ -29,7 +29,7 @@
     },
     {
       "name": "lib",
-      "files": 121,
+      "files": 125,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern` and `libz`, under every layer"
     },
