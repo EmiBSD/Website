@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-10T09:00:00-03:00",
+  "repo": "Kernel",
+  "title": "vlan(4) no longer keeps an all-zero address and no longer leaves an interface marked up after a failed request; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-10T05:00:00-03:00",
   "repo": "Kernel",
   "title": "The terminal emulators of the console (vt100 and dumb) are in the safe kernel, ready for the switch; all tests green",
