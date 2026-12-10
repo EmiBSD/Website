@@ -1,7 +1,7 @@
 {
-  "commit": "ebf53886",
+  "commit": "066394a3",
   "date": "2026-12-10",
-  "at": "N7 (devices) under way: the whole console stack is written into the safe kernel; the switch-over (N7.9b5) in progress",
+  "at": "N7 (devices) under way: the console runs on the safe kernel's code",
   "crates": [
     {
       "name": "kernel",
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 820,
-      "unsafe": 6447,
+      "files": 793,
+      "unsafe": 6195,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -268,7 +268,7 @@
       {
         "slice": "N7.9b5",
         "what": "The switch: the image runs the kernel's wscons and the old copies go",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.9a/c",

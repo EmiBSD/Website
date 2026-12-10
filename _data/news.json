@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-10T20:15:00-03:00",
+  "repo": "Kernel",
+  "title": "The console now runs on the safe kernel's code and the old copies are gone, with 252 fewer unsafe blocks and a USB slip of OpenBSD's code fixed on the way; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-10T14:45:00-03:00",
   "repo": "Kernel",
   "title": "The keyboard, the mouse and the touchpad are in the safe kernel, so the whole console stack is now written there, ready for the switch-over; all tests green",
