@@ -271,6 +271,11 @@
         "state": "done"
       },
       {
+        "slice": "N7.9b6",
+        "what": "USB mouse, tablet and keyboard: a failed open no longer leaves the device busy (an OpenBSD slip)",
+        "state": "in progress"
+      },
+      {
         "slice": "N7.9a/c",
         "what": "rasops, the fonts, and the frame buffers (simplefb, viogpu)",
         "state": "pending"
