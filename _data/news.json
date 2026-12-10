@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-10T00:30:00-03:00",
+  "repo": "Kernel",
+  "title": "The console table is in the safe kernel, with two OpenBSD bugs fixed on the way; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-09T21:45:00-03:00",
   "repo": "Kernel",
   "title": "Device-tree clocks are in the safe kernel, and hw.cpuspeed now answers as on OpenBSD; all tests green",
