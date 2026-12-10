@@ -1,7 +1,7 @@
 {
   "commit": "38ef0eb2",
   "date": "2026-12-10",
-  "at": "N6 (the network stack) met on 2026-11-26; N7 (devices) under way, with arm64's interrupts, firmware, timer, device tree, clocks, processors, shutdown, virtio, the network driver, vlan, the serial console and the console table already in the safe kernel",
+  "at": "N7 (devices) under way: the display and input multiplexer (N7.9b3) and two vlan fixes (N7.8e) in progress",
   "crates": [
     {
       "name": "kernel",
@@ -178,12 +178,22 @@
       {
         "slice": "N7.3b",
         "what": "vio(4), the virtio network driver",
-        "state": "pending"
+        "state": "done"
       },
       {
         "slice": "N7.3c",
         "what": "The console and the device switch: pluart, viocon, cons",
+        "state": "done"
+      },
+      {
+        "slice": "N7.3d",
+        "what": "The virtio transports, and virtio's legacy core out of the old tree (after the virtio disks, the display and PCI)",
         "state": "pending"
+      },
+      {
+        "slice": "N7.3e",
+        "what": "The device-tree clocks (`ofw_clock`), `hw.cpuspeed`, and the serial console's terminal fix",
+        "state": "done"
       },
       {
         "slice": "N7.4a",
@@ -221,8 +231,43 @@
         "state": "pending"
       },
       {
-        "slice": "N7.9",
-        "what": "Display and input: wscons, rasops, the fonts, hid, the frame buffers",
+        "slice": "N7.8d",
+        "what": "vlan(4) and svlan(4), written from OpenBSD's C, and a TCP interface-reference leak fixed",
+        "state": "done"
+      },
+      {
+        "slice": "N7.8e",
+        "what": "Two slips of OpenBSD's vlan fixed: an all-zero `lladdr`, and `UP` left set by a failed request",
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.9b1",
+        "what": "The console table and the wscons event queue",
+        "state": "done"
+      },
+      {
+        "slice": "N7.9b2",
+        "what": "The terminal emulators (vt100 and dumb)",
+        "state": "done"
+      },
+      {
+        "slice": "N7.9b3",
+        "what": "The display and the input multiplexer: wsdisplay, wsmux, the USL compat",
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.9b4",
+        "what": "The keyboard and the mouse: wskbd, wsmouse",
+        "state": "pending"
+      },
+      {
+        "slice": "N7.9b5",
+        "what": "The switch: the image runs the kernel's wscons and the old copies go",
+        "state": "pending"
+      },
+      {
+        "slice": "N7.9a/c",
+        "what": "rasops, the fonts, and the frame buffers (simplefb, viogpu)",
         "state": "pending"
       },
       {
