@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-11T18:00:00-03:00",
+  "repo": "Kernel",
+  "title": "The PCI host bridge and its message-signalled interrupts are written in the safe kernel, with three slips of OpenBSD's code fixed on the way; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-11T15:00:00-03:00",
   "repo": "Kernel",
   "title": "The PCI bus core is written in the safe kernel, ready for the switch-over that retires the old copy; all tests green",
