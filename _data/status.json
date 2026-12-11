@@ -216,6 +216,26 @@
         "state": "in progress"
       },
       {
+        "slice": "N7.5a",
+        "what": "PCI's types, its chipset interface and the bus core in the safe kernel",
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.5b",
+        "what": "pciecam, the arm64 PCI host bridge, and MSI interrupts",
+        "state": "pending"
+      },
+      {
+        "slice": "N7.5c",
+        "what": "ppb(4), the PCI-PCI bridges",
+        "state": "pending"
+      },
+      {
+        "slice": "N7.5d",
+        "what": "The switch: the image runs the kernel's PCI and the old copies go",
+        "state": "pending"
+      },
+      {
         "slice": "N7.6",
         "what": "The driver model written down (`DRIVERS.md`) from virtio, and its checker",
         "state": "pending"
