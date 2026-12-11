@@ -1,11 +1,11 @@
 {
-  "commit": "ce8049ea",
+  "commit": "9ffdcd90",
   "date": "2026-12-11",
-  "at": "N7 (devices) under way: the console's drawing code in the safe kernel, the SCSI disks begun",
+  "at": "N7 (devices) under way: PCI's bridges in the safe kernel, PCI's switch-over begun",
   "crates": [
     {
       "name": "kernel",
-      "files": 437,
+      "files": 438,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,7 +36,7 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 785,
+      "files": 786,
       "unsafe": 6189,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
@@ -208,7 +208,7 @@
       {
         "slice": "N7.4.0",
         "what": "Ground work: the SCSI baseline boot lines, the PC-only SCSI and ATA drivers set apart, a benchmark of the old path",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.4p",
@@ -268,12 +268,12 @@
       {
         "slice": "N7.5c",
         "what": "ppb(4), the PCI-PCI bridges",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.5d",
         "what": "The switch: the image runs the kernel's PCI and the old copies go",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N7.6",
