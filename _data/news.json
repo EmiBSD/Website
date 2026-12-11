@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-11T15:00:00-03:00",
+  "repo": "Kernel",
+  "title": "The PCI bus core is written in the safe kernel, ready for the switch-over that retires the old copy; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-11T12:00:00-03:00",
   "repo": "Kernel",
   "title": "The frame buffer console boots again on arm64, the font list is in the safe kernel, and eleven slips of OpenBSD's code are fixed, seven of them visible ones the user chose to correct; all tests green",
