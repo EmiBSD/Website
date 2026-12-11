@@ -1,11 +1,11 @@
 {
-  "commit": "5654a47a",
+  "commit": "ce8049ea",
   "date": "2026-12-11",
-  "at": "N7 (devices) under way: PCI's host bridge and MSI in the safe kernel, the display move begun",
+  "at": "N7 (devices) under way: the console's drawing code in the safe kernel, the SCSI disks begun",
   "crates": [
     {
       "name": "kernel",
-      "files": 422,
+      "files": 437,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,7 +36,7 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 789,
+      "files": 785,
       "unsafe": 6189,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
@@ -198,11 +198,51 @@
       {
         "slice": "N7.4a",
         "what": "The SCSI midlayer",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N7.4b",
         "what": "sd(4) and cd(4), the SCSI disk and CD drivers",
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.4.0",
+        "what": "Ground work: the SCSI baseline boot lines, the PC-only SCSI and ATA drivers set apart, a benchmark of the old path",
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.4p",
+        "what": "The disk buffer queue given a typed owner",
+        "state": "pending"
+      },
+      {
+        "slice": "N7.4d",
+        "what": "SCSI's data: the command and ioctl structures in the safe kernel",
+        "state": "pending"
+      },
+      {
+        "slice": "N7.4a1",
+        "what": "The SCSI midlayer: its types, pools and transfers",
+        "state": "pending"
+      },
+      {
+        "slice": "N7.4a2",
+        "what": "The SCSI midlayer: bus probe, detach, quirks and its ioctls",
+        "state": "pending"
+      },
+      {
+        "slice": "N7.4b1",
+        "what": "sd(4), the SCSI disk driver",
+        "state": "pending"
+      },
+      {
+        "slice": "N7.4b2",
+        "what": "cd(4), the SCSI CD driver",
+        "state": "pending"
+      },
+      {
+        "slice": "N7.4f",
+        "what": "The switch: the image runs the kernel's SCSI and the old copies go",
         "state": "pending"
       },
       {
@@ -313,17 +353,17 @@
       {
         "slice": "N7.9ac2",
         "what": "rasops, the console drawing code, and its 32-bit depth",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.9ac3",
         "what": "rasops at the other pixel depths",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N7.9ac4",
         "what": "simplefb and viogpu in the kernel, and the old display code out",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N7.bugs1",

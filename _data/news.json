@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-11T21:00:00-03:00",
+  "repo": "Kernel",
+  "title": "rasops, the console's drawing code, is written in the safe kernel for 32-bit displays, and the SCSI disks' move has begun; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-11T18:00:00-03:00",
   "repo": "Kernel",
   "title": "The PCI host bridge and its message-signalled interrupts are written in the safe kernel, with three slips of OpenBSD's code fixed on the way; all tests green",
