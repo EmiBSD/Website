@@ -213,7 +213,7 @@
       {
         "slice": "N7.5",
         "what": "PCI: the bus core, the host bridge, PCI-PCI bridges, virtio over PCI",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N7.6",
@@ -278,6 +278,36 @@
       {
         "slice": "N7.9a/c",
         "what": "rasops, the fonts, and the frame buffers (simplefb, viogpu)",
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.9ac0",
+        "what": "Two new boot tests first: the frame buffer as console, and loading a font from userland",
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.9ac1",
+        "what": "The frame buffer region in the hardware layer, and the font list in the safe kernel",
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.9ac2",
+        "what": "rasops, the console drawing code, and its 32-bit depth",
+        "state": "pending"
+      },
+      {
+        "slice": "N7.9ac3",
+        "what": "rasops at the other pixel depths",
+        "state": "pending"
+      },
+      {
+        "slice": "N7.9ac4",
+        "what": "simplefb and viogpu in the kernel, and the old display code out",
+        "state": "pending"
+      },
+      {
+        "slice": "N7.bugs1",
+        "what": "OpenBSD slips kept until now: the invisible ones fixed, the visible ones taken to a decision",
         "state": "in progress"
       },
       {
