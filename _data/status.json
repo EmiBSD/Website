@@ -1,11 +1,11 @@
 {
-  "commit": "163492da",
-  "date": "2026-12-10",
-  "at": "N7 (devices) under way: the console runs on the safe kernel's code",
+  "commit": "e7bd9989",
+  "date": "2026-12-11",
+  "at": "N7 (devices) under way: the frame buffer console fixed, the display move begun",
   "crates": [
     {
       "name": "kernel",
-      "files": 416,
+      "files": 422,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,8 +23,8 @@
     },
     {
       "name": "hal",
-      "files": 148,
-      "unsafe": 262,
+      "files": 149,
+      "unsafe": 264,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 793,
-      "unsafe": 6195,
+      "files": 789,
+      "unsafe": 6188,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -223,12 +223,12 @@
       {
         "slice": "N7.5b",
         "what": "pciecam, the arm64 PCI host bridge, and MSI interrupts",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N7.5c",
         "what": "ppb(4), the PCI-PCI bridges",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N7.5d",
@@ -303,17 +303,17 @@
       {
         "slice": "N7.9ac0",
         "what": "Two new boot tests first: the frame buffer as console, and loading a font from userland",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.9ac1",
         "what": "The frame buffer region in the hardware layer, and the font list in the safe kernel",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.9ac2",
         "what": "rasops, the console drawing code, and its 32-bit depth",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N7.9ac3",
@@ -328,7 +328,7 @@
       {
         "slice": "N7.bugs1",
         "what": "OpenBSD slips kept until now: the invisible ones fixed, the visible ones taken to a decision",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.10",
