@@ -1,11 +1,11 @@
 {
-  "commit": "8bcee263",
+  "commit": "22e7bdd8",
   "date": "2026-12-12",
-  "at": "N7 (devices) under way: PCI and the console's frame buffers in the safe kernel, the SCSI disks' move under way",
+  "at": "N7 (devices) under way: the SCSI disks and CD drives in the safe kernel; USB next",
   "crates": [
     {
       "name": "kernel",
-      "files": 448,
+      "files": 458,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -29,15 +29,15 @@
     },
     {
       "name": "lib",
-      "files": 126,
+      "files": 130,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern` and `libz`, under every layer"
     },
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 765,
-      "unsafe": 5707,
+      "files": 753,
+      "unsafe": 5553,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -198,12 +198,12 @@
       {
         "slice": "N7.4a",
         "what": "The SCSI midlayer",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.4b",
         "what": "sd(4) and cd(4), the SCSI disk and CD drivers",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.4.0",
@@ -213,37 +213,37 @@
       {
         "slice": "N7.4p",
         "what": "The disk buffer queue given a typed owner",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.4d",
         "what": "SCSI's data: the command and ioctl structures in the safe kernel",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.4a1",
         "what": "The SCSI midlayer: its types, pools and transfers",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.4a2",
         "what": "The SCSI midlayer: bus probe, detach, quirks and its ioctls",
-        "state": "pending"
+        "state": "done"
       },
       {
         "slice": "N7.4b1",
         "what": "sd(4), the SCSI disk driver",
-        "state": "pending"
+        "state": "done"
       },
       {
         "slice": "N7.4b2",
         "what": "cd(4), the SCSI CD driver",
-        "state": "pending"
+        "state": "done"
       },
       {
         "slice": "N7.4f",
         "what": "The switch: the image runs the kernel's SCSI and the old copies go",
-        "state": "pending"
+        "state": "done"
       },
       {
         "slice": "N7.4c",

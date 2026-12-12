@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-12T16:30:00-03:00",
+  "repo": "Kernel",
+  "title": "The SCSI midlayer and the disk and CD drivers on top of it, sd(4) and cd(4), now run in the safe kernel; every boot's root disk goes through them, and all tests are green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-12T00:30:00-03:00",
   "repo": "Kernel",
   "title": "PCI, the console's frame buffers and every pixel depth of its drawing code now run in the safe kernel, and drivers get a typed model with its own checker; all tests green",
