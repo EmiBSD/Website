@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-12T00:30:00-03:00",
+  "repo": "Kernel",
+  "title": "PCI, the console's frame buffers and every pixel depth of its drawing code now run in the safe kernel, and drivers get a typed model with its own checker; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-11T23:00:00-03:00",
   "repo": "Kernel",
   "title": "The PCI-PCI bridges are written in the safe kernel with five slips of OpenBSD's code fixed, and the SCSI disks' boot tests are pinned before their move; all tests green",

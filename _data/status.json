@@ -1,11 +1,11 @@
 {
-  "commit": "9ffdcd90",
-  "date": "2026-12-11",
-  "at": "N7 (devices) under way: PCI's bridges in the safe kernel, PCI's switch-over begun",
+  "commit": "8bcee263",
+  "date": "2026-12-12",
+  "at": "N7 (devices) under way: PCI and the console's frame buffers in the safe kernel, the SCSI disks' move under way",
   "crates": [
     {
       "name": "kernel",
-      "files": 438,
+      "files": 448,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 786,
-      "unsafe": 6189,
+      "files": 765,
+      "unsafe": 5707,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -213,17 +213,17 @@
       {
         "slice": "N7.4p",
         "what": "The disk buffer queue given a typed owner",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N7.4d",
         "what": "SCSI's data: the command and ioctl structures in the safe kernel",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N7.4a1",
         "what": "The SCSI midlayer: its types, pools and transfers",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N7.4a2",
@@ -253,7 +253,7 @@
       {
         "slice": "N7.5",
         "what": "PCI: the bus core, the host bridge, PCI-PCI bridges, virtio over PCI",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.5a",
@@ -273,12 +273,12 @@
       {
         "slice": "N7.5d",
         "what": "The switch: the image runs the kernel's PCI and the old copies go",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.6",
         "what": "The driver model written down (`DRIVERS.md`) from virtio, and its checker",
-        "state": "pending"
+        "state": "done"
       },
       {
         "slice": "N7.7",
@@ -338,7 +338,7 @@
       {
         "slice": "N7.9a/c",
         "what": "rasops, the fonts, and the frame buffers (simplefb, viogpu)",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.9ac0",
@@ -358,12 +358,12 @@
       {
         "slice": "N7.9ac3",
         "what": "rasops at the other pixel depths",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.9ac4",
         "what": "simplefb and viogpu in the kernel, and the old display code out",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.bugs1",
@@ -373,7 +373,7 @@
       {
         "slice": "N7.10",
         "what": "USB: the host controllers, the bus and its drivers",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N7.11",
