@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T14:09:00-03:00",
+  "repo": "Kernel",
+  "title": "softraid's RAID 5 and RAID 6 are now written in the safe kernel; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-17T12:58:00-03:00",
   "repo": "Kernel",
   "title": "NVMe drives (nvme) now run in the safe kernel; all tests green",

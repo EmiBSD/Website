@@ -1,11 +1,11 @@
 {
-  "commit": "28f57658",
+  "commit": "ca6933e9",
   "date": "2026-12-17",
-  "at": "N7 (devices) under way: USB, the virtio disks, audio(4), bio(4), mpi(4), vmx(4) and NVMe in the safe kernel; the virtio transports, RAID 5/6, AHCI and the other wired NICs next",
+  "at": "N7 (devices) under way: USB, the virtio disks, audio(4), bio(4), mpi(4), vmx(4), NVMe and softraid's RAID 0/1/5/6 written in the safe kernel; the virtio transports, AHCI and the wired NICs next",
   "crates": [
     {
       "name": "kernel",
-      "files": 532,
+      "files": 534,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
