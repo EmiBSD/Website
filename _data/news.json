@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T00:15:00-03:00",
+  "repo": "Kernel",
+  "title": "The USB stack, its hub and its four host controllers (xhci, ehci, ohci, uhci) now run in the safe kernel, with 281 fewer unsafe in the old tree; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-12T16:30:00-03:00",
   "repo": "Kernel",
   "title": "The SCSI midlayer and the disk and CD drivers on top of it, sd(4) and cd(4), now run in the safe kernel; every boot's root disk goes through them, and all tests are green",

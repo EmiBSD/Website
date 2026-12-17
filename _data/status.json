@@ -1,11 +1,11 @@
 {
-  "commit": "22e7bdd8",
-  "date": "2026-12-12",
-  "at": "N7 (devices) under way: the SCSI disks and CD drives in the safe kernel; USB next",
+  "commit": "025bbda5",
+  "date": "2026-12-17",
+  "at": "N7 (devices) under way: the USB stack and its four host controllers in the safe kernel; the USB drivers next",
   "crates": [
     {
       "name": "kernel",
-      "files": 458,
+      "files": 486,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -29,15 +29,15 @@
     },
     {
       "name": "lib",
-      "files": 130,
+      "files": 134,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern` and `libz`, under every layer"
     },
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 753,
-      "unsafe": 5553,
+      "files": 727,
+      "unsafe": 5272,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -371,8 +371,13 @@
         "state": "done"
       },
       {
+        "slice": "N7.10a",
+        "what": "USB: the bus, the hub and the four host controllers (xhci, ehci, ohci, uhci)",
+        "state": "done"
+      },
+      {
         "slice": "N7.10",
-        "what": "USB: the host controllers, the bus and its drivers",
+        "what": "USB: the drivers on the bus (hid, umass, ucom, ugen, cdce, uaudio)",
         "state": "in progress"
       },
       {
