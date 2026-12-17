@@ -1,11 +1,11 @@
 {
-  "commit": "8b2cb76a",
+  "commit": "3aaf1a02",
   "date": "2026-12-17",
-  "at": "N7 (devices) under way: the USB stack, the virtio disks and audio(4) in the safe kernel; the USB drivers and softraid next",
+  "at": "N7 (devices) under way: the USB stack, keyboards and mice, the virtio disks and audio(4) in the safe kernel; USB storage and softraid next",
   "crates": [
     {
       "name": "kernel",
-      "files": 493,
+      "files": 504,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 722,
-      "unsafe": 5139,
+      "files": 713,
+      "unsafe": 5052,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
