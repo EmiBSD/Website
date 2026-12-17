@@ -1,11 +1,11 @@
 {
-  "commit": "6475a4e0",
+  "commit": "8b2cb76a",
   "date": "2026-12-17",
-  "at": "N7 (devices) under way: the USB stack and the virtio disks in the safe kernel; the USB drivers, audio and softraid next",
+  "at": "N7 (devices) under way: the USB stack, the virtio disks and audio(4) in the safe kernel; the USB drivers and softraid next",
   "crates": [
     {
       "name": "kernel",
-      "files": 490,
+      "files": 493,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -29,15 +29,15 @@
     },
     {
       "name": "lib",
-      "files": 134,
+      "files": 135,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern` and `libz`, under every layer"
     },
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 723,
-      "unsafe": 5215,
+      "files": 722,
+      "unsafe": 5139,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],

@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T04:09:00-03:00",
+  "repo": "Kernel",
+  "title": "The audio(4) layer now runs in the safe kernel, with thirteen bugs of the C fixed on the way; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-17T01:06:00-03:00",
   "repo": "Kernel",
   "title": "The virtio disk drivers, vioblk(4) and vioscsi(4), now run in the safe kernel, with six bugs of the C fixed on the way; all tests green",
