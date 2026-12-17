@@ -1,6 +1,6 @@
 [
  {
-  "date": "2026-12-17T11:58:00-03:00",
+  "date": "2026-12-17T11:06:00-03:00",
   "repo": "Kernel",
   "title": "USB storage (umass) now runs in the safe kernel; all tests green",
   "url": "https://github.com/EmiBSD/Kernel"
