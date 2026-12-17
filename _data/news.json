@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T07:02:00-03:00",
+  "repo": "Kernel",
+  "title": "USB serial ports (ucom, uftdi), the generic USB device (ugen) and USB Ethernet (cdce) now run in the safe kernel; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-17T04:45:00-03:00",
   "repo": "Kernel",
   "title": "USB keyboards, mice and tablets (hid(4)) now run in the safe kernel, with thirteen bugs of the C fixed on the way; all tests green",
