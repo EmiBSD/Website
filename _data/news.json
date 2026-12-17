@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-17T08:52:00-03:00",
+  "repo": "Kernel",
+  "title": "bio(4) and softraid's core (RAID 0, RAID 1, CONCAT) are now written in the safe kernel; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-17T07:36:00-03:00",
   "repo": "Kernel",
   "title": "USB audio (uaudio) now runs in the safe kernel; all tests green",
