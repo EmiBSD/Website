@@ -1,11 +1,11 @@
 {
-  "commit": "025bbda5",
+  "commit": "6475a4e0",
   "date": "2026-12-17",
-  "at": "N7 (devices) under way: the USB stack and its four host controllers in the safe kernel; the USB drivers next",
+  "at": "N7 (devices) under way: the USB stack and the virtio disks in the safe kernel; the USB drivers, audio and softraid next",
   "crates": [
     {
       "name": "kernel",
-      "files": 486,
+      "files": 490,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 727,
-      "unsafe": 5272,
+      "files": 723,
+      "unsafe": 5215,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -248,7 +248,7 @@
       {
         "slice": "N7.4c",
         "what": "vioblk and vioscsi, the virtio disks",
-        "state": "pending"
+        "state": "done"
       },
       {
         "slice": "N7.5",
@@ -388,7 +388,7 @@
       {
         "slice": "N7.12",
         "what": "The small buses and audio: audio, azalia, ipmi, GPIO, firmware loading",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N7.13",
