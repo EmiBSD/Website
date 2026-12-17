@@ -1,11 +1,11 @@
 {
-  "commit": "a19a9cd2",
+  "commit": "28f57658",
   "date": "2026-12-17",
-  "at": "N7 (devices) under way: USB, the virtio disks, audio(4) with azalia, bio(4), mpi(4) and vmx(4) in the safe kernel; NVMe, the virtio transports, RAID 5/6 and the other wired NICs next",
+  "at": "N7 (devices) under way: USB, the virtio disks, audio(4), bio(4), mpi(4), vmx(4) and NVMe in the safe kernel; the virtio transports, RAID 5/6, AHCI and the other wired NICs next",
   "crates": [
     {
       "name": "kernel",
-      "files": 529,
+      "files": 532,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -29,15 +29,15 @@
     },
     {
       "name": "lib",
-      "files": 137,
+      "files": 138,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern` and `libz`, under every layer"
     },
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 694,
-      "unsafe": 4556,
+      "files": 689,
+      "unsafe": 4455,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
