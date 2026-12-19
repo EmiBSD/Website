@@ -1,11 +1,11 @@
 {
-  "commit": "4cf70fd1",
+  "commit": "94e26a7b",
   "date": "2026-12-19",
-  "at": "N7 (devices) under way: USB, the virtio disks and transports, audio(4), AHCI, NVMe, mpi(4), the wired NICs (em, re, vmx) and softraid(4) with bio(4) in the safe kernel; sdmmc, rd, vnd, ipmi and GPIO being planned; ACPI and the SMMU next",
+  "at": "N7 (devices) under way: USB, the virtio disks and transports, audio(4), AHCI, NVMe, mpi(4), the wired NICs (em, re, vmx), softraid(4), ipmi(4) and the GPIO keys in the safe kernel; sdmmc, rd, vnd and USB's last legacy edge in progress; ACPI, the SMMU and the random device being planned",
   "crates": [
     {
       "name": "kernel",
-      "files": 566,
+      "files": 573,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -29,15 +29,15 @@
     },
     {
       "name": "lib",
-      "files": 138,
+      "files": 141,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern` and `libz`, under every layer"
     },
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 651,
-      "unsafe": 3894,
+      "files": 645,
+      "unsafe": 3842,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -441,6 +441,11 @@
         "state": "done"
       },
       {
+        "slice": "N7.10z",
+        "what": "USB's last legacy edge out of the old tree",
+        "state": "in progress"
+      },
+      {
         "slice": "N7.10",
         "what": "USB: the drivers on the bus (hid, umass, ucom, ugen, cdce, uaudio)",
         "state": "in progress"
@@ -448,12 +453,22 @@
       {
         "slice": "N7.11",
         "what": "ACPI and the arm64 SMMU",
-        "state": "pending"
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.11a",
+        "what": "ACPI on arm64: the tables, the AML interpreter and its devices",
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.11b",
+        "what": "smmu(4), the arm64 IOMMU, and the last of arm64's old bus layer",
+        "state": "in progress"
       },
       {
         "slice": "N7.12",
         "what": "The small buses and audio: audio, azalia, ipmi, GPIO, firmware loading",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.12a",
@@ -463,7 +478,7 @@
       {
         "slice": "N7.12b",
         "what": "ipmi(4), the GPIO controllers and keys, firmware loading",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.12c",
@@ -473,7 +488,7 @@
       {
         "slice": "N7.13",
         "what": "The random device, `dev/rnd`, last (a security-sensitive area)",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N7.14",
