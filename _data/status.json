@@ -283,7 +283,7 @@
       {
         "slice": "N7.7",
         "what": "Storage drivers: nvme, ahci, mpi, sdmmc, rd, vnd, softraid (less its crypto, N8's)",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.7a",
