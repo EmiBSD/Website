@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-19T18:45:50-03:00",
+  "repo": "Kernel",
+  "title": "DMA on arm64 is now the safe kernel's own: every bus hands its drivers the kernel's DMA tag, and the old tree's DMA code is gone; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-19T17:18:18-03:00",
   "repo": "Kernel",
   "title": "The arm64 IOMMU (smmu(4)) and the last of arm64's old bus layer now run in the safe kernel, and eight OpenBSD bugs in the AHCI and SD card drivers are fixed; all tests green",
