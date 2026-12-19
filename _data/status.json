@@ -1,11 +1,11 @@
 {
-  "commit": "94e26a7b",
+  "commit": "52aad8e6",
   "date": "2026-12-19",
-  "at": "N7 (devices) under way: USB, the virtio disks and transports, audio(4), AHCI, NVMe, mpi(4), the wired NICs (em, re, vmx), softraid(4), ipmi(4) and the GPIO keys in the safe kernel; sdmmc, rd, vnd and USB's last legacy edge in progress; ACPI, the SMMU and the random device being planned",
+  "at": "N7 (devices) under way: USB, the virtio disks and transports, audio(4), AHCI, NVMe, mpi(4), SD cards (sdmmc, sdhc), the wired NICs (em, re, vmx), softraid(4), ipmi(4) and the GPIO keys in the safe kernel; rd, vnd and USB's last legacy edge in progress; ACPI, the SMMU and the random device being planned",
   "crates": [
     {
       "name": "kernel",
-      "files": 573,
+      "files": 588,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 645,
-      "unsafe": 3842,
+      "files": 630,
+      "unsafe": 3728,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -303,7 +303,7 @@
       {
         "slice": "N7.7d",
         "what": "sdmmc(4) and sdhc(4), SD cards",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.7e",

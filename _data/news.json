@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-19T05:23:56-03:00",
+  "repo": "Kernel",
+  "title": "SD cards (sdmmc(4) and sdhc(4)) now run in the safe kernel; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-19T04:16:06-03:00",
   "repo": "Kernel",
   "title": "ipmi(4), the GPIO controllers and keys, the power button and firmware loading now run in the safe kernel; all tests green",
