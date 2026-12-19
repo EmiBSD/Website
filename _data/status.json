@@ -508,7 +508,7 @@
       {
         "slice": "N7.14",
         "what": "Close: the legacy adapters deleted, `just ci`, `just ci-full`, the comparison with a real OpenBSD",
-        "state": "pending"
+        "state": "in progress"
       }
     ]
   }
