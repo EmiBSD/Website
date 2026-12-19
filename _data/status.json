@@ -1,7 +1,7 @@
 {
-  "commit": "8c12398f",
+  "commit": "47e5cedb",
   "date": "2026-12-19",
-  "at": "N7 (devices) under way: USB, the virtio disks and transports, audio(4), AHCI, NVMe, mpi(4), SD cards, rd and vnd, the wired NICs, softraid(4), ipmi(4), the GPIO keys, all of ACPI on arm64, the SMMU's core and the random device in the safe kernel; the SMMU's last pieces next",
+  "at": "N7 (devices) under way: USB, the virtio disks and transports, audio(4), AHCI, NVMe, mpi(4), SD cards, rd and vnd, the wired NICs, softraid(4), ipmi(4), the GPIO keys, all of ACPI, the SMMU and the random device in the safe kernel; the kernel's own DMA tag next",
   "crates": [
     {
       "name": "kernel",
@@ -24,7 +24,7 @@
     {
       "name": "hal",
       "files": 151,
-      "unsafe": 271,
+      "unsafe": 272,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -37,7 +37,7 @@
       "name": "bsd",
       "label": "the LandingZone tree",
       "files": 607,
-      "unsafe": 3439,
+      "unsafe": 3438,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -318,7 +318,7 @@
       {
         "slice": "N7.7g",
         "what": "ahci(4) and sdmmc(4): eight bugs of OpenBSD's C fixed (port multiplier recovery, commands left on a stopped port, SD card timeouts and sector size)",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.7h",

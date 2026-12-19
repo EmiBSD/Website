@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-19T17:18:18-03:00",
+  "repo": "Kernel",
+  "title": "The arm64 IOMMU (smmu(4)) and the last of arm64's old bus layer now run in the safe kernel, and eight OpenBSD bugs in the AHCI and SD card drivers are fixed; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-19T14:27:29-03:00",
   "repo": "Kernel",
   "title": "ACPI on arm64 is done: acpi0 and its devices (PCI host bridges, the IORT, the console's ACPI front) now run in the safe kernel; all tests green",
