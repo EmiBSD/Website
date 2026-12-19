@@ -1,11 +1,11 @@
 {
-  "commit": "f00ca210",
-  "date": "2026-12-18",
-  "at": "N7 (devices) under way: USB, the virtio disks and transports, audio(4), bio(4), mpi(4), vmx(4), re(4), NVMe and softraid's RAID 0/1/5/6 in the safe kernel; AHCI, em(4) and softraid CRYPTO next",
+  "commit": "74777dd6",
+  "date": "2026-12-19",
+  "at": "N7 (devices) under way: USB, the virtio disks and transports, audio(4), bio(4), AHCI, NVMe, mpi(4), the wired NICs (em, re, vmx) and softraid's RAID 0/1/5/6 in the safe kernel; softraid CRYPTO, sdmmc, ACPI and the SMMU next",
   "crates": [
     {
       "name": "kernel",
-      "files": 550,
+      "files": 566,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 669,
-      "unsafe": 4304,
+      "files": 657,
+      "unsafe": 4106,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -293,7 +293,7 @@
       {
         "slice": "N7.7b",
         "what": "ahci(4) and atascsi, the SATA disks",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.7c",
@@ -308,7 +308,7 @@
       {
         "slice": "N7.8",
         "what": "Network drivers: mii, em, vmx, re",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.8a",
@@ -318,7 +318,7 @@
       {
         "slice": "N7.8b",
         "what": "em(4), Intel's network cards",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.8c",

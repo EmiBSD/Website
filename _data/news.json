@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-19T00:28:31-03:00",
+  "repo": "Kernel",
+  "title": "SATA disks (ahci) and Intel's network cards (em) now run in the safe kernel; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-18T23:06:28-03:00",
   "repo": "Kernel",
   "title": "Realtek's network card (re) and the virtio transports (PCI and MMIO, legacy and modern) now run in the safe kernel; all tests green",
