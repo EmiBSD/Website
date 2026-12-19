@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-19T11:14:16-03:00",
+  "repo": "Kernel",
+  "title": "ACPI's AML interpreter and the core of acpi(4) now run in the safe kernel; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-19T05:58:35-03:00",
   "repo": "Kernel",
   "title": "USB is done: its last legacy edge is out of the old tree, the whole stack runs in the safe kernel; all tests green",

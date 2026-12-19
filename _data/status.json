@@ -1,11 +1,11 @@
 {
-  "commit": "79085642",
+  "commit": "35028657",
   "date": "2026-12-19",
-  "at": "N7 (devices) under way: USB (the whole stack), the virtio disks and transports, audio(4), AHCI, NVMe, mpi(4), SD cards, the wired NICs (em, re, vmx), softraid(4), ipmi(4) and the GPIO keys in the safe kernel; rd and vnd next; ACPI, the SMMU and the random device in progress",
+  "at": "N7 (devices) under way: USB, the virtio disks and transports, audio(4), AHCI, NVMe, mpi(4), SD cards, the wired NICs, softraid(4), ipmi(4), the GPIO keys and ACPI's AML interpreter in the safe kernel; rd and vnd, the SMMU and the random device next",
   "crates": [
     {
       "name": "kernel",
-      "files": 588,
+      "files": 597,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,7 +36,7 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 629,
+      "files": 626,
       "unsafe": 3692,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
@@ -314,6 +314,16 @@
         "slice": "N7.7f",
         "what": "softraid(4) and bio(4): RAID 0, 1, 5 and 6 in the safe kernel; CRYPTO and RAID 1C onto it",
         "state": "done"
+      },
+      {
+        "slice": "N7.7g",
+        "what": "ahci(4) and sdmmc(4): five bugs of OpenBSD's C fixed (port multiplier recovery, SD card timeouts and sector size)",
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.7h",
+        "what": "the old tree's SCSI edge, which arm64 no longer uses, deleted",
+        "state": "in progress"
       },
       {
         "slice": "N7.8",
