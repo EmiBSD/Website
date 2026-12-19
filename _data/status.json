@@ -1,7 +1,7 @@
 {
-  "commit": "74777dd6",
+  "commit": "4cf70fd1",
   "date": "2026-12-19",
-  "at": "N7 (devices) under way: USB, the virtio disks and transports, audio(4), bio(4), AHCI, NVMe, mpi(4), the wired NICs (em, re, vmx) and softraid's RAID 0/1/5/6 in the safe kernel; softraid CRYPTO, sdmmc, ACPI and the SMMU next",
+  "at": "N7 (devices) under way: USB, the virtio disks and transports, audio(4), AHCI, NVMe, mpi(4), the wired NICs (em, re, vmx) and softraid(4) with bio(4) in the safe kernel; sdmmc, rd, vnd, ipmi and GPIO being planned; ACPI and the SMMU next",
   "crates": [
     {
       "name": "kernel",
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 657,
-      "unsafe": 4106,
+      "files": 651,
+      "unsafe": 3894,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -301,9 +301,19 @@
         "state": "done"
       },
       {
+        "slice": "N7.7d",
+        "what": "sdmmc(4) and sdhc(4), SD cards",
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.7e",
+        "what": "rd(4) and vnd(4), the RAM disk and the file-backed disk",
+        "state": "in progress"
+      },
+      {
         "slice": "N7.7f",
         "what": "softraid(4) and bio(4): RAID 0, 1, 5 and 6 in the safe kernel; CRYPTO and RAID 1C onto it",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.8",
@@ -449,6 +459,11 @@
         "slice": "N7.12a",
         "what": "audio(4), the audio layer",
         "state": "done"
+      },
+      {
+        "slice": "N7.12b",
+        "what": "ipmi(4), the GPIO controllers and keys, firmware loading",
+        "state": "in progress"
       },
       {
         "slice": "N7.12c",

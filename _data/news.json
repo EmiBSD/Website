@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-19T01:07:57-03:00",
+  "repo": "Kernel",
+  "title": "softraid(4) and bio(4) now run in the safe kernel (RAID 0, 1, 5 and 6; CRYPTO and RAID 1C on top of it); all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-19T00:28:31-03:00",
   "repo": "Kernel",
   "title": "SATA disks (ahci) and Intel's network cards (em) now run in the safe kernel; all tests green",
