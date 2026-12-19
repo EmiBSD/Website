@@ -1,11 +1,11 @@
 {
-  "commit": "7b93573f",
+  "commit": "43b47cb8",
   "date": "2026-12-19",
-  "at": "N7 (devices) under way: USB, the virtio disks and transports, audio(4), AHCI, NVMe, mpi(4), SD cards, rd and vnd, the wired NICs, softraid(4), ipmi(4), the GPIO keys, ACPI's AML interpreter and the SMMU's core in the safe kernel; the random device and ACPI's devices next",
+  "at": "N7 (devices) under way: USB, the virtio disks and transports, audio(4), AHCI, NVMe, mpi(4), SD cards, rd and vnd, the wired NICs, softraid(4), ipmi(4), the GPIO keys, ACPI's AML interpreter, the SMMU's core and the random device in the safe kernel; ACPI's devices next",
   "crates": [
     {
       "name": "kernel",
-      "files": 604,
+      "files": 605,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,8 +23,8 @@
     },
     {
       "name": "hal",
-      "files": 150,
-      "unsafe": 265,
+      "files": 151,
+      "unsafe": 271,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 623,
-      "unsafe": 3663,
+      "files": 622,
+      "unsafe": 3607,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -323,7 +323,7 @@
       {
         "slice": "N7.7h",
         "what": "the old tree's SCSI edge, which arm64 no longer uses, deleted",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.8",
@@ -498,7 +498,7 @@
       {
         "slice": "N7.13",
         "what": "The random device, `dev/rnd`, last (a security-sensitive area)",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.14",
