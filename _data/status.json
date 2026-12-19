@@ -509,6 +509,21 @@
         "slice": "N7.14",
         "what": "Close: the legacy adapters deleted, `just ci`, `just ci-full`, the comparison with a real OpenBSD",
         "state": "in progress"
+      },
+      {
+        "slice": "N7.14a",
+        "what": "the old tree's last device adapters and arm64's legacy DMA types deleted",
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.14b",
+        "what": "the last 18 drivers onto the kernel's driver model",
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.14c",
+        "what": "acpige(4), an OpenBSD driver the port never had, added as the driver guide's test",
+        "state": "in progress"
       }
     ]
   }
