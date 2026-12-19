@@ -1,11 +1,11 @@
 {
-  "commit": "43b47cb8",
+  "commit": "8c12398f",
   "date": "2026-12-19",
-  "at": "N7 (devices) under way: USB, the virtio disks and transports, audio(4), AHCI, NVMe, mpi(4), SD cards, rd and vnd, the wired NICs, softraid(4), ipmi(4), the GPIO keys, ACPI's AML interpreter, the SMMU's core and the random device in the safe kernel; ACPI's devices next",
+  "at": "N7 (devices) under way: USB, the virtio disks and transports, audio(4), AHCI, NVMe, mpi(4), SD cards, rd and vnd, the wired NICs, softraid(4), ipmi(4), the GPIO keys, all of ACPI on arm64, the SMMU's core and the random device in the safe kernel; the SMMU's last pieces next",
   "crates": [
     {
       "name": "kernel",
-      "files": 605,
+      "files": 611,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 622,
-      "unsafe": 3607,
+      "files": 607,
+      "unsafe": 3439,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -468,7 +468,7 @@
       {
         "slice": "N7.11a",
         "what": "ACPI on arm64: the tables, the AML interpreter and its devices",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.11b",

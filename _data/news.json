@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-19T14:27:29-03:00",
+  "repo": "Kernel",
+  "title": "ACPI on arm64 is done: acpi0 and its devices (PCI host bridges, the IORT, the console's ACPI front) now run in the safe kernel; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-19T13:51:24-03:00",
   "repo": "Kernel",
   "title": "The random device (rnd(4)) now runs in the safe kernel, and the old tree's SCSI edge is gone; all tests green",
