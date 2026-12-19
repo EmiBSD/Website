@@ -317,7 +317,7 @@
       },
       {
         "slice": "N7.7g",
-        "what": "ahci(4) and sdmmc(4): five bugs of OpenBSD's C fixed (port multiplier recovery, SD card timeouts and sector size)",
+        "what": "ahci(4) and sdmmc(4): eight bugs of OpenBSD's C fixed (port multiplier recovery, commands left on a stopped port, SD card timeouts and sector size)",
         "state": "in progress"
       },
       {
@@ -473,6 +473,11 @@
       {
         "slice": "N7.11b",
         "what": "smmu(4), the arm64 IOMMU, and the last of arm64's old bus layer",
+        "state": "done"
+      },
+      {
+        "slice": "N7.11c",
+        "what": "the kernel's own streaming DMA tag: every arm64 driver's DMA without the old tree",
         "state": "in progress"
       },
       {
