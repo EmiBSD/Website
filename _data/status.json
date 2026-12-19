@@ -188,7 +188,7 @@
       {
         "slice": "N7.3d",
         "what": "The virtio transports, and virtio's legacy core out of the old tree (after the virtio disks, the display and PCI)",
-        "state": "pending"
+        "state": "done"
       },
       {
         "slice": "N7.3e",
@@ -283,12 +283,47 @@
       {
         "slice": "N7.7",
         "what": "Storage drivers: nvme, ahci, mpi, sdmmc, rd, vnd, softraid (less its crypto, N8's)",
-        "state": "pending"
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.7a",
+        "what": "nvme(4), the NVMe drives",
+        "state": "done"
+      },
+      {
+        "slice": "N7.7b",
+        "what": "ahci(4) and atascsi, the SATA disks",
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.7c",
+        "what": "mpi(4), the LSI SAS controller",
+        "state": "done"
+      },
+      {
+        "slice": "N7.7f",
+        "what": "softraid(4) and bio(4): RAID 0, 1, 5 and 6 in the safe kernel; CRYPTO and RAID 1C onto it",
+        "state": "in progress"
       },
       {
         "slice": "N7.8",
         "what": "Network drivers: mii, em, vmx, re",
-        "state": "pending"
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.8a",
+        "what": "re(4) and mii(4), Realtek's network card and the PHY layer",
+        "state": "done"
+      },
+      {
+        "slice": "N7.8b",
+        "what": "em(4), Intel's network cards",
+        "state": "in progress"
+      },
+      {
+        "slice": "N7.8c",
+        "what": "vmx(4), VMware's network card",
+        "state": "done"
       },
       {
         "slice": "N7.8d",
@@ -376,6 +411,26 @@
         "state": "done"
       },
       {
+        "slice": "N7.10b",
+        "what": "hid(4) and its USB drivers: keyboard, mouse, tablet",
+        "state": "done"
+      },
+      {
+        "slice": "N7.10c",
+        "what": "umass(4), USB storage",
+        "state": "done"
+      },
+      {
+        "slice": "N7.10d",
+        "what": "uaudio(4), USB audio",
+        "state": "done"
+      },
+      {
+        "slice": "N7.10e",
+        "what": "ucom(4), uftdi(4), ugen(4) and cdce(4): USB serial, generic and Ethernet",
+        "state": "done"
+      },
+      {
         "slice": "N7.10",
         "what": "USB: the drivers on the bus (hid, umass, ucom, ugen, cdce, uaudio)",
         "state": "in progress"
@@ -389,6 +444,16 @@
         "slice": "N7.12",
         "what": "The small buses and audio: audio, azalia, ipmi, GPIO, firmware loading",
         "state": "in progress"
+      },
+      {
+        "slice": "N7.12a",
+        "what": "audio(4), the audio layer",
+        "state": "done"
+      },
+      {
+        "slice": "N7.12c",
+        "what": "azalia(4), HD audio",
+        "state": "done"
       },
       {
         "slice": "N7.13",
