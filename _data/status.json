@@ -1,11 +1,11 @@
 {
-  "commit": "ca6933e9",
-  "date": "2026-12-17",
-  "at": "N7 (devices) under way: USB, the virtio disks, audio(4), bio(4), mpi(4), vmx(4), NVMe and softraid's RAID 0/1/5/6 written in the safe kernel; the virtio transports, AHCI and the wired NICs next",
+  "commit": "f00ca210",
+  "date": "2026-12-18",
+  "at": "N7 (devices) under way: USB, the virtio disks and transports, audio(4), bio(4), mpi(4), vmx(4), re(4), NVMe and softraid's RAID 0/1/5/6 in the safe kernel; AHCI, em(4) and softraid CRYPTO next",
   "crates": [
     {
       "name": "kernel",
-      "files": 534,
+      "files": 550,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 689,
-      "unsafe": 4455,
+      "files": 669,
+      "unsafe": 4304,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
