@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-19T21:40:23-03:00",
+  "repo": "Kernel",
+  "title": "Every arm64 driver now runs on the safe kernel's typed driver model, the old tree's device glue is gone, and acpige(4), a driver the port never had, was added to test the driver guide; all tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-19T18:45:50-03:00",
   "repo": "Kernel",
   "title": "DMA on arm64 is now the safe kernel's own: every bus hands its drivers the kernel's DMA tag, and the old tree's DMA code is gone; all tests green",
