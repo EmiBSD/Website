@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-20T19:58:56-03:00",
+  "repo": "Kernel",
+  "title": "N8 has started: the three futex benchmark rows N7 left over their limit are back under it, release code unchanged; build green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-20T17:15:46-03:00",
   "repo": "Kernel",
   "title": "N8, the security subsystems (pf, IPsec, WireGuard, crypto, pledge, exec), is planned in 34 slices; work starts on 2026-12-23",
