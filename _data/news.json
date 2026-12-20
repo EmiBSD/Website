@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-20T17:15:46-03:00",
+  "repo": "Kernel",
+  "title": "N8, the security subsystems (pf, IPsec, WireGuard, crypto, pledge, exec), is planned in 34 slices; work starts on 2026-12-23",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-20T12:55:39-03:00",
   "repo": "Kernel",
   "title": "N7, devices, is met: every arm64 driver now runs on the safe kernel, and all closing checks passed",

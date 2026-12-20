@@ -1,7 +1,7 @@
 {
-  "commit": "701f187b",
+  "commit": "e439fff5",
   "date": "2026-12-20",
-  "at": "N7, devices, is met (2026-12-20, tag n7-devices): every arm64 driver runs on the safe kernel; N8, security subsystems, is next",
+  "at": "N8, security subsystems, is planned: 34 slices, starting 2026-12-23",
   "crates": [
     {
       "name": "kernel",
@@ -129,402 +129,177 @@
     }
   ],
   "next": {
-    "name": "N7",
+    "name": "N8",
     "slices": [
       {
-        "slice": "N7.0",
-        "what": "Bus primitives in `hal`: typed device registers (`Mmio`) and owned DMA memory (`DmaBuf`) with their cache maintenance; device mappings only through the kernel map",
+        "slice": "N8.0a",
+        "what": "Documents and records brought in line with the plan",
         "state": "done"
       },
       {
-        "slice": "N7.1a",
-        "what": "Autoconfiguration in the kernel: attach, detach, the unit tables, the deferred and mountroot queues; the driver model's two bridges",
-        "state": "done"
-      },
-      {
-        "slice": "N7.1b",
-        "what": "The small device services: event counters, sensors, the watchdog, the clock helpers",
-        "state": "done"
-      },
-      {
-        "slice": "N7.1c",
-        "what": "userconf, the boot-time device editor",
-        "state": "done"
-      },
-      {
-        "slice": "N7.1d",
-        "what": "The disk: disklabels, the disk statistics, the disk map",
-        "state": "done"
-      },
-      {
-        "slice": "N7.2a",
-        "what": "Interrupts on arm64: the interrupt core, the GICv2 (`ampintc`) and the GICv3 (`agintc`) with their MSI controllers",
-        "state": "done"
-      },
-      {
-        "slice": "N7.2b",
-        "what": "The device-tree reader, the mixed tree of new and legacy drivers, the root bus and `simplebus`, PSCI, EFI, the clock chip and the generic timer",
-        "state": "done"
-      },
-      {
-        "slice": "N7.2c",
-        "what": "The cpu driver: ID registers and starting the secondary CPUs",
-        "state": "done"
-      },
-      {
-        "slice": "N7.3a",
-        "what": "virtio, the bus QEMU's devices sit on: the core, viornd and viomb",
-        "state": "done"
-      },
-      {
-        "slice": "N7.3b",
-        "what": "vio(4), the virtio network driver",
-        "state": "done"
-      },
-      {
-        "slice": "N7.3c",
-        "what": "The console and the device switch: pluart, viocon, cons",
-        "state": "done"
-      },
-      {
-        "slice": "N7.3d",
-        "what": "The virtio transports, and virtio's legacy core out of the old tree (after the virtio disks, the display and PCI)",
-        "state": "done"
-      },
-      {
-        "slice": "N7.3e",
-        "what": "The device-tree clocks (`ofw_clock`), `hw.cpuspeed`, and the serial console's terminal fix",
-        "state": "done"
-      },
-      {
-        "slice": "N7.4a",
-        "what": "The SCSI midlayer",
-        "state": "done"
-      },
-      {
-        "slice": "N7.4b",
-        "what": "sd(4) and cd(4), the SCSI disk and CD drivers",
-        "state": "done"
-      },
-      {
-        "slice": "N7.4.0",
-        "what": "Ground work: the SCSI baseline boot lines, the PC-only SCSI and ATA drivers set apart, a benchmark of the old path",
-        "state": "done"
-      },
-      {
-        "slice": "N7.4p",
-        "what": "The disk buffer queue given a typed owner",
-        "state": "done"
-      },
-      {
-        "slice": "N7.4d",
-        "what": "SCSI's data: the command and ioctl structures in the safe kernel",
-        "state": "done"
-      },
-      {
-        "slice": "N7.4a1",
-        "what": "The SCSI midlayer: its types, pools and transfers",
-        "state": "done"
-      },
-      {
-        "slice": "N7.4a2",
-        "what": "The SCSI midlayer: bus probe, detach, quirks and its ioctls",
-        "state": "done"
-      },
-      {
-        "slice": "N7.4b1",
-        "what": "sd(4), the SCSI disk driver",
-        "state": "done"
-      },
-      {
-        "slice": "N7.4b2",
-        "what": "cd(4), the SCSI CD driver",
-        "state": "done"
-      },
-      {
-        "slice": "N7.4f",
-        "what": "The switch: the image runs the kernel's SCSI and the old copies go",
-        "state": "done"
-      },
-      {
-        "slice": "N7.4c",
-        "what": "vioblk and vioscsi, the virtio disks",
-        "state": "done"
-      },
-      {
-        "slice": "N7.5",
-        "what": "PCI: the bus core, the host bridge, PCI-PCI bridges, virtio over PCI",
-        "state": "done"
-      },
-      {
-        "slice": "N7.5a",
-        "what": "PCI's types, its chipset interface and the bus core in the safe kernel",
-        "state": "done"
-      },
-      {
-        "slice": "N7.5b",
-        "what": "pciecam, the arm64 PCI host bridge, and MSI interrupts",
-        "state": "done"
-      },
-      {
-        "slice": "N7.5c",
-        "what": "ppb(4), the PCI-PCI bridges",
-        "state": "done"
-      },
-      {
-        "slice": "N7.5d",
-        "what": "The switch: the image runs the kernel's PCI and the old copies go",
-        "state": "done"
-      },
-      {
-        "slice": "N7.6",
-        "what": "The driver model written down (`DRIVERS.md`) from virtio, and its checker",
-        "state": "done"
-      },
-      {
-        "slice": "N7.7",
-        "what": "Storage drivers: nvme, ahci, mpi, sdmmc, rd, vnd, softraid (less its crypto, N8's)",
-        "state": "done"
-      },
-      {
-        "slice": "N7.7a",
-        "what": "nvme(4), the NVMe drives",
-        "state": "done"
-      },
-      {
-        "slice": "N7.7b",
-        "what": "ahci(4) and atascsi, the SATA disks",
-        "state": "done"
-      },
-      {
-        "slice": "N7.7c",
-        "what": "mpi(4), the LSI SAS controller",
-        "state": "done"
-      },
-      {
-        "slice": "N7.7d",
-        "what": "sdmmc(4) and sdhc(4), SD cards",
-        "state": "done"
-      },
-      {
-        "slice": "N7.7e",
-        "what": "rd(4) and vnd(4), the RAM disk and the file-backed disk",
-        "state": "done"
-      },
-      {
-        "slice": "N7.7f",
-        "what": "softraid(4) and bio(4): RAID 0, 1, 5 and 6 in the safe kernel; CRYPTO and RAID 1C onto it",
-        "state": "done"
-      },
-      {
-        "slice": "N7.7g",
-        "what": "ahci(4) and sdmmc(4): eight bugs of OpenBSD's C fixed (port multiplier recovery, commands left on a stopped port, SD card timeouts and sector size)",
-        "state": "done"
-      },
-      {
-        "slice": "N7.7h",
-        "what": "the old tree's SCSI edge, which arm64 no longer uses, deleted",
-        "state": "done"
-      },
-      {
-        "slice": "N7.8",
-        "what": "Network drivers: mii, em, vmx, re",
-        "state": "done"
-      },
-      {
-        "slice": "N7.8a",
-        "what": "re(4) and mii(4), Realtek's network card and the PHY layer",
-        "state": "done"
-      },
-      {
-        "slice": "N7.8b",
-        "what": "em(4), Intel's network cards",
-        "state": "done"
-      },
-      {
-        "slice": "N7.8c",
-        "what": "vmx(4), VMware's network card",
-        "state": "done"
-      },
-      {
-        "slice": "N7.8d",
-        "what": "vlan(4) and svlan(4), written from OpenBSD's C, and a TCP interface-reference leak fixed",
-        "state": "done"
-      },
-      {
-        "slice": "N7.8e",
-        "what": "Two slips of OpenBSD's vlan fixed: an all-zero `lladdr`, and `UP` left set by a failed request",
-        "state": "done"
-      },
-      {
-        "slice": "N7.9b1",
-        "what": "The console table and the wscons event queue",
-        "state": "done"
-      },
-      {
-        "slice": "N7.9b2",
-        "what": "The terminal emulators (vt100 and dumb)",
-        "state": "done"
+        "slice": "N8.0b",
+        "what": "Coverage first: new smoke steps and OpenBSD comparisons for pf, IPsec, WireGuard and softraid, green on the old code",
+        "state": "pending"
       },
       {
-        "slice": "N7.9b3",
-        "what": "The display and the input multiplexer: wsdisplay, wsmux, the USL compat",
-        "state": "done"
+        "slice": "N8.0c",
+        "what": "Benchmarks first: the old code's timings for pf, IPsec, WireGuard and exec",
+        "state": "pending"
       },
       {
-        "slice": "N7.9b4a",
-        "what": "The keyboard: wskbd, its keymaps and raw mode",
-        "state": "done"
+        "slice": "N8.0d",
+        "what": "The wire structures of pf, PF_KEY and WireGuard into `sysdefs`",
+        "state": "pending"
       },
       {
-        "slice": "N7.9b4b",
-        "what": "The mouse and touchpad: wsmouse and wstpad",
-        "state": "done"
+        "slice": "N8.1",
+        "what": "The crypto primitives into a leaf crate of their own, with a guaranteed key wipe",
+        "state": "pending"
       },
       {
-        "slice": "N7.9b5",
-        "what": "The switch: the image runs the kernel's wscons and the old copies go",
-        "state": "done"
+        "slice": "N8.2",
+        "what": "crypto(9), the kernel's crypto framework",
+        "state": "pending"
       },
       {
-        "slice": "N7.9b6",
-        "what": "USB mouse, tablet and keyboard: a failed open no longer leaves the device busy (an OpenBSD slip)",
-        "state": "done"
+        "slice": "N8.3",
+        "what": "softraid's CRYPTO and RAID 1C disciplines",
+        "state": "pending"
       },
       {
-        "slice": "N7.9a/c",
-        "what": "rasops, the fonts, and the frame buffers (simplefb, viogpu)",
-        "state": "done"
+        "slice": "N8.4a",
+        "what": "WireGuard's handshake and cookies",
+        "state": "pending"
       },
       {
-        "slice": "N7.9ac0",
-        "what": "Two new boot tests first: the frame buffer as console, and loading a font from userland",
-        "state": "done"
+        "slice": "N8.4b",
+        "what": "wg(4), the WireGuard interface",
+        "state": "pending"
       },
       {
-        "slice": "N7.9ac1",
-        "what": "The frame buffer region in the hardware layer, and the font list in the safe kernel",
-        "state": "done"
+        "slice": "N8.5a0",
+        "what": "Pinned queues and trees in `hal` for pf's objects",
+        "state": "pending"
       },
       {
-        "slice": "N7.9ac2",
-        "what": "rasops, the console drawing code, and its 32-bit depth",
-        "state": "done"
+        "slice": "N8.5a",
+        "what": "pf's types and locks",
+        "state": "pending"
       },
       {
-        "slice": "N7.9ac3",
-        "what": "rasops at the other pixel depths",
-        "state": "done"
+        "slice": "N8.5b",
+        "what": "pf's tables",
+        "state": "pending"
       },
       {
-        "slice": "N7.9ac4",
-        "what": "simplefb and viogpu in the kernel, and the old display code out",
-        "state": "done"
+        "slice": "N8.5c",
+        "what": "pf's rulesets, OS fingerprints and interfaces",
+        "state": "pending"
       },
       {
-        "slice": "N7.bugs1",
-        "what": "OpenBSD slips kept until now: the invisible ones fixed, the visible ones taken to a decision",
-        "state": "done"
+        "slice": "N8.5d",
+        "what": "The queue disciplines: hfsc and fq_codel",
+        "state": "pending"
       },
       {
-        "slice": "N7.10a",
-        "what": "USB: the bus, the hub and the four host controllers (xhci, ehci, ohci, uhci)",
-        "state": "done"
+        "slice": "N8.5e",
+        "what": "pf's state table, source nodes and purge",
+        "state": "pending"
       },
       {
-        "slice": "N7.10b",
-        "what": "hid(4) and its USB drivers: keyboard, mouse, tablet",
-        "state": "done"
+        "slice": "N8.5f",
+        "what": "pf's packet normalization",
+        "state": "pending"
       },
       {
-        "slice": "N7.10c",
-        "what": "umass(4), USB storage",
-        "state": "done"
+        "slice": "N8.5g1",
+        "what": "pf's rule evaluation and state creation",
+        "state": "pending"
       },
       {
-        "slice": "N7.10d",
-        "what": "uaudio(4), USB audio",
-        "state": "done"
+        "slice": "N8.5g2",
+        "what": "pf's packet path: TCP tracking, synproxy, ICMP",
+        "state": "pending"
       },
       {
-        "slice": "N7.10e",
-        "what": "ucom(4), uftdi(4), ugen(4) and cdce(4): USB serial, generic and Ethernet",
-        "state": "done"
+        "slice": "N8.5h",
+        "what": "/dev/pf and its ioctls",
+        "state": "pending"
       },
       {
-        "slice": "N7.10z",
-        "what": "USB's last legacy edge out of the old tree",
-        "state": "done"
+        "slice": "N8.5i",
+        "what": "pflog(4) and pflow(4)",
+        "state": "pending"
       },
       {
-        "slice": "N7.10",
-        "what": "USB: the drivers on the bus (hid, umass, ucom, ugen, cdce, uaudio)",
-        "state": "done"
+        "slice": "N8.5j",
+        "what": "pfsync(4)",
+        "state": "pending"
       },
       {
-        "slice": "N7.11",
-        "what": "ACPI and the arm64 SMMU",
-        "state": "done"
+        "slice": "N8.6a",
+        "what": "PF_KEY's message parsing",
+        "state": "pending"
       },
       {
-        "slice": "N7.11a",
-        "what": "ACPI on arm64: the tables, the AML interpreter and its devices",
-        "state": "done"
+        "slice": "N8.6b",
+        "what": "IPsec's security associations and policy",
+        "state": "pending"
       },
       {
-        "slice": "N7.11b",
-        "what": "smmu(4), the arm64 IOMMU, and the last of arm64's old bus layer",
-        "state": "done"
+        "slice": "N8.6c1",
+        "what": "ESP, AH, IPComp and TCP-MD5",
+        "state": "pending"
       },
       {
-        "slice": "N7.11c",
-        "what": "the kernel's own streaming DMA tag: every arm64 driver's DMA without the old tree",
-        "state": "done"
+        "slice": "N8.6c2",
+        "what": "IPsec input and output, IP-in-IP, enc(4)",
+        "state": "pending"
       },
       {
-        "slice": "N7.12",
-        "what": "The small buses and audio: audio, azalia, ipmi, GPIO, firmware loading",
-        "state": "done"
+        "slice": "N8.6d",
+        "what": "The PF_KEY socket",
+        "state": "pending"
       },
       {
-        "slice": "N7.12a",
-        "what": "audio(4), the audio layer",
-        "state": "done"
+        "slice": "N8.7",
+        "what": "The switch: the image runs the new pf and IPsec, the old copies go",
+        "state": "pending"
       },
       {
-        "slice": "N7.12b",
-        "what": "ipmi(4), the GPIO controllers and keys, firmware loading",
-        "state": "done"
+        "slice": "N8.8a",
+        "what": "The device switch's roles in the kernel",
+        "state": "pending"
       },
       {
-        "slice": "N7.12c",
-        "what": "azalia(4), HD audio",
-        "state": "done"
+        "slice": "N8.8b",
+        "what": "The 22 device shims into their drivers",
+        "state": "pending"
       },
       {
-        "slice": "N7.13",
-        "what": "The random device, `dev/rnd`, last (a security-sensitive area)",
-        "state": "done"
+        "slice": "N8.9a",
+        "what": "unveil(2)",
+        "state": "pending"
       },
       {
-        "slice": "N7.14",
-        "what": "Close: the legacy adapters deleted, `just ci`, `just ci-full`, the comparison with a real OpenBSD",
-        "state": "done"
+        "slice": "N8.9b",
+        "what": "exec and the ELF loader",
+        "state": "pending"
       },
       {
-        "slice": "N7.14a",
-        "what": "the old tree's last device adapters and arm64's legacy DMA types deleted",
-        "state": "done"
+        "slice": "N8.9c",
+        "what": "pledge(2)",
+        "state": "pending"
       },
       {
-        "slice": "N7.14b",
-        "what": "the last 18 drivers onto the kernel's driver model",
-        "state": "done"
+        "slice": "N8.9d",
+        "what": "Core dumps, written from OpenBSD's C",
+        "state": "pending"
       },
       {
-        "slice": "N7.14c",
-        "what": "acpige(4), an OpenBSD driver the port never had, added as the driver guide's test",
-        "state": "done"
+        "slice": "N8.10",
+        "what": "Close: every check, the comparison with OpenBSD, the tag",
+        "state": "pending"
       }
     ]
   }
