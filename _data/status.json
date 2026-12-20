@@ -1,7 +1,7 @@
 {
   "commit": "e439fff5",
   "date": "2026-12-20",
-  "at": "N8, security subsystems, is planned: 34 slices, starting 2026-12-23",
+  "at": "N8, security subsystems, has started: first, the three benchmark rows N7 left over its limit",
   "crates": [
     {
       "name": "kernel",
