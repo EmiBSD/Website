@@ -1,7 +1,7 @@
 {
   "commit": "701f187b",
   "date": "2026-12-20",
-  "at": "N7, devices, is met (2026-12-20): every arm64 driver runs on the safe kernel; N8, security subsystems, is next",
+  "at": "N7, devices, is met (2026-12-20, tag n7-devices): every arm64 driver runs on the safe kernel; N8, security subsystems, is next",
   "crates": [
     {
       "name": "kernel",
@@ -98,7 +98,8 @@
       "name": "N7",
       "title": "Devices",
       "scope": "the driver model, then every bus and driver",
-      "date": "2026-12-20T12:55:11-03:00"
+      "date": "2026-12-20T12:55:11-03:00",
+      "url": "https://github.com/EmiBSD/Kernel/releases/tag/n7-devices"
     },
     {
       "name": "N8",
