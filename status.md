@@ -40,9 +40,12 @@ Each line is checked by a scripted QEMU boot, the smoke tests, at every mileston
 
 ## {{ s.next.name }}, the milestone in progress
 
-N7 moves every device driver QEMU's arm64 machine uses out of the LandingZone tree into the safe kernel, about 418,000 lines, the random device last.
+N8 moves the security subsystems out of the LandingZone tree into the safe kernel: the crypto
+framework, softraid's encryption, WireGuard, pf, IPsec, the device switch, unveil, exec and
+pledge, about 100,000 lines and 965 `unsafe`. pf and IPsec are built beside the old copies and
+switched over together at N8.7. Work starts on 2026-12-23.
 
-The slices below are N7's plan of 2026-11-26; a slice may be split or renumbered when it starts.
+The slices below are N8's plan of 2026-12-20; a slice may be split or renumbered when it starts.
 
 | Slice | What moves | State |
 |---|---|---|
@@ -52,9 +55,9 @@ The slices below are N7's plan of 2026-11-26; a slice may be split or renumbered
 
 N12.1, a performance slice brought forward, made the walks over a process's memory map 36-80 % faster.
 
-N6, the milestone before, closed on 2026-11-26; its results are in
-[its news entry]({{ '/news/2026/11/26/n6-met/' | relative_url }}). N5's are in
-[its own]({{ '/news/2026/11/07/n5-met/' | relative_url }}).
+N7, the milestone before, closed on 2026-12-20: every arm64 driver now runs on the safe kernel
+([tag n7-devices](https://github.com/EmiBSD/Kernel/releases/tag/n7-devices)). N6's results are in
+[its news entry]({{ '/news/2026/11/26/n6-met/' | relative_url }}).
 
 ## The crates today
 

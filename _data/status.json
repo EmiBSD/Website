@@ -104,7 +104,8 @@
     {
       "name": "N8",
       "title": "Security subsystems",
-      "scope": "pf, IPsec, WireGuard, pledge, unveil, exec, the crypto framework"
+      "scope": "pf, IPsec, WireGuard, pledge, unveil, exec, the crypto framework",
+      "state": "planned, from 2026-12-23"
     },
     {
       "name": "N9",
