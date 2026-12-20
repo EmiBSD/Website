@@ -1,7 +1,7 @@
 {
-  "commit": "5f52d0f4",
+  "commit": "627ecc4b",
   "date": "2026-12-20",
-  "at": "N8, security subsystems, is under way: the benchmark rows N7 left open are fixed, the wire structures are moving next",
+  "at": "N8, security subsystems, is under way: the wire structures are in `sysdefs`, the old code's timings are being recorded",
   "crates": [
     {
       "name": "kernel",
@@ -29,7 +29,7 @@
     },
     {
       "name": "lib",
-      "files": 141,
+      "files": 152,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern` and `libz`, under every layer"
     },
@@ -37,7 +37,7 @@
       "name": "bsd",
       "label": "the LandingZone tree",
       "files": 598,
-      "unsafe": 3353,
+      "unsafe": 3303,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -150,12 +150,12 @@
       {
         "slice": "N8.0c",
         "what": "Benchmarks first: the old code's timings for pf, IPsec, WireGuard and exec",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N8.0d",
         "what": "The wire structures of pf, PF_KEY and WireGuard into `sysdefs`",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.1",
