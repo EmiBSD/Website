@@ -1,7 +1,7 @@
 {
-  "commit": "b5a638d8",
-  "date": "2026-12-19",
-  "at": "N7 (devices): no hand-written legacy driver is left on arm64; the milestone's closing runs next",
+  "commit": "701f187b",
+  "date": "2026-12-20",
+  "at": "N7, devices, is met (2026-12-20): every arm64 driver runs on the safe kernel; N8, security subsystems, is next",
   "crates": [
     {
       "name": "kernel",
@@ -98,7 +98,7 @@
       "name": "N7",
       "title": "Devices",
       "scope": "the driver model, then every bus and driver",
-      "state": "in progress"
+      "date": "2026-12-20T12:55:11-03:00"
     },
     {
       "name": "N8",
@@ -508,7 +508,7 @@
       {
         "slice": "N7.14",
         "what": "Close: the legacy adapters deleted, `just ci`, `just ci-full`, the comparison with a real OpenBSD",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N7.14a",
