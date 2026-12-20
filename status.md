@@ -43,7 +43,7 @@ Each line is checked by a scripted QEMU boot, the smoke tests, at every mileston
 N8 moves the security subsystems out of the LandingZone tree into the safe kernel: the crypto
 framework, softraid's encryption, WireGuard, pf, IPsec, the device switch, unveil, exec and
 pledge, about 100,000 lines and 965 `unsafe`. pf and IPsec are built beside the old copies and
-switched over together at N8.7. Work starts on 2026-12-23.
+switched over together at N8.7. Work started on 2026-12-20.
 
 The slices below are N8's plan of 2026-12-20; a slice may be split or renumbered when it starts.
 
