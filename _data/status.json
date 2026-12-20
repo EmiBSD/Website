@@ -138,6 +138,11 @@
         "state": "done"
       },
       {
+        "slice": "N8.0e",
+        "what": "The three futex benchmark rows N7 left over their limit, fixed before the new baseline",
+        "state": "in progress"
+      },
+      {
         "slice": "N8.0b",
         "what": "Coverage first: new smoke steps and OpenBSD comparisons for pf, IPsec, WireGuard and softraid, green on the old code",
         "state": "pending"
