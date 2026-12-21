@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T06:48:04-03:00",
+  "repo": "Kernel",
+  "title": "N8.5a done: pf's data model (states, keys, rules, locks, the tag table) now exists in the safe kernel beside the running pf, with no `unsafe`; the work recorded three bugs in OpenBSD's C, one of them a reference leak",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-21T02:57:59-03:00",
   "repo": "Kernel",
   "title": "N8.5a0 done: `hal` gains the pinned queue, tree and set-once slot that pf will stand on, with 2 new `unsafe` lines where 12 to 18 were budgeted; two reviews found and closed two memory-safety holes before the merge",

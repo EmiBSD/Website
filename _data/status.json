@@ -1,11 +1,11 @@
 {
-  "commit": "4f302965",
+  "commit": "23717e7d",
   "date": "2026-12-21",
-  "at": "N8, security subsystems, is under way: `hal` now has the pinned queues and trees pf needs, and pf's types and locks are being written on them",
+  "at": "N8, security subsystems, is under way: pf's data model is written in the kernel, unwired beside the running one, and PF_KEY's message parser is next",
   "crates": [
     {
       "name": "kernel",
-      "files": 597,
+      "files": 602,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -190,7 +190,7 @@
       {
         "slice": "N8.5a",
         "what": "pf's types and locks",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.5b",
@@ -245,7 +245,7 @@
       {
         "slice": "N8.6a",
         "what": "PF_KEY's message parsing",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N8.6b",
