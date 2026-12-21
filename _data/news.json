@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T00:25:50-03:00",
+  "repo": "Kernel",
+  "title": "N8.1 done: the 22 cryptographic primitives now live in one leaf crate, `sys/lib/crypto/`, and every key is wiped with stores the compiler cannot remove; no `unsafe` added, 148 vector tests green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-20T23:39:42-03:00",
   "repo": "Kernel",
   "title": "N8.0b done: new smoke steps and OpenBSD comparisons now watch pf, IPsec, WireGuard, softraid, pledge and exec before any of that code moves; all green on the old code, 0 unexpected differences in 217 steps",

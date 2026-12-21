@@ -1,11 +1,11 @@
 {
-  "commit": "7f8a7635",
-  "date": "2026-12-20",
-  "at": "N8, security subsystems, is under way: the groundwork is done and the crypto primitives are moving into a leaf crate of their own",
+  "commit": "4f2a0e6a",
+  "date": "2026-12-21",
+  "at": "N8, security subsystems, is under way: the crypto primitives are in a leaf crate of their own, and the device switch's roles are being written",
   "crates": [
     {
       "name": "kernel",
-      "files": 613,
+      "files": 596,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -29,14 +29,14 @@
     },
     {
       "name": "lib",
-      "files": 152,
+      "files": 183,
       "unsafe": 0,
-      "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern` and `libz`, under every layer"
+      "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern`, `libz` and `crypto`"
     },
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 598,
+      "files": 596,
       "unsafe": 3303,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
@@ -160,7 +160,7 @@
       {
         "slice": "N8.1",
         "what": "The crypto primitives into a leaf crate of their own, with a guaranteed key wipe",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.2",
@@ -275,7 +275,7 @@
       {
         "slice": "N8.8a",
         "what": "The device switch's roles in the kernel",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N8.8b",
