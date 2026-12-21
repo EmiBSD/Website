@@ -1,7 +1,7 @@
 {
-  "commit": "3f7a706d",
+  "commit": "4f302965",
   "date": "2026-12-21",
-  "at": "N8, security subsystems, is under way: the device switch now dispatches through typed roles, and the pinned queues and trees pf needs are being written in `hal`",
+  "at": "N8, security subsystems, is under way: `hal` now has the pinned queues and trees pf needs, and pf's types and locks are being written on them",
   "crates": [
     {
       "name": "kernel",
@@ -23,8 +23,8 @@
     },
     {
       "name": "hal",
-      "files": 151,
-      "unsafe": 273,
+      "files": 153,
+      "unsafe": 275,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -185,12 +185,12 @@
       {
         "slice": "N8.5a0",
         "what": "Pinned queues and trees in `hal` for pf's objects",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.5a",
         "what": "pf's types and locks",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N8.5b",
