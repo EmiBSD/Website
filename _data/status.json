@@ -1,7 +1,7 @@
 {
-  "commit": "627ecc4b",
+  "commit": "9b7fa210",
   "date": "2026-12-20",
-  "at": "N8, security subsystems, is under way: the wire structures are in `sysdefs`, the old code's timings are being recorded",
+  "at": "N8, security subsystems, is under way: the old code's timings are recorded, the new smoke and comparison coverage is being written",
   "crates": [
     {
       "name": "kernel",
@@ -145,12 +145,12 @@
       {
         "slice": "N8.0b",
         "what": "Coverage first: new smoke steps and OpenBSD comparisons for pf, IPsec, WireGuard and softraid, green on the old code",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N8.0c",
         "what": "Benchmarks first: the old code's timings for pf, IPsec, WireGuard and exec",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.0d",

@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-20T22:11:52-03:00",
+  "repo": "Kernel",
+  "title": "N8.0c done: twelve benchmark rows record what pf, IPsec, WireGuard, pledge, unveil and exec cost today, before any of that code moves; build green",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-20T20:51:36-03:00",
   "repo": "Kernel",
   "title": "N8.0d done: the structures pf, PF_KEY, IPsec and WireGuard share with userland now have one checked definition in `sysdefs`; bsd 3353 -> 3303 unsafe, build and tests green",
