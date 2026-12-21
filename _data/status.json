@@ -1,7 +1,7 @@
 {
-  "commit": "9b7fa210",
+  "commit": "7f8a7635",
   "date": "2026-12-20",
-  "at": "N8, security subsystems, is under way: the old code's timings are recorded, the new smoke and comparison coverage is being written",
+  "at": "N8, security subsystems, is under way: the groundwork is done and the crypto primitives are moving into a leaf crate of their own",
   "crates": [
     {
       "name": "kernel",
@@ -145,7 +145,7 @@
       {
         "slice": "N8.0b",
         "what": "Coverage first: new smoke steps and OpenBSD comparisons for pf, IPsec, WireGuard and softraid, green on the old code",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.0c",
@@ -160,7 +160,7 @@
       {
         "slice": "N8.1",
         "what": "The crypto primitives into a leaf crate of their own, with a guaranteed key wipe",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N8.2",

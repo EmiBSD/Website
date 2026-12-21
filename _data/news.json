@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-20T23:39:42-03:00",
+  "repo": "Kernel",
+  "title": "N8.0b done: new smoke steps and OpenBSD comparisons now watch pf, IPsec, WireGuard, softraid, pledge and exec before any of that code moves; all green on the old code, 0 unexpected differences in 217 steps",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-20T22:11:52-03:00",
   "repo": "Kernel",
   "title": "N8.0c done: twelve benchmark rows record what pf, IPsec, WireGuard, pledge, unveil and exec cost today, before any of that code moves; build green",
