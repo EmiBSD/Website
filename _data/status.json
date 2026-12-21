@@ -1,11 +1,11 @@
 {
-  "commit": "23717e7d",
+  "commit": "ad266798",
   "date": "2026-12-21",
-  "at": "N8, security subsystems, is under way: pf's data model is written in the kernel, unwired beside the running one, and PF_KEY's message parser is next",
+  "at": "N8, security subsystems, is under way: PF_KEY's message parser is written in the safe kernel, unwired beside the running one, and the crypto framework is next",
   "crates": [
     {
       "name": "kernel",
-      "files": 602,
+      "files": 604,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -37,7 +37,7 @@
       "name": "bsd",
       "label": "the LandingZone tree",
       "files": 596,
-      "unsafe": 3303,
+      "unsafe": 3295,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -165,7 +165,7 @@
       {
         "slice": "N8.2",
         "what": "crypto(9), the kernel's crypto framework",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N8.3",
@@ -245,7 +245,7 @@
       {
         "slice": "N8.6a",
         "what": "PF_KEY's message parsing",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.6b",
