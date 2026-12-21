@@ -1,11 +1,11 @@
 {
-  "commit": "4f2a0e6a",
+  "commit": "3f7a706d",
   "date": "2026-12-21",
-  "at": "N8, security subsystems, is under way: the crypto primitives are in a leaf crate of their own, and the device switch's roles are being written",
+  "at": "N8, security subsystems, is under way: the device switch now dispatches through typed roles, and the pinned queues and trees pf needs are being written in `hal`",
   "crates": [
     {
       "name": "kernel",
-      "files": 596,
+      "files": 597,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -185,7 +185,7 @@
       {
         "slice": "N8.5a0",
         "what": "Pinned queues and trees in `hal` for pf's objects",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N8.5a",
@@ -275,7 +275,7 @@
       {
         "slice": "N8.8a",
         "what": "The device switch's roles in the kernel",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.8b",

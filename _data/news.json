@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T01:32:19-03:00",
+  "repo": "Kernel",
+  "title": "N8.8a done: the device switch's rows are now typed roles and audio(4) is the first native one; pledge's audio check compares a type instead of a function address, with a test proving both agree on every major",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-21T00:25:50-03:00",
   "repo": "Kernel",
   "title": "N8.1 done: the 22 cryptographic primitives now live in one leaf crate, `sys/lib/crypto/`, and every key is wiped with stores the compiler cannot remove; no `unsafe` added, 148 vector tests green",
