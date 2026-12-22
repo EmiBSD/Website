@@ -1,5 +1,11 @@
 [
  {
+    "date": "2026-12-22T13:40:00-03:00",
+    "repo": "Kernel",
+    "title": "N8.5j started: pfsync(4), which keeps two firewalls' states in step, is being written in the safe kernel",
+    "url": "https://github.com/EmiBSD/Kernel"
+  },
+  {
     "date": "2026-12-22T13:39:00-03:00",
     "repo": "Kernel",
     "title": "N8.1b merged: the crypto code no longer leaves keys on the kernel stack, and six leftovers of OpenBSD's own C are wiped too",
