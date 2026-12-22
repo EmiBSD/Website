@@ -163,6 +163,11 @@
         "state": "done"
       },
       {
+        "slice": "N8.1b",
+        "what": "No key left on the kernel stack: copies the compiler makes and nobody wipes",
+        "state": "in progress"
+      },
+      {
         "slice": "N8.2",
         "what": "crypto(9), the kernel's crypto framework",
         "state": "done"
