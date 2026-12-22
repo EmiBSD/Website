@@ -1,5 +1,11 @@
 [
  {
+    "date": "2026-12-22T14:27:00-03:00",
+    "repo": "Kernel",
+    "title": "N8.9a merged: unveil(2) runs in the safe kernel; pledge(2) (N8.9c) starts",
+    "url": "https://github.com/EmiBSD/Kernel"
+  },
+  {
     "date": "2026-12-22T14:06:00-03:00",
     "repo": "Kernel",
     "title": "N8.9a in review: unveil(2) is written in the safe kernel and runs in test boots; four bugs of the C are fixed",
