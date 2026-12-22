@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 560,
-      "unsafe": 3250,
+      "files": 558,
+      "unsafe": 3127,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
