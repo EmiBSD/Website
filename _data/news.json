@@ -1,5 +1,11 @@
 [
  {
+    "date": "2026-12-22T14:29:00-03:00",
+    "repo": "Kernel",
+    "title": "N8.6c1 continues: ESP and IPComp, IPsec's encryption and compression, are being written in the safe kernel",
+    "url": "https://github.com/EmiBSD/Kernel"
+  },
+  {
     "date": "2026-12-22T14:27:00-03:00",
     "repo": "Kernel",
     "title": "N8.9a merged: unveil(2) runs in the safe kernel; pledge(2) (N8.9c) follows after the switch at N8.7",
