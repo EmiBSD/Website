@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-22T06:40:00-03:00",
+  "repo": "Kernel",
+  "title": "Groundwork for pf's packet path: a network packet now names its firewall state and its connection by counted handles, so neither can be freed while the packet still refers to it",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-22T05:43:39-03:00",
   "repo": "Kernel",
   "title": "Half of N8.5c and the first run of N8.5g1: pf's OS fingerprints, anchor calls and rule helpers now exist in the safe kernel with no `unsafe`, not yet in use",
