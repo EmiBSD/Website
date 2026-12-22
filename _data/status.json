@@ -1,5 +1,5 @@
 {
-  "commit": "51c007ce",
+  "commit": "37e2bafa",
   "date": "2026-12-22",
   "at": "N8, security subsystems, is under way: WireGuard now runs in the safe kernel; the new pf and IPsec are being written and tested beside the old ones, which run until N8.7",
   "crates": [
