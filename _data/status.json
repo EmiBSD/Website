@@ -195,7 +195,7 @@
       {
         "slice": "N8.5b",
         "what": "pf's tables",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N8.5c",
@@ -210,7 +210,7 @@
       {
         "slice": "N8.5e",
         "what": "pf's state table, source nodes and purge",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N8.5f",
