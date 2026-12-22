@@ -1,5 +1,11 @@
 [
  {
+    "date": "2026-12-22T14:06:00-03:00",
+    "repo": "Kernel",
+    "title": "N8.9a in review: unveil(2) is written in the safe kernel and runs in test boots; four bugs of the C are fixed",
+    "url": "https://github.com/EmiBSD/Kernel"
+  },
+  {
     "date": "2026-12-22T13:40:00-03:00",
     "repo": "Kernel",
     "title": "N8.5j started: pfsync(4), which keeps two firewalls' states in step, is being written in the safe kernel",
