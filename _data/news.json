@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-22T12:58:00-03:00",
+  "repo": "Kernel",
+  "title": "N8.5c done but for its merge: pf's interfaces, dynamic addresses and OS fingerprints are written in the safe kernel, not yet in use; the choice of NAT addresses (N8.5g1) follows",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-22T12:46:00-03:00",
   "repo": "Kernel",
   "title": "N8.9a started: unveil(2), which limits the files a program can see, is being written in the safe kernel",
