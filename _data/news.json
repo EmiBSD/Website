@@ -1,5 +1,17 @@
 [
  {
+    "date": "2026-12-22T17:41:00-03:00",
+    "repo": "Kernel",
+    "title": "The PF_KEY socket (N8.6d, first of three parts) is merged: key managers' connection to IPsec exists in the safe kernel, not yet in use",
+    "url": "https://github.com/EmiBSD/Kernel"
+  },
+ {
+    "date": "2026-12-22T16:00:00-03:00",
+    "repo": "Kernel",
+    "title": "N8.4b and part of N8.5g1 in review: the WireGuard interface runs in the safe kernel in test boots, and pf's choice of NAT addresses is written there",
+    "url": "https://github.com/EmiBSD/Kernel"
+  },
+ {
     "date": "2026-12-22T14:29:00-03:00",
     "repo": "Kernel",
     "title": "N8.6c1 continues: ESP and IPComp, IPsec's encryption and compression, are being written in the safe kernel",
