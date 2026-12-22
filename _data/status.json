@@ -1,7 +1,7 @@
 {
-  "commit": "e152ec69",
+  "commit": "cb07a8f1",
   "date": "2026-12-22",
-  "at": "N8, security subsystems, is under way: eight slices are being written; programs now load through the safe kernel, and pf's states, packet normalizer and interfaces and IPsec's policies are written there",
+  "at": "N8, security subsystems, is under way: seven slices are being written, the choice of NAT addresses and unveil(2) among them; programs now load through the safe kernel, and pf's states, packet normalizer and interfaces and IPsec's policies are written there",
   "crates": [
     {
       "name": "kernel",
@@ -29,7 +29,7 @@
     },
     {
       "name": "lib",
-      "files": 191,
+      "files": 192,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern`, `libz` and `crypto`"
     },
@@ -165,7 +165,7 @@
       {
         "slice": "N8.1b",
         "what": "No key left on the kernel stack: copies the compiler makes and nobody wipes",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.2",
