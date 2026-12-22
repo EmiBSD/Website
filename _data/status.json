@@ -260,12 +260,12 @@
       {
         "slice": "N8.6c1",
         "what": "ESP, AH, IPComp and TCP-MD5",
-        "state": "planning"
+        "state": "in progress"
       },
       {
         "slice": "N8.6c2",
         "what": "IPsec input and output, IP-in-IP, enc(4)",
-        "state": "planning"
+        "state": "pending"
       },
       {
         "slice": "N8.6d",
