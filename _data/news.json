@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-22T01:49:16-03:00",
+  "repo": "Kernel",
+  "title": "First run of N8.5e: pf's states, source nodes, rules and address translation now exist in the safe kernel with no `unsafe`, not yet in use; four bugs of the C are fixed, among them a source record freed while a packet still reads it",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-22T00:06:45-03:00",
   "repo": "Kernel",
   "title": "Half of N8.5b: pf's anchors and interface records now exist in the safe kernel with no `unsafe`, not yet in use; the tables follow",
