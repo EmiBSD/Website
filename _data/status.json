@@ -225,12 +225,12 @@
       {
         "slice": "N8.5g2",
         "what": "pf's packet path: TCP tracking, synproxy, ICMP",
-        "state": "pending"
+        "state": "planning"
       },
       {
         "slice": "N8.5h",
         "what": "/dev/pf and its ioctls",
-        "state": "pending"
+        "state": "planning"
       },
       {
         "slice": "N8.5i",
@@ -270,7 +270,7 @@
       {
         "slice": "N8.6d",
         "what": "The PF_KEY socket",
-        "state": "pending"
+        "state": "planning"
       },
       {
         "slice": "N8.7",
@@ -290,7 +290,7 @@
       {
         "slice": "N8.8c",
         "what": "The controlling terminal, /dev/tty",
-        "state": "pending"
+        "state": "planning"
       },
       {
         "slice": "N8.9a",
