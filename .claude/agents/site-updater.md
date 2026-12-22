@@ -59,7 +59,7 @@ Its `README.md` table gives the milestone's title and scope.
      (`https://github.com/EmiBSD/Kernel/releases/tag/n<N>-<name>`), and `post` when you write
      one (below). Drop its `state` if it had one.
    - `next`: the following milestone, its `name` and `slices` from ROADMAP (`slice`, `what`,
-     `state` only for `done` or `in progress`). The one after that gets `state: "in progress"`
+     `state` only for `done`, `planning` or `in progress`). The one after that gets `state: "in progress"`
      in `milestones` only when STATUS says work on it has started.
 2. `_data/news.json`, for a Kernel slice merged into `main`: one object, `date` (the merge
    commit's, `--date=iso-strict`), `repo: "Kernel"`, `title` `N<n>.<m> done: <what moved, one

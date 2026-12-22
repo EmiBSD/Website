@@ -57,7 +57,7 @@ from the Kernel repository at the commit it names:
   (the tag's, `git log -1 --date=iso-strict n<N>-<name>`) and `url` (the tag), and `post` when a
   news post tells the story; one under way has `state: "in progress"`; the rest are pending.
 - `next`: the milestone under way, `name` and its `slices` (`slice`, `what`, optional `state`
-  `done` or `in progress`).
+  `done`, `planning` or `in progress`).
 
 The prose of `status.md` (what works, the next milestone's paragraph) is edited by hand when
 a milestone closes, in the same change as the data.

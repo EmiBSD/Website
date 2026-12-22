@@ -46,11 +46,12 @@ pledge, about 100,000 lines and 965 `unsafe`. pf and IPsec are built beside the 
 switched over together at N8.7. Work started on 2026-12-20.
 
 The slices below are N8's plan of 2026-12-20; a slice may be split or renumbered when it starts.
+"Planning" means its design is being written, before any code.
 
 | Slice | What moves | State |
 |---|---|---|
 {%- for sl in s.next.slices %}
-| {{ sl.slice }} | {{ sl.what }} | {% if sl.state == "done" %}<span class="state state-done">done</span>{% elsif sl.state == "in progress" %}<span class="state state-wip">in progress</span>{% else %}<span class="state state-todo">pending</span>{% endif %} |
+| {{ sl.slice }} | {{ sl.what }} | {% if sl.state == "done" %}<span class="state state-done">done</span>{% elsif sl.state == "in progress" %}<span class="state state-wip">in progress</span>{% elsif sl.state == "planning" %}<span class="state state-plan">planning</span>{% else %}<span class="state state-todo">pending</span>{% endif %} |
 {%- endfor %}
 
 N12.1, a performance slice brought forward, made the walks over a process's memory map 36-80 % faster.

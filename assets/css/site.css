@@ -279,10 +279,12 @@ a.button.ghost:hover { background: transparent; border-color: var(--muted); }
 .state { white-space: nowrap; font-weight: 600; }
 .state-done { color: #2e7d32; }
 .state-wip { color: #b26a00; }
+.state-plan { color: #1565c0; }
 .state-todo { color: var(--muted); }
 @media (prefers-color-scheme: dark) {
   .state-done { color: #81c784; }
   .state-wip { color: #ffb74d; }
+  .state-plan { color: #90caf9; }
 }
 
 /* FAQ */
