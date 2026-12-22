@@ -1,7 +1,7 @@
 {
   "commit": "f1d86ba8",
   "date": "2026-12-22",
-  "at": "N8, security subsystems, is under way: the crypto framework, the device rows and WireGuard's handshake run in the safe kernel, and pf and IPsec are being written",
+  "at": "N8, security subsystems, is under way: seven slices are being written, and pf's state table and IPsec's policies are in their final checks",
   "crates": [
     {
       "name": "kernel",
@@ -230,7 +230,7 @@
       {
         "slice": "N8.5g2",
         "what": "pf's packet path: TCP tracking, synproxy, ICMP",
-        "state": "in progress"
+        "state": "pending"
       },
       {
         "slice": "N8.5h",
