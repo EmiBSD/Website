@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T23:47:56-03:00",
+  "repo": "Kernel",
+  "title": "N8.6a2 done: both PF_KEY parsers now refuse an address longer than the security association can hold, which in OpenBSD's C lets root overflow kernel memory",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-21T23:07:46-03:00",
   "repo": "Kernel",
   "title": "N8.2 done: the image now runs crypto(9), its software driver and its transforms from the safe kernel, with no `unsafe`; OpenBSD's own AES-CTR, AES-XTS, GMAC and ChaCha20-Poly1305 vectors all pass, and four bugs of the C are fixed, among them a shared packet encrypted under its other owner",
