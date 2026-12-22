@@ -1,11 +1,11 @@
 {
-  "commit": "4c4e13d9",
+  "commit": "ded80594",
   "date": "2026-12-22",
-  "at": "N8, security subsystems, is under way: the crypto framework runs in the safe kernel, and pf, IPsec, WireGuard and the device rows are being written",
+  "at": "N8, security subsystems, is under way: the crypto framework and the device rows run in the safe kernel, and pf, IPsec and WireGuard are being written",
   "crates": [
     {
       "name": "kernel",
-      "files": 618,
+      "files": 629,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -29,14 +29,14 @@
     },
     {
       "name": "lib",
-      "files": 187,
+      "files": 190,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern`, `libz` and `crypto`"
     },
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 591,
+      "files": 571,
       "unsafe": 3287,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
@@ -205,7 +205,7 @@
       {
         "slice": "N8.5d",
         "what": "The queue disciplines: hfsc and fq_codel",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.5e",
@@ -285,7 +285,7 @@
       {
         "slice": "N8.8b",
         "what": "The 22 device shims into their drivers",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.8c",

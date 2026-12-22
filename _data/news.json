@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-22T05:43:39-03:00",
+  "repo": "Kernel",
+  "title": "Half of N8.5c and the first run of N8.5g1: pf's OS fingerprints, anchor calls and rule helpers now exist in the safe kernel with no `unsafe`, not yet in use",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-22T05:42:39-03:00",
+  "repo": "Kernel",
+  "title": "N8.5d done: the queue disciplines hfsc and fq_codel now exist in the safe kernel with no `unsafe`, not yet in use; four bugs of the C are fixed and four are kept on record",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-22T05:41:39-03:00",
+  "repo": "Kernel",
+  "title": "First runs of N8.6b, N8.6c1 and N8.6c2: IPsec's security associations, the ground of its transforms and enc(4) now exist in the safe kernel with no `unsafe`; the running system already has one of the fixes, an anti-replay window that no longer forgets packets it has seen",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-22T05:40:39-03:00",
+  "repo": "Kernel",
+  "title": "N8.8b done: 29 more device rows, ptm(4) and getentropy(2) now run from the safe kernel",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-22T01:49:16-03:00",
   "repo": "Kernel",
   "title": "First run of N8.5e: pf's states, source nodes, rules and address translation now exist in the safe kernel with no `unsafe`, not yet in use; four bugs of the C are fixed, among them a source record freed while a packet still reads it",
