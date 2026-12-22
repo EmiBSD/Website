@@ -1,7 +1,7 @@
 {
   "commit": "f1d86ba8",
   "date": "2026-12-22",
-  "at": "N8, security subsystems, is under way: seven slices are being written, and pf's state table and packet normalizer and IPsec's policies are in their final checks",
+  "at": "N8, security subsystems, is under way: seven slices are being written, and exec, pf's state table and packet normalizer and IPsec's policies are in their final checks",
   "crates": [
     {
       "name": "kernel",
@@ -300,7 +300,7 @@
       {
         "slice": "N8.9a",
         "what": "unveil(2)",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N8.9b",
