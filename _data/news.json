@@ -1,5 +1,11 @@
 [
  {
+    "date": "2026-12-22T20:33:00-03:00",
+    "repo": "Kernel",
+    "title": "N8.5g2 and N8.5h started: pf's connection tracking and its control device are being written in the safe kernel",
+    "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
     "date": "2026-12-22T20:15:00-03:00",
     "repo": "Kernel",
     "title": "N8.4b merged: WireGuard runs in the safe kernel and the old driver is deleted",
