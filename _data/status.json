@@ -270,7 +270,7 @@
       {
         "slice": "N8.6d",
         "what": "The PF_KEY socket",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N8.7",
