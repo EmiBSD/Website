@@ -1,11 +1,11 @@
 {
-  "commit": "2ef8c771",
+  "commit": "8818bd00",
   "date": "2026-12-22",
   "at": "N8, security subsystems, is under way: the crypto framework, the device rows and WireGuard's handshake run in the safe kernel, and pf and IPsec are being written",
   "crates": [
     {
       "name": "kernel",
-      "files": 635,
+      "files": 636,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
