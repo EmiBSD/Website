@@ -1,5 +1,11 @@
 [
  {
+    "date": "2026-12-22T13:05:00-03:00",
+    "repo": "Kernel",
+    "title": "Five slices merged: exec runs in the safe kernel, and pf's state table, packet normalizer and interfaces and IPsec's policy database are ready there for the switch at N8.7",
+    "url": "https://github.com/EmiBSD/Kernel"
+  },
+  {
   "date": "2026-12-22T12:58:00-03:00",
   "repo": "Kernel",
   "title": "N8.5c done but for its merge: pf's interfaces, dynamic addresses and OS fingerprints are written in the safe kernel, not yet in use; the choice of NAT addresses (N8.5g1) follows",

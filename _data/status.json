@@ -1,11 +1,11 @@
 {
-  "commit": "f1d86ba8",
+  "commit": "e152ec69",
   "date": "2026-12-22",
-  "at": "N8, security subsystems, is under way: seven slices are being written, and exec, pf's state table and packet normalizer and IPsec's policies are in their final checks",
+  "at": "N8, security subsystems, is under way: eight slices are being written; programs now load through the safe kernel, and pf's states, packet normalizer and interfaces and IPsec's policies are written there",
   "crates": [
     {
       "name": "kernel",
-      "files": 637,
+      "files": 644,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,21 +23,21 @@
     },
     {
       "name": "hal",
-      "files": 153,
-      "unsafe": 280,
+      "files": 154,
+      "unsafe": 281,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
       "name": "lib",
-      "files": 190,
+      "files": 191,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern`, `libz` and `crypto`"
     },
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 567,
-      "unsafe": 3273,
+      "files": 561,
+      "unsafe": 3259,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -205,7 +205,7 @@
       {
         "slice": "N8.5c",
         "what": "pf's rulesets, OS fingerprints and interfaces",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.5d",
@@ -215,12 +215,12 @@
       {
         "slice": "N8.5e",
         "what": "pf's state table, source nodes and purge",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.5f",
         "what": "pf's packet normalization",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.5g1",
@@ -260,7 +260,7 @@
       {
         "slice": "N8.6b",
         "what": "IPsec's security associations and policy",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.6c1",
@@ -305,7 +305,7 @@
       {
         "slice": "N8.9b",
         "what": "exec and the ELF loader",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.9c",
