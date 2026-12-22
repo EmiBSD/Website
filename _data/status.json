@@ -215,12 +215,12 @@
       {
         "slice": "N8.5f",
         "what": "pf's packet normalization",
-        "state": "pending"
+        "state": "planning"
       },
       {
         "slice": "N8.5g1",
         "what": "pf's rule evaluation and state creation",
-        "state": "pending"
+        "state": "planning"
       },
       {
         "slice": "N8.5g2",
@@ -300,7 +300,7 @@
       {
         "slice": "N8.9b",
         "what": "exec and the ELF loader",
-        "state": "planning"
+        "state": "pending"
       },
       {
         "slice": "N8.9c",
