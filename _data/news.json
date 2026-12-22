@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-22T09:05:00-03:00",
+  "repo": "Kernel",
+  "title": "N8.4b started: the WireGuard interface itself moves to the safe kernel, over the handshake that already runs there",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-22T08:06:00-03:00",
   "repo": "Kernel",
   "title": "N8.4a done: WireGuard's handshake and cookies now run from the safe kernel with no `unsafe`, checked against a handshake computed by separate code",
