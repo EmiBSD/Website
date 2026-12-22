@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-22T00:06:45-03:00",
+  "repo": "Kernel",
+  "title": "Half of N8.5b: pf's anchors and interface records now exist in the safe kernel with no `unsafe`, not yet in use; the tables follow",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-21T23:47:56-03:00",
   "repo": "Kernel",
   "title": "N8.6a2 done: both PF_KEY parsers now refuse an address longer than the security association can hold, which in OpenBSD's C lets root overflow kernel memory",

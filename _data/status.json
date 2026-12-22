@@ -1,11 +1,11 @@
 {
-  "commit": "72944b93",
-  "date": "2026-12-21",
+  "commit": "a9b06a5c",
+  "date": "2026-12-22",
   "at": "N8, security subsystems, is under way: the crypto framework runs in the safe kernel, and pf, PF_KEY and the device rows are being written",
   "crates": [
     {
       "name": "kernel",
-      "files": 609,
+      "files": 611,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -255,7 +255,7 @@
       {
         "slice": "N8.6b",
         "what": "IPsec's security associations and policy",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N8.6c1",
