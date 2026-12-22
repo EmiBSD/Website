@@ -240,7 +240,7 @@
       {
         "slice": "N8.5i",
         "what": "pflog(4) and pflow(4)",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.5j",
