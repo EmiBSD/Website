@@ -1,7 +1,7 @@
 {
   "commit": "6ebc0f4e",
   "date": "2026-12-22",
-  "at": "N8, security subsystems, is under way: eight slices are being written, the choice of NAT addresses, pfsync(4) and pledge(2) among them; programs now load through the safe kernel, and pf's states, packet normalizer and interfaces and IPsec's policies are written there",
+  "at": "N8, security subsystems, is under way: eight slices are being written, the choice of NAT addresses, pfsync(4) and IPsec's output among them; programs now load through the safe kernel, and pf's states, packet normalizer and interfaces and IPsec's policies are written there",
   "crates": [
     {
       "name": "kernel",
@@ -310,7 +310,7 @@
       {
         "slice": "N8.9c",
         "what": "pledge(2)",
-        "state": "in progress"
+        "state": "pending"
       },
       {
         "slice": "N8.9d",
