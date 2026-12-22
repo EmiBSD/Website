@@ -315,7 +315,7 @@
       {
         "slice": "N8.9d",
         "what": "Core dumps, written from OpenBSD's C",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N8.10",

@@ -1,5 +1,11 @@
 [
  {
+    "date": "2026-12-22T19:25:00-03:00",
+    "repo": "Kernel",
+    "title": "N8.9d and the rest of N8.6c2 started: core dumps and IPsec's input path are being written in the safe kernel",
+    "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-22T18:16:00-03:00",
   "repo": "Kernel",
   "title": "N8.6c2c and N8.5i merged: IPsec's output path and pf's logging and flow export exist in the safe kernel, not yet in use",
