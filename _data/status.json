@@ -1,11 +1,11 @@
 {
-  "commit": "bf18a6a1",
+  "commit": "2ef8c771",
   "date": "2026-12-22",
-  "at": "N8, security subsystems, is under way: the crypto framework and the device rows run in the safe kernel, and pf, IPsec and WireGuard are being written",
+  "at": "N8, security subsystems, is under way: the crypto framework, the device rows and WireGuard's handshake run in the safe kernel, and pf and IPsec are being written",
   "crates": [
     {
       "name": "kernel",
-      "files": 630,
+      "files": 635,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -180,7 +180,7 @@
       {
         "slice": "N8.4a",
         "what": "WireGuard's handshake and cookies",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.4b",
@@ -200,7 +200,7 @@
       {
         "slice": "N8.5b",
         "what": "pf's tables",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.5c",
