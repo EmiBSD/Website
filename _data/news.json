@@ -8,7 +8,7 @@
  {
   "date": "2026-12-21T09:27:25-03:00",
   "repo": "Kernel",
-  "title": "N8.6a done: PF_KEY's message parser and reply writer now exist in the safe kernel with no `unsafe`, checked line by line against OpenBSD's C and against the running parser on 10,000 generated messages; the work recorded four bugs in the C, among them a kernel crash and a memory overflow that root can trigger",
+  "title": "N8.6a done: PF_KEY's message parser and reply writer now exist in the safe kernel with no `unsafe`, checked line by line against OpenBSD's C and against the running parser on 10,000 generated messages; the work recorded three bugs in the C, among them a memory overflow that root can trigger",
   "url": "https://github.com/EmiBSD/Kernel"
  },
  {
