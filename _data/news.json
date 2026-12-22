@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-21T23:07:46-03:00",
+  "repo": "Kernel",
+  "title": "N8.2 done: the image now runs crypto(9), its software driver and its transforms from the safe kernel, with no `unsafe`; OpenBSD's own AES-CTR, AES-XTS, GMAC and ChaCha20-Poly1305 vectors all pass, and four bugs of the C are fixed, among them a shared packet encrypted under its other owner",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-21T09:27:25-03:00",
   "repo": "Kernel",
   "title": "N8.6a done: PF_KEY's message parser and reply writer now exist in the safe kernel with no `unsafe`, checked line by line against OpenBSD's C and against the running parser on 10,000 generated messages; the work recorded four bugs in the C, among them a kernel crash and a memory overflow that root can trigger",

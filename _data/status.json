@@ -1,11 +1,11 @@
 {
-  "commit": "ad266798",
+  "commit": "a881d728",
   "date": "2026-12-21",
-  "at": "N8, security subsystems, is under way: PF_KEY's message parser is written in the safe kernel, unwired beside the running one, and the crypto framework is next",
+  "at": "N8, security subsystems, is under way: the crypto framework runs in the safe kernel, and pf, PF_KEY and the device rows are being written",
   "crates": [
     {
       "name": "kernel",
-      "files": 604,
+      "files": 609,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -29,15 +29,15 @@
     },
     {
       "name": "lib",
-      "files": 183,
+      "files": 187,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern`, `libz` and `crypto`"
     },
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 596,
-      "unsafe": 3295,
+      "files": 591,
+      "unsafe": 3287,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -165,7 +165,7 @@
       {
         "slice": "N8.2",
         "what": "crypto(9), the kernel's crypto framework",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.3",
@@ -248,6 +248,11 @@
         "state": "done"
       },
       {
+        "slice": "N8.6a2",
+        "what": "PF_KEY refuses over-long addresses, in the running parser too",
+        "state": "in progress"
+      },
+      {
         "slice": "N8.6b",
         "what": "IPsec's security associations and policy",
         "state": "pending"
@@ -281,6 +286,11 @@
         "slice": "N8.8b",
         "what": "The 22 device shims into their drivers",
         "state": "in progress"
+      },
+      {
+        "slice": "N8.8c",
+        "what": "The controlling terminal, /dev/tty",
+        "state": "pending"
       },
       {
         "slice": "N8.9a",
