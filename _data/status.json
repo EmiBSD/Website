@@ -175,12 +175,12 @@
       {
         "slice": "N8.4a",
         "what": "WireGuard's handshake and cookies",
-        "state": "planning"
+        "state": "pending"
       },
       {
         "slice": "N8.4b",
         "what": "wg(4), the WireGuard interface",
-        "state": "planning"
+        "state": "pending"
       },
       {
         "slice": "N8.5a0",
@@ -200,7 +200,7 @@
       {
         "slice": "N8.5c",
         "what": "pf's rulesets, OS fingerprints and interfaces",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N8.5d",
