@@ -1,11 +1,11 @@
 {
-  "commit": "6ebc0f4e",
+  "commit": "51c007ce",
   "date": "2026-12-22",
   "at": "N8, security subsystems, is under way: IPsec's output, pflog and pflow are merged in the safe kernel, not yet in use; WireGuard's interface and pf's choice of NAT addresses are being corrected after review; pfsync(4), ESP and the rest of PF_KEY are being tested or written",
   "crates": [
     {
       "name": "kernel",
-      "files": 645,
+      "files": 649,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -37,7 +37,7 @@
       "name": "bsd",
       "label": "the LandingZone tree",
       "files": 560,
-      "unsafe": 3251,
+      "unsafe": 3250,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
