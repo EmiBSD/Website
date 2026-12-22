@@ -170,7 +170,7 @@
       {
         "slice": "N8.3",
         "what": "softraid's CRYPTO and RAID 1C disciplines",
-        "state": "planning"
+        "state": "pending"
       },
       {
         "slice": "N8.4a",
@@ -260,12 +260,12 @@
       {
         "slice": "N8.6c1",
         "what": "ESP, AH, IPComp and TCP-MD5",
-        "state": "pending"
+        "state": "planning"
       },
       {
         "slice": "N8.6c2",
         "what": "IPsec input and output, IP-in-IP, enc(4)",
-        "state": "pending"
+        "state": "planning"
       },
       {
         "slice": "N8.6d",
