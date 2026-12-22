@@ -200,12 +200,12 @@
       {
         "slice": "N8.5c",
         "what": "pf's rulesets, OS fingerprints and interfaces",
-        "state": "planning"
+        "state": "pending"
       },
       {
         "slice": "N8.5d",
         "what": "The queue disciplines: hfsc and fq_codel",
-        "state": "planning"
+        "state": "in progress"
       },
       {
         "slice": "N8.5e",
