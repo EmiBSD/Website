@@ -1,11 +1,11 @@
 {
-  "commit": "8818bd00",
+  "commit": "f1d86ba8",
   "date": "2026-12-22",
   "at": "N8, security subsystems, is under way: the crypto framework, the device rows and WireGuard's handshake run in the safe kernel, and pf and IPsec are being written",
   "crates": [
     {
       "name": "kernel",
-      "files": 636,
+      "files": 637,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,7 +36,7 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 568,
+      "files": 567,
       "unsafe": 3273,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
@@ -295,7 +295,7 @@
       {
         "slice": "N8.8c",
         "what": "The controlling terminal, /dev/tty",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.9a",
