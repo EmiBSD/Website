@@ -1,5 +1,29 @@
 [
  {
+  "date": "2026-12-23T04:15:00-03:00",
+  "repo": "Kernel",
+  "title": "N8.7 started: the image's switch to the safe kernel's pf and IPsec is being prepared",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-23T04:14:59-03:00",
+  "repo": "Kernel",
+  "title": "N8.6c done: IPsec is whole in the safe kernel, input and AH included, and runs there from N8.7",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-23T04:14:58-03:00",
+  "repo": "Kernel",
+  "title": "N8.5j done: pfsync is whole in the safe kernel, and runs there from N8.7",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-23T04:14:57-03:00",
+  "repo": "Kernel",
+  "title": "N8.5g1 done: pf's rules are evaluated in the safe kernel, which runs them from N8.7",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-23T02:18:50-03:00",
   "repo": "Kernel",
   "title": "N8.9d done: core dumps, written from OpenBSD's C, now run in the safe kernel",
