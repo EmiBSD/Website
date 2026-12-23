@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-23T15:47:37-03:00",
+  "repo": "Kernel",
+  "title": "N8.7 done: the image runs the safe kernel's pf, IPsec and pfsync, and the old copies are gone",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-23T06:17:37-03:00",
   "repo": "Kernel",
   "title": "N8.5g2 done: pf's packet path is whole in the safe kernel, which runs it from N8.7",

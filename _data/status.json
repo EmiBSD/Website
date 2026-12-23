@@ -1,11 +1,11 @@
 {
-  "commit": "8bb38ac7",
+  "commit": "32b1bfb4",
   "date": "2026-12-23",
-  "at": "N8, security subsystems, is under way: the new pf, IPsec and pfsync are written whole; the old ones run until the switch, N8.7, now being prepared",
+  "at": "N8, security subsystems, is under way: the image now runs the new pf, IPsec and pfsync, and pledge comes next",
   "crates": [
     {
       "name": "kernel",
-      "files": 672,
+      "files": 670,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -24,7 +24,7 @@
     {
       "name": "hal",
       "files": 155,
-      "unsafe": 283,
+      "unsafe": 278,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 555,
-      "unsafe": 3127,
+      "files": 511,
+      "unsafe": 2360,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
   ],
@@ -280,7 +280,7 @@
       {
         "slice": "N8.7",
         "what": "The switch: the image runs the new pf and IPsec, the old copies go",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.8a",
