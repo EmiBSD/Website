@@ -1,5 +1,11 @@
 [
  {
+    "date": "2026-12-22T22:19:00-03:00",
+    "repo": "Kernel",
+    "title": "N8.6d's second part done: IPsec's key management messages are written in the safe kernel, and run there from N8.7",
+    "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
     "date": "2026-12-22T21:24:00-03:00",
     "repo": "Kernel",
     "title": "N8.5j's first part done: pfsync's interface is written in the safe kernel, and runs there from N8.7",
