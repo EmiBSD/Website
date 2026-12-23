@@ -1,11 +1,11 @@
 {
-  "commit": "0cfd0a9b",
+  "commit": "8bb38ac7",
   "date": "2026-12-23",
-  "at": "N8, security subsystems, is under way: the new IPsec and pfsync are written whole and pf lacks its last part; the old ones run until the switch, N8.7, now being prepared",
+  "at": "N8, security subsystems, is under way: the new pf, IPsec and pfsync are written whole; the old ones run until the switch, N8.7, now being prepared",
   "crates": [
     {
       "name": "kernel",
-      "files": 667,
+      "files": 672,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -230,7 +230,7 @@
       {
         "slice": "N8.5g2",
         "what": "pf's packet path: TCP tracking, synproxy, ICMP",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.5h",
