@@ -1,7 +1,7 @@
 {
-  "commit": "9ea2dd17",
+  "commit": "9e8c60dc",
   "date": "2026-12-23",
-  "at": "N8, security subsystems, is nearly done: the image runs the new pf, IPsec, pfsync and pledge, and the last branches are being joined before the closing tests",
+  "at": "N8, security subsystems, is closing: every part is in the image and the closing tests are being prepared",
   "crates": [
     {
       "name": "kernel",
@@ -24,7 +24,7 @@
     {
       "name": "hal",
       "files": 155,
-      "unsafe": 278,
+      "unsafe": 280,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -320,7 +320,7 @@
       {
         "slice": "N8.10",
         "what": "Close: every check, the comparison with OpenBSD, the tag",
-        "state": "pending"
+        "state": "in progress"
       }
     ]
   }

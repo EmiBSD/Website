@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-23T17:05:28-03:00",
+  "repo": "Kernel",
+  "title": "N8.10 started: the closing tests of the security milestone are being prepared",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-23T17:05:27-03:00",
+  "repo": "Kernel",
+  "title": "On arm64 each process now has pointer authentication keys of its own",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-23T16:04:07-03:00",
   "repo": "Kernel",
   "title": "N8.9c done: pledge(2) runs from the safe kernel",
