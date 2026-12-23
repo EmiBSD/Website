@@ -1,39 +1,45 @@
 [
  {
-    "date": "2026-12-22T22:19:00-03:00",
-    "repo": "Kernel",
-    "title": "N8.6d's second part done: IPsec's key management messages are written in the safe kernel, and run there from N8.7",
-    "url": "https://github.com/EmiBSD/Kernel"
+  "date": "2026-12-22T23:43:33-03:00",
+  "repo": "Kernel",
+  "title": "N8.5g2's first part done: pf's packet headers, SYN cookies and TCP tracking are written in the safe kernel, and run there from N8.7",
+  "url": "https://github.com/EmiBSD/Kernel"
  },
  {
-    "date": "2026-12-22T21:24:00-03:00",
-    "repo": "Kernel",
-    "title": "N8.5j's first part done: pfsync's interface is written in the safe kernel, and runs there from N8.7",
-    "url": "https://github.com/EmiBSD/Kernel"
+  "date": "2026-12-22T22:19:00-03:00",
+  "repo": "Kernel",
+  "title": "N8.6d's second part done: IPsec's key management messages are written in the safe kernel, and run there from N8.7",
+  "url": "https://github.com/EmiBSD/Kernel"
  },
  {
-    "date": "2026-12-22T21:13:00-03:00",
-    "repo": "Kernel",
-    "title": "N8.3 done: softraid's encrypted volumes now run in the safe kernel",
-    "url": "https://github.com/EmiBSD/Kernel"
+  "date": "2026-12-22T21:24:00-03:00",
+  "repo": "Kernel",
+  "title": "N8.5j's first part done: pfsync's interface is written in the safe kernel, and runs there from N8.7",
+  "url": "https://github.com/EmiBSD/Kernel"
  },
  {
-    "date": "2026-12-22T20:23:00-03:00",
-    "repo": "Kernel",
-    "title": "N8.5g2 and N8.5h started: pf's connection tracking and its control device are being written in the safe kernel",
-    "url": "https://github.com/EmiBSD/Kernel"
+  "date": "2026-12-22T21:13:00-03:00",
+  "repo": "Kernel",
+  "title": "N8.3 done: softraid's encrypted volumes now run in the safe kernel",
+  "url": "https://github.com/EmiBSD/Kernel"
  },
  {
-    "date": "2026-12-22T20:15:00-03:00",
-    "repo": "Kernel",
-    "title": "N8.4b merged: WireGuard runs in the safe kernel and the old driver is deleted",
-    "url": "https://github.com/EmiBSD/Kernel"
+  "date": "2026-12-22T20:23:00-03:00",
+  "repo": "Kernel",
+  "title": "N8.5g2 and N8.5h started: pf's connection tracking and its control device are being written in the safe kernel",
+  "url": "https://github.com/EmiBSD/Kernel"
  },
  {
-    "date": "2026-12-22T19:25:00-03:00",
-    "repo": "Kernel",
-    "title": "N8.3, N8.9d and the rest of N8.6c2 started: softraid's encryption, core dumps and IPsec's input path move to the safe kernel",
-    "url": "https://github.com/EmiBSD/Kernel"
+  "date": "2026-12-22T20:15:00-03:00",
+  "repo": "Kernel",
+  "title": "N8.4b merged: WireGuard runs in the safe kernel and the old driver is deleted",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-22T19:25:00-03:00",
+  "repo": "Kernel",
+  "title": "N8.3, N8.9d and the rest of N8.6c2 started: softraid's encryption, core dumps and IPsec's input path move to the safe kernel",
+  "url": "https://github.com/EmiBSD/Kernel"
  },
  {
   "date": "2026-12-22T18:16:00-03:00",
@@ -42,54 +48,54 @@
   "url": "https://github.com/EmiBSD/Kernel"
  },
  {
-    "date": "2026-12-22T17:41:00-03:00",
-    "repo": "Kernel",
-    "title": "The PF_KEY socket (N8.6d, first of three parts) is merged: key managers' connection to IPsec exists in the safe kernel, not yet in use",
-    "url": "https://github.com/EmiBSD/Kernel"
-  },
+  "date": "2026-12-22T17:41:00-03:00",
+  "repo": "Kernel",
+  "title": "The PF_KEY socket (N8.6d, first of three parts) is merged: key managers' connection to IPsec exists in the safe kernel, not yet in use",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
  {
-    "date": "2026-12-22T16:00:00-03:00",
-    "repo": "Kernel",
-    "title": "N8.4b and part of N8.5g1 in review: the WireGuard interface runs in the safe kernel in test boots, and pf's choice of NAT addresses is written there",
-    "url": "https://github.com/EmiBSD/Kernel"
-  },
+  "date": "2026-12-22T16:00:00-03:00",
+  "repo": "Kernel",
+  "title": "N8.4b and part of N8.5g1 in review: the WireGuard interface runs in the safe kernel in test boots, and pf's choice of NAT addresses is written there",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
  {
-    "date": "2026-12-22T14:29:00-03:00",
-    "repo": "Kernel",
-    "title": "N8.6c1 continues: ESP and IPComp, IPsec's encryption and compression, are being written in the safe kernel",
-    "url": "https://github.com/EmiBSD/Kernel"
-  },
-  {
-    "date": "2026-12-22T14:27:00-03:00",
-    "repo": "Kernel",
-    "title": "N8.9a merged: unveil(2) runs in the safe kernel; pledge(2) (N8.9c) follows after the switch at N8.7",
-    "url": "https://github.com/EmiBSD/Kernel"
-  },
-  {
-    "date": "2026-12-22T14:06:00-03:00",
-    "repo": "Kernel",
-    "title": "N8.9a in review: unveil(2) is written in the safe kernel and runs in test boots; four bugs of the C are fixed",
-    "url": "https://github.com/EmiBSD/Kernel"
-  },
-  {
-    "date": "2026-12-22T13:40:00-03:00",
-    "repo": "Kernel",
-    "title": "N8.5j started: pfsync(4), which keeps two firewalls' states in step, is being written in the safe kernel",
-    "url": "https://github.com/EmiBSD/Kernel"
-  },
-  {
-    "date": "2026-12-22T13:39:00-03:00",
-    "repo": "Kernel",
-    "title": "N8.1b merged: the crypto code no longer leaves keys on the kernel stack, and six leftovers of OpenBSD's own C are wiped too",
-    "url": "https://github.com/EmiBSD/Kernel"
-  },
-  {
-    "date": "2026-12-22T13:05:00-03:00",
-    "repo": "Kernel",
-    "title": "Five slices merged: exec runs in the safe kernel, and pf's state table, packet normalizer and interfaces and IPsec's policy database are ready there for the switch at N8.7",
-    "url": "https://github.com/EmiBSD/Kernel"
-  },
-  {
+  "date": "2026-12-22T14:29:00-03:00",
+  "repo": "Kernel",
+  "title": "N8.6c1 continues: ESP and IPComp, IPsec's encryption and compression, are being written in the safe kernel",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-22T14:27:00-03:00",
+  "repo": "Kernel",
+  "title": "N8.9a merged: unveil(2) runs in the safe kernel; pledge(2) (N8.9c) follows after the switch at N8.7",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-22T14:06:00-03:00",
+  "repo": "Kernel",
+  "title": "N8.9a in review: unveil(2) is written in the safe kernel and runs in test boots; four bugs of the C are fixed",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-22T13:40:00-03:00",
+  "repo": "Kernel",
+  "title": "N8.5j started: pfsync(4), which keeps two firewalls' states in step, is being written in the safe kernel",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-22T13:39:00-03:00",
+  "repo": "Kernel",
+  "title": "N8.1b merged: the crypto code no longer leaves keys on the kernel stack, and six leftovers of OpenBSD's own C are wiped too",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-22T13:05:00-03:00",
+  "repo": "Kernel",
+  "title": "Five slices merged: exec runs in the safe kernel, and pf's state table, packet normalizer and interfaces and IPsec's policy database are ready there for the switch at N8.7",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-22T12:58:00-03:00",
   "repo": "Kernel",
   "title": "N8.5c done but for its merge: pf's interfaces, dynamic addresses and OS fingerprints are written in the safe kernel, not yet in use; the choice of NAT addresses (N8.5g1) follows",
