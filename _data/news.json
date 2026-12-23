@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-23T05:12:46-03:00",
+  "repo": "Kernel",
+  "title": "Core dumps respect the size limit in full and are written as the real user",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-23T04:15:00-03:00",
   "repo": "Kernel",
   "title": "N8.7 started: the image's switch to the safe kernel's pf and IPsec is being prepared",
