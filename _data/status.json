@@ -1,11 +1,11 @@
 {
-  "commit": "37e2bafa",
-  "date": "2026-12-22",
-  "at": "N8, security subsystems, is under way: WireGuard and the encrypted disks now run in the safe kernel; the new pf and IPsec are being written and tested beside the old ones, which run until N8.7",
+  "commit": "0a90ccf3",
+  "date": "2026-12-23",
+  "at": "N8, security subsystems, is under way: WireGuard, the encrypted disks and core dumps now run in the safe kernel; the new pf and IPsec are being written and tested beside the old ones, which run until N8.7",
   "crates": [
     {
       "name": "kernel",
-      "files": 650,
+      "files": 666,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,8 +23,8 @@
     },
     {
       "name": "hal",
-      "files": 154,
-      "unsafe": 281,
+      "files": 155,
+      "unsafe": 283,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,7 +36,7 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 558,
+      "files": 555,
       "unsafe": 3127,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
@@ -235,7 +235,7 @@
       {
         "slice": "N8.5h",
         "what": "/dev/pf and its ioctls",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.5i",
@@ -275,7 +275,7 @@
       {
         "slice": "N8.6d",
         "what": "The PF_KEY socket",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.7",
@@ -315,7 +315,7 @@
       {
         "slice": "N8.9d",
         "what": "Core dumps, written from OpenBSD's C",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.10",

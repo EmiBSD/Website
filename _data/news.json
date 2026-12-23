@@ -1,5 +1,35 @@
 [
  {
+  "date": "2026-12-23T02:18:50-03:00",
+  "repo": "Kernel",
+  "title": "N8.9d done: core dumps, written from OpenBSD's C, now run in the safe kernel",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-23T02:18:49-03:00",
+  "repo": "Kernel",
+  "title": "N8.5h done: /dev/pf and its requests are written in the safe kernel, and run there from N8.7",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-23T02:18:48-03:00",
+  "repo": "Kernel",
+  "title": "N8.6d done: IPsec's key management socket is whole in the safe kernel, with its policies, and runs there from N8.7",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-23T02:18:47-03:00",
+  "repo": "Kernel",
+  "title": "N8.5j's second part done: pfsync's states are written in the safe kernel, and run there from N8.7",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-23T02:18:46-03:00",
+  "repo": "Kernel",
+  "title": "N8.5g1's second part done: pf's address translation is written in the safe kernel, and runs there from N8.7",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-22T23:43:33-03:00",
   "repo": "Kernel",
   "title": "N8.5g2's first part done: pf's packet headers, SYN cookies and TCP tracking are written in the safe kernel, and run there from N8.7",
