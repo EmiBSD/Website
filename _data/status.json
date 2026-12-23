@@ -1,11 +1,11 @@
 {
-  "commit": "32b1bfb4",
+  "commit": "9ea2dd17",
   "date": "2026-12-23",
-  "at": "N8, security subsystems, is under way: the image now runs the new pf, IPsec and pfsync, and pledge comes next",
+  "at": "N8, security subsystems, is nearly done: the image runs the new pf, IPsec, pfsync and pledge, and the last branches are being joined before the closing tests",
   "crates": [
     {
       "name": "kernel",
-      "files": 670,
+      "files": 671,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -29,14 +29,14 @@
     },
     {
       "name": "lib",
-      "files": 192,
+      "files": 194,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern`, `libz` and `crypto`"
     },
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 511,
+      "files": 508,
       "unsafe": 2360,
       "note": "shrinks as subsystems move out; deleted at N9"
     }
@@ -310,7 +310,7 @@
       {
         "slice": "N8.9c",
         "what": "pledge(2)",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N8.9d",
