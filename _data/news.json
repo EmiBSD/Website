@@ -1,5 +1,11 @@
 [
  {
+    "date": "2026-12-22T21:24:00-03:00",
+    "repo": "Kernel",
+    "title": "N8.5j's first part done: pfsync's interface is written in the safe kernel, and runs there from N8.7",
+    "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
     "date": "2026-12-22T21:13:00-03:00",
     "repo": "Kernel",
     "title": "N8.3 done: softraid's encrypted volumes now run in the safe kernel",
