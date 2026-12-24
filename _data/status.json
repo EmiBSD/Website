@@ -1,7 +1,7 @@
 {
-  "commit": "2ee48773",
+  "commit": "ca034ec1",
   "date": "2026-12-24",
-  "at": "N9 is in progress: its hardening and its preparation are finished; the plan of the rest is being decided",
+  "at": "N9 is in progress: its plan is decided, and the first four parts of the old tree's removal have started",
   "crates": [
     {
       "name": "kernel",
@@ -200,6 +200,16 @@
         "state": "done"
       },
       {
+        "slice": "N9.0.4",
+        "what": "The amd64 tree set aside until its own milestone, N10",
+        "state": "in progress"
+      },
+      {
+        "slice": "N9.0.5",
+        "what": "The old tree's code that nothing uses any more",
+        "state": "pending"
+      },
+      {
         "slice": "N9.1",
         "what": "The device tables: which drivers exist and which devices they serve",
         "state": "pending"
@@ -207,7 +217,7 @@
       {
         "slice": "N9.2",
         "what": "The kernel's memory pools",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.3",
@@ -222,7 +232,7 @@
       {
         "slice": "N9.5",
         "what": "The clock's work and each processor's data",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.6",
@@ -247,7 +257,7 @@
       {
         "slice": "N9.10",
         "what": "The kernel's entry at boot",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.11",

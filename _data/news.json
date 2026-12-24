@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T19:06:26-03:00",
+  "repo": "Kernel",
+  "title": "N9's plan is decided: the removal of the old tree starts with the memory pools, the clock, the entry at boot and the amd64 tree",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-24T18:58:15-03:00",
   "repo": "Kernel",
   "title": "N9's preparation is in: the old tree's own tests now live in the new kernel, and its memory and clock code is timed for comparison",
