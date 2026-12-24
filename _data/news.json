@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T01:01:00-03:00",
+  "repo": "Kernel",
+  "title": "Hardening before N9: the limits on a process's memory are in",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-24T00:36:50-03:00",
   "repo": "Kernel",
   "title": "The hardening before N9 has begun: process creation and program start are in",

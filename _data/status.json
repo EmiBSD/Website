@@ -1,7 +1,7 @@
 {
-  "commit": "d670d3d0",
+  "commit": "b84e7519",
   "date": "2026-12-24",
-  "at": "the hardening slice between N8 and N9: process creation is in, memory limits are next",
+  "at": "the hardening slice between N8 and N9: process creation and memory limits are in, file renames are next",
   "crates": [
     {
       "name": "kernel",
