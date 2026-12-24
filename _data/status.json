@@ -1,7 +1,7 @@
 {
-  "commit": "3bbdf64e",
+  "commit": "3391a68e",
   "date": "2026-12-24",
-  "at": "N9 is in progress with its hardening: seven of its eight parts are in, and half of the last one; the preparation of what follows is well advanced",
+  "at": "N9 is in progress with its hardening: its eight parts are in, and the check of the whole is running; the preparation of what follows is well advanced",
   "crates": [
     {
       "name": "kernel",
