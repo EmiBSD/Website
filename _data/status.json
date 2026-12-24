@@ -1,7 +1,7 @@
 {
   "commit": "b84e7519",
   "date": "2026-12-24",
-  "at": "the hardening slice between N8 and N9: process creation and memory limits are in, file renames are next",
+  "at": "N9 is in progress with its hardening: process creation and memory limits are in, file renames are under way",
   "crates": [
     {
       "name": "kernel",
@@ -111,7 +111,8 @@
     {
       "name": "N9",
       "title": "Close",
-      "scope": "the last of the LandingZone tree deleted, on arm64"
+      "scope": "the last of the LandingZone tree deleted, on arm64",
+      "state": "in progress"
     },
     {
       "name": "N10",
@@ -131,197 +132,57 @@
     }
   ],
   "next": {
-    "name": "N8",
+    "name": "N9",
     "slices": [
       {
-        "slice": "N8.0a",
-        "what": "Documents and records brought in line with the plan",
+        "slice": "N9.PRE",
+        "what": "The hardening: robustness work found during N8, before the old tree is deleted",
+        "state": "in progress"
+      },
+      {
+        "slice": "N9.PRE.0",
+        "what": "Process creation and program start",
         "state": "done"
       },
       {
-        "slice": "N8.0e",
-        "what": "The three futex benchmark rows N7 left over their limit, fixed before the new baseline",
+        "slice": "N9.PRE.1",
+        "what": "The limits on a process's memory, and raw disk transfers",
         "state": "done"
       },
       {
-        "slice": "N8.0b",
-        "what": "Coverage first: new smoke steps and OpenBSD comparisons for pf, IPsec, WireGuard and softraid, green on the old code",
-        "state": "done"
+        "slice": "N9.PRE.2",
+        "what": "File renames",
+        "state": "in progress"
       },
       {
-        "slice": "N8.0c",
-        "what": "Benchmarks first: the old code's timings for pf, IPsec, WireGuard and exec",
-        "state": "done"
+        "slice": "N9.PRE.3",
+        "what": "The NFS server, UDF and long memory operations",
+        "state": "in progress"
       },
       {
-        "slice": "N8.0d",
-        "what": "The wire structures of pf, PF_KEY and WireGuard into `sysdefs`",
-        "state": "done"
+        "slice": "N9.PRE.4",
+        "what": "Copies between a file and memory",
+        "state": "pending"
       },
       {
-        "slice": "N8.1",
-        "what": "The crypto primitives into a leaf crate of their own, with a guaranteed key wipe",
-        "state": "done"
+        "slice": "N9.PRE.5",
+        "what": "Per-user limits",
+        "state": "pending"
       },
       {
-        "slice": "N8.1b",
-        "what": "No key left on the kernel stack: copies the compiler makes and nobody wipes",
-        "state": "done"
+        "slice": "N9.PRE.6",
+        "what": "The page daemon",
+        "state": "pending"
       },
       {
-        "slice": "N8.2",
-        "what": "crypto(9), the kernel's crypto framework",
-        "state": "done"
+        "slice": "N9.PRE.7",
+        "what": "The hardening's close: every check on one tree",
+        "state": "pending"
       },
       {
-        "slice": "N8.3",
-        "what": "softraid's CRYPTO and RAID 1C disciplines",
-        "state": "done"
-      },
-      {
-        "slice": "N8.4a",
-        "what": "WireGuard's handshake and cookies",
-        "state": "done"
-      },
-      {
-        "slice": "N8.4b",
-        "what": "wg(4), the WireGuard interface",
-        "state": "done"
-      },
-      {
-        "slice": "N8.5a0",
-        "what": "Pinned queues and trees in `hal` for pf's objects",
-        "state": "done"
-      },
-      {
-        "slice": "N8.5a",
-        "what": "pf's types and locks",
-        "state": "done"
-      },
-      {
-        "slice": "N8.5b",
-        "what": "pf's tables",
-        "state": "done"
-      },
-      {
-        "slice": "N8.5c",
-        "what": "pf's rulesets, OS fingerprints and interfaces",
-        "state": "done"
-      },
-      {
-        "slice": "N8.5d",
-        "what": "The queue disciplines: hfsc and fq_codel",
-        "state": "done"
-      },
-      {
-        "slice": "N8.5e",
-        "what": "pf's state table, source nodes and purge",
-        "state": "done"
-      },
-      {
-        "slice": "N8.5f",
-        "what": "pf's packet normalization",
-        "state": "done"
-      },
-      {
-        "slice": "N8.5g1",
-        "what": "pf's rule evaluation and state creation",
-        "state": "done"
-      },
-      {
-        "slice": "N8.5g2",
-        "what": "pf's packet path: TCP tracking, synproxy, ICMP",
-        "state": "done"
-      },
-      {
-        "slice": "N8.5h",
-        "what": "/dev/pf and its ioctls",
-        "state": "done"
-      },
-      {
-        "slice": "N8.5i",
-        "what": "pflog(4) and pflow(4)",
-        "state": "done"
-      },
-      {
-        "slice": "N8.5j",
-        "what": "pfsync(4)",
-        "state": "done"
-      },
-      {
-        "slice": "N8.6a",
-        "what": "PF_KEY's message parsing",
-        "state": "done"
-      },
-      {
-        "slice": "N8.6a2",
-        "what": "PF_KEY refuses over-long addresses, in the running parser too",
-        "state": "done"
-      },
-      {
-        "slice": "N8.6b",
-        "what": "IPsec's security associations and policy",
-        "state": "done"
-      },
-      {
-        "slice": "N8.6c1",
-        "what": "ESP, AH, IPComp and TCP-MD5",
-        "state": "done"
-      },
-      {
-        "slice": "N8.6c2",
-        "what": "IPsec input and output, IP-in-IP, enc(4)",
-        "state": "done"
-      },
-      {
-        "slice": "N8.6d",
-        "what": "The PF_KEY socket",
-        "state": "done"
-      },
-      {
-        "slice": "N8.7",
-        "what": "The switch: the image runs the new pf and IPsec, the old copies go",
-        "state": "done"
-      },
-      {
-        "slice": "N8.8a",
-        "what": "The device switch's roles in the kernel",
-        "state": "done"
-      },
-      {
-        "slice": "N8.8b",
-        "what": "The 22 device shims into their drivers",
-        "state": "done"
-      },
-      {
-        "slice": "N8.8c",
-        "what": "The controlling terminal, /dev/tty",
-        "state": "done"
-      },
-      {
-        "slice": "N8.9a",
-        "what": "unveil(2)",
-        "state": "done"
-      },
-      {
-        "slice": "N8.9b",
-        "what": "exec and the ELF loader",
-        "state": "done"
-      },
-      {
-        "slice": "N8.9c",
-        "what": "pledge(2)",
-        "state": "done"
-      },
-      {
-        "slice": "N8.9d",
-        "what": "Core dumps, written from OpenBSD's C",
-        "state": "done"
-      },
-      {
-        "slice": "N8.10",
-        "what": "Close: every check, the comparison with OpenBSD, the tag",
-        "state": "done"
+        "slice": "N9.0",
+        "what": "The ABI's headers, generated from one set of definitions",
+        "state": "pending"
       }
     ]
   }

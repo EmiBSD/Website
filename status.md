@@ -40,12 +40,11 @@ Each line is checked by a scripted QEMU boot, the smoke tests, at every mileston
 
 ## {{ s.next.name }}, the milestone in progress
 
-N8 moves the security subsystems out of the LandingZone tree into the safe kernel: the crypto
-framework, softraid's encryption, WireGuard, pf, IPsec, the device switch, unveil, exec and
-pledge, about 100,000 lines and 965 `unsafe`. pf and IPsec are built beside the old copies and
-switched over together at N8.7. Work started on 2026-12-20.
+N9 deletes what is left of the LandingZone tree, on arm64: the last glue, the kernel debugger's
+connections and the boot code move, and the kernel no longer links the old crate. It begins with a
+hardening, N9.PRE, which makes the system sturdier under load and under limits.
 
-The slices below are N8's plan of 2026-12-20; a slice may be split or renumbered when it starts.
+The slices after N9.0 are added when N9's plan is decided; a slice may be split or renumbered.
 "Planning" means its design is being written, before any code.
 
 | Slice | What moves | State |
@@ -56,9 +55,10 @@ The slices below are N8's plan of 2026-12-20; a slice may be split or renumbered
 
 N12.1, a performance slice brought forward, made the walks over a process's memory map 36-80 % faster.
 
-N7, the milestone before, closed on 2026-12-20: every arm64 driver now runs on the safe kernel
-([tag n7-devices](https://github.com/EmiBSD/Kernel/releases/tag/n7-devices)). N6's results are in
-[its news entry]({{ '/news/2026/11/26/n6-met/' | relative_url }}).
+N8, the milestone before, closed on 2026-12-24: the crypto framework, softraid's encryption,
+WireGuard, pf, IPsec, unveil, exec and pledge now run from the safe kernel. N7, every arm64
+driver, closed on 2026-12-20
+([tag n7-devices](https://github.com/EmiBSD/Kernel/releases/tag/n7-devices)).
 
 ## The crates today
 
