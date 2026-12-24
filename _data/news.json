@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T13:08:30-03:00",
+  "repo": "Kernel",
+  "title": "N9.PRE.6 done: when memory runs short, the kernel now takes back the pages of files instead of giving up",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-24T08:43:18-03:00",
   "repo": "Kernel",
   "title": "The preparation of N9 has begun beside the hardening: the ABI's last names and the baseline benchmarks",
