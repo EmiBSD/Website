@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T01:53:25-03:00",
+  "repo": "Kernel",
+  "title": "N9.PRE.3 done: the NFS server, UDF and long memory operations are sturdier",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-24T01:01:00-03:00",
   "repo": "Kernel",
   "title": "Hardening before N9: the limits on a process's memory are in",
