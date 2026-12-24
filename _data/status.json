@@ -1,7 +1,7 @@
 {
-  "commit": "4ebac314",
+  "commit": "2ee48773",
   "date": "2026-12-24",
-  "at": "N9 is in progress: its hardening is finished and checked whole, and the preparation of what follows goes in next",
+  "at": "N9 is in progress: its hardening and its preparation are finished; the plan of the rest is being decided",
   "crates": [
     {
       "name": "kernel",
@@ -187,17 +187,17 @@
       {
         "slice": "N9.0.1",
         "what": "Preparation: the ABI's names that only the old crate defines",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.0.2",
         "what": "Preparation: benchmarks of the old memory, clock and copy code, to compare with later",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.0.3",
         "what": "Preparation: the old crate's tests with no equivalent in the new kernel",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.1",

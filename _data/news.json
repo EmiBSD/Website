@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T18:58:15-03:00",
+  "repo": "Kernel",
+  "title": "N9's preparation is in: the old tree's own tests now live in the new kernel, and its memory and clock code is timed for comparison",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-24T17:51:39-03:00",
   "repo": "Kernel",
   "title": "N9.PRE, the hardening, is finished: 14,618 tests and every boot test pass, and the comparison with OpenBSD shows no unexpected difference",

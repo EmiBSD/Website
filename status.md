@@ -45,8 +45,8 @@ connections and the boot code move, and the kernel no longer links the old crate
 hardening, N9.PRE, which made the system sturdier under load and under limits.
 
 N9.0 to N9.16 are the draft plan of 2026-12-23. The preparation, N9.0.1 to N9.0.3,
-deletes nothing; the rest starts after it, not in the order of the numbers, and a slice may still
-be split, renumbered or changed.
+deleted nothing and is done; the rest does not go in the order of the numbers, and a slice may
+still be split, renumbered or changed.
 "Planning" means its design is being written, before any code.
 
 | Slice | What moves | State |
