@@ -1,7 +1,7 @@
 {
-  "commit": "9e8c60dc",
-  "date": "2026-12-23",
-  "at": "N8, security subsystems, is closing: every part is in the image and the closing tests are being prepared",
+  "commit": "526e6d02",
+  "date": "2026-12-24",
+  "at": "N8, security subsystems, is met; a hardening slice comes next, before N9 deletes the old tree",
   "crates": [
     {
       "name": "kernel",
@@ -13,7 +13,7 @@
       "name": "abi",
       "files": 13,
       "unsafe": 0,
-      "note": "`#![forbid(unsafe_code)]`; 190 of the 331 system-call entries handled natively"
+      "note": "`#![forbid(unsafe_code)]`; 193 of the 331 system-call entries handled natively"
     },
     {
       "name": "entry",
@@ -105,7 +105,8 @@
       "name": "N8",
       "title": "Security subsystems",
       "scope": "pf, IPsec, WireGuard, pledge, unveil, exec, the crypto framework",
-      "state": "in progress"
+      "date": "2026-12-24T00:10:43-03:00",
+      "url": "https://github.com/EmiBSD/Kernel"
     },
     {
       "name": "N9",
@@ -320,7 +321,7 @@
       {
         "slice": "N8.10",
         "what": "Close: every check, the comparison with OpenBSD, the tag",
-        "state": "in progress"
+        "state": "done"
       }
     ]
   }
