@@ -1,7 +1,7 @@
 {
-  "commit": "f1f5f7f4",
+  "commit": "98775c81",
   "date": "2026-12-24",
-  "at": "N9 is in progress with its hardening: five of its eight parts are in, two are under way",
+  "at": "N9 is in progress with its hardening: six of its eight parts are in, the last two are under way",
   "crates": [
     {
       "name": "kernel",
@@ -167,7 +167,7 @@
       {
         "slice": "N9.PRE.5",
         "what": "Per-user limits",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.PRE.6",
@@ -177,7 +177,7 @@
       {
         "slice": "N9.PRE.7",
         "what": "The last fixes, and one check of the whole hardening",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.0",

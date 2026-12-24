@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T07:21:15-03:00",
+  "repo": "Kernel",
+  "title": "N9.PRE.5 done: each user now has a fair share of the kernel's memory for network and events",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-24T06:56:55-03:00",
   "repo": "Kernel",
   "title": "N9.PRE.4 done: programs that read and write files mapped in memory no longer get in each other's way",
