@@ -41,12 +41,12 @@ Each line is checked by a scripted QEMU boot, the smoke tests, at every mileston
 ## {{ s.next.name }}, the milestone in progress
 
 N9 deletes what is left of the LandingZone tree, on arm64: the last glue, the kernel debugger's
-connections and the boot code move, and the kernel no longer links the old crate. It begins with a
-hardening, N9.PRE, which makes the system sturdier under load and under limits.
+connections and the boot code move, and the kernel no longer links the old crate. It began with a
+hardening, N9.PRE, which made the system sturdier under load and under limits.
 
-N9.0 to N9.16 are the draft plan of 2026-12-23. Only the preparation, N9.0.1 to N9.0.3, runs
-beside the hardening, and it deletes nothing; the rest starts after it, not in the order of the
-numbers, and a slice may still be split, renumbered or changed.
+N9.0 to N9.16 are the draft plan of 2026-12-23. The preparation, N9.0.1 to N9.0.3,
+deletes nothing; the rest starts after it, not in the order of the numbers, and a slice may still
+be split, renumbered or changed.
 "Planning" means its design is being written, before any code.
 
 | Slice | What moves | State |
