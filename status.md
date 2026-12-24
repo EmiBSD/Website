@@ -44,7 +44,8 @@ N9 deletes what is left of the LandingZone tree, on arm64: the last glue, the ke
 connections and the boot code move, and the kernel no longer links the old crate. It begins with a
 hardening, N9.PRE, which makes the system sturdier under load and under limits.
 
-The slices after N9.0 are added when N9's plan is decided; a slice may be split or renumbered.
+N9.0 to N9.16 are the draft plan of 2026-12-23. They start after the hardening, not in the order of
+their numbers, and a slice may still be split, renumbered or changed.
 "Planning" means its design is being written, before any code.
 
 | Slice | What moves | State |

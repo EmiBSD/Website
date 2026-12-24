@@ -183,6 +183,86 @@
         "slice": "N9.0",
         "what": "The ABI's headers, generated from one set of definitions",
         "state": "pending"
+      },
+      {
+        "slice": "N9.1",
+        "what": "The device tables: which drivers exist and which devices they serve",
+        "state": "pending"
+      },
+      {
+        "slice": "N9.2",
+        "what": "The kernel's memory pools",
+        "state": "pending"
+      },
+      {
+        "slice": "N9.3",
+        "what": "The general memory allocator",
+        "state": "pending"
+      },
+      {
+        "slice": "N9.4",
+        "what": "What is left of the old runtime: locks, lists and trees",
+        "state": "pending"
+      },
+      {
+        "slice": "N9.5",
+        "what": "The clock's work and each processor's data",
+        "state": "pending"
+      },
+      {
+        "slice": "N9.6",
+        "what": "The remaining sysctl values",
+        "state": "pending"
+      },
+      {
+        "slice": "N9.7",
+        "what": "The last glue of open files",
+        "state": "pending"
+      },
+      {
+        "slice": "N9.8",
+        "what": "The last glue of processes",
+        "state": "pending"
+      },
+      {
+        "slice": "N9.9",
+        "what": "System calls reach the new kernel directly",
+        "state": "pending"
+      },
+      {
+        "slice": "N9.10",
+        "what": "The kernel's entry at boot",
+        "state": "pending"
+      },
+      {
+        "slice": "N9.11",
+        "what": "Console messages, panics and the kernel debugger",
+        "state": "pending"
+      },
+      {
+        "slice": "N9.12",
+        "what": "The machine's setup at boot",
+        "state": "pending"
+      },
+      {
+        "slice": "N9.13",
+        "what": "The self-tests",
+        "state": "pending"
+      },
+      {
+        "slice": "N9.14",
+        "what": "The main start-up; the kernel builds without the old crate",
+        "state": "pending"
+      },
+      {
+        "slice": "N9.15",
+        "what": "The old crate is deleted",
+        "state": "pending"
+      },
+      {
+        "slice": "N9.16",
+        "what": "Close: every test, the comparison with OpenBSD, the benchmarks",
+        "state": "pending"
       }
     ]
   }
