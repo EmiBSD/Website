@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T16:12:43-03:00",
+  "repo": "Kernel",
+  "title": "N9.PRE.7, first half: a program that writes to a file through memory is now told when the write fails",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-24T13:08:30-03:00",
   "repo": "Kernel",
   "title": "N9.PRE.6 done: when memory runs short, the kernel now takes back the pages of files instead of giving up",
