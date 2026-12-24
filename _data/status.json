@@ -197,7 +197,7 @@
       {
         "slice": "N9.0.3",
         "what": "Preparation: the old crate's tests with no equivalent in the new kernel",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.1",
