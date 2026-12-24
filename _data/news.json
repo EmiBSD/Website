@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-12-24T00:36:50-03:00",
+  "repo": "Kernel",
+  "title": "The hardening before N9 has begun: process creation and program start are in",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
+  "date": "2026-12-24T00:10:43-03:00",
+  "repo": "Kernel",
+  "title": "N8 is met: every security subsystem runs from the safe kernel",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-23T17:05:28-03:00",
   "repo": "Kernel",
   "title": "N8.10 started: the closing tests of the security milestone are being prepared",

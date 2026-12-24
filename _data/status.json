@@ -1,7 +1,7 @@
 {
-  "commit": "526e6d02",
+  "commit": "d670d3d0",
   "date": "2026-12-24",
-  "at": "N8, security subsystems, is met; a hardening slice comes next, before N9 deletes the old tree",
+  "at": "the hardening slice between N8 and N9: process creation is in, memory limits are next",
   "crates": [
     {
       "name": "kernel",
