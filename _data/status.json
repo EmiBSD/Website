@@ -1,7 +1,7 @@
 {
   "commit": "98775c81",
   "date": "2026-12-24",
-  "at": "N9 is in progress with its hardening: six of its eight parts are in, the last two are under way",
+  "at": "N9 is in progress with its hardening: six of its eight parts are in, the last two are under way; the preparation of what follows has begun",
   "crates": [
     {
       "name": "kernel",
@@ -182,6 +182,21 @@
       {
         "slice": "N9.0",
         "what": "The ABI's headers, generated from one set of definitions",
+        "state": "in progress"
+      },
+      {
+        "slice": "N9.0.1",
+        "what": "Preparation: the ABI's names that only the old crate defines",
+        "state": "in progress"
+      },
+      {
+        "slice": "N9.0.2",
+        "what": "Preparation: benchmarks of the old memory, clock and copy code, to compare with later",
+        "state": "in progress"
+      },
+      {
+        "slice": "N9.0.3",
+        "what": "Preparation: the old crate's tests with no equivalent in the new kernel",
         "state": "pending"
       },
       {
