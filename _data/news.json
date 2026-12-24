@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T06:56:55-03:00",
+  "repo": "Kernel",
+  "title": "N9.PRE.4 done: programs that read and write files mapped in memory no longer get in each other's way",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-24T03:03:24-03:00",
   "repo": "Kernel",
   "title": "N9.PRE.2 done: file renames hold up when several processes work on the same names",
