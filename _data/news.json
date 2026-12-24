@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T03:03:24-03:00",
+  "repo": "Kernel",
+  "title": "N9.PRE.2 done: file renames hold up when several processes work on the same names",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-24T01:53:25-03:00",
   "repo": "Kernel",
   "title": "N9.PRE.3 done: the NFS server, UDF and long memory operations are sturdier",

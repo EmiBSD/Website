@@ -1,7 +1,7 @@
 {
-  "commit": "1601c751",
+  "commit": "d3d079b6",
   "date": "2026-12-24",
-  "at": "N9 is in progress with its hardening: three of its eight parts are in, two are under way",
+  "at": "N9 is in progress with its hardening: four of its eight parts are in, two are under way",
   "crates": [
     {
       "name": "kernel",
@@ -152,7 +152,7 @@
       {
         "slice": "N9.PRE.2",
         "what": "File renames",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.PRE.3",
@@ -167,7 +167,7 @@
       {
         "slice": "N9.PRE.5",
         "what": "Per-user limits",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.PRE.6",
