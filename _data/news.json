@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T03:04:49-03:00",
+  "repo": "Kernel",
+  "title": "The kernel's memory pools are rewritten with proofs, and the old tree goes from 505 `unsafe` to 419",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-25T02:33:06-03:00",
   "repo": "Kernel",
   "title": "A C compiler now checks the kernel's own definitions against OpenBSD's headers, six modules so far",

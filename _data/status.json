@@ -1,11 +1,11 @@
 {
-  "commit": "23789ce0",
+  "commit": "ef0cf3c8",
   "date": "2026-12-25",
-  "at": "N9 is in progress: a C compiler now checks the kernel's definitions against OpenBSD's headers; memory pools, sysctl values and the glue of processes are next",
+  "at": "N9 is in progress: the memory pools are the safe layer's own; sysctl values, the glue of processes and the general allocator are next",
   "crates": [
     {
       "name": "kernel",
-      "files": 674,
+      "files": 677,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,8 +23,8 @@
     },
     {
       "name": "hal",
-      "files": 158,
-      "unsafe": 285,
+      "files": 162,
+      "unsafe": 295,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 253,
-      "unsafe": 505,
+      "files": 248,
+      "unsafe": 419,
       "note": "shrinks as subsystems move out; deleted at N9"
     },
     {
@@ -244,7 +244,7 @@
       {
         "slice": "N9.2",
         "what": "The kernel's memory pools",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.3",
