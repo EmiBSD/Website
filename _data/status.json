@@ -279,7 +279,7 @@
       {
         "slice": "N9.4",
         "what": "What is left of the old runtime: locks, lists and trees",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.5",
