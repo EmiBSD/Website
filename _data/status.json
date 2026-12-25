@@ -1,11 +1,11 @@
 {
-  "commit": "04677f53",
+  "commit": "31346f87",
   "date": "2026-12-25",
-  "at": "N9 is in progress: every system call now reaches the new kernel directly; the kernel debugger and the device tables are next",
+  "at": "N9 is in progress: the kernel debugger is in the new kernel; the device tables are next",
   "crates": [
     {
       "name": "kernel",
-      "files": 687,
+      "files": 703,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,8 +23,8 @@
     },
     {
       "name": "hal",
-      "files": 165,
-      "unsafe": 306,
+      "files": 166,
+      "unsafe": 309,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 223,
-      "unsafe": 385,
+      "files": 208,
+      "unsafe": 364,
       "note": "shrinks as subsystems move out; deleted at N9"
     },
     {
@@ -309,7 +309,7 @@
       {
         "slice": "N9.11b",
         "what": "The kernel debugger",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.12",

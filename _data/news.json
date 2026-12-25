@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T13:28:57-03:00",
+  "repo": "Kernel",
+  "title": "The kernel debugger now lives in the new kernel, in safe Rust: it ends on damaged data and never waits for a lock that a stopped processor holds",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-25T11:36:39-03:00",
   "repo": "Kernel",
   "title": "Every system call now goes straight to the new kernel, with nothing of the old tree in between; releases will ship the headers and name the calls the kernel lacks",
