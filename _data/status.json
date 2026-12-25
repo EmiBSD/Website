@@ -1,11 +1,11 @@
 {
-  "commit": "49498e0c",
+  "commit": "a4d21213",
   "date": "2026-12-25",
-  "at": "N9 is in progress: a C compiler checks every definition shared with programs; the general allocator, the system calls and the kernel debugger are next",
+  "at": "N9 is in progress: the general allocator is the new kernel's own; the system calls, the kernel debugger and the shipped headers are next",
   "crates": [
     {
       "name": "kernel",
-      "files": 683,
+      "files": 684,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,8 +23,8 @@
     },
     {
       "name": "hal",
-      "files": 163,
-      "unsafe": 299,
+      "files": 165,
+      "unsafe": 306,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 240,
-      "unsafe": 410,
+      "files": 237,
+      "unsafe": 387,
       "note": "shrinks as subsystems move out; deleted at N9"
     },
     {
@@ -254,7 +254,7 @@
       {
         "slice": "N9.3",
         "what": "The general memory allocator",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.4",
