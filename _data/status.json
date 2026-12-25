@@ -1,11 +1,11 @@
 {
-  "commit": "d948f0ed",
+  "commit": "df8a38b0",
   "date": "2026-12-25",
-  "at": "N9 is in progress: panics and console messages are the new kernel's; the general allocator, the glue of processes and the kernel debugger are next",
+  "at": "N9 is in progress: the glue of processes is the new kernel's; the general allocator, the system calls and the kernel debugger are next",
   "crates": [
     {
       "name": "kernel",
-      "files": 680,
+      "files": 683,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,7 +36,7 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 243,
+      "files": 240,
       "unsafe": 410,
       "note": "shrinks as subsystems move out; deleted at N9"
     },
@@ -284,12 +284,12 @@
       {
         "slice": "N9.8",
         "what": "The last glue of processes",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.9",
         "what": "System calls reach the new kernel directly",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.10",

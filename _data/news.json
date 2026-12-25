@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T07:42:42-03:00",
+  "repo": "Kernel",
+  "title": "The new kernel now keeps its own tables of processes and open files, and starts init itself; the system calls are next",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-25T06:11:07-03:00",
   "repo": "Kernel",
   "title": "Panics and console messages now come from the new kernel, and a panic needs nothing of the old tree to be reported",
