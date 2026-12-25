@@ -1,5 +1,5 @@
 {
-  "commit": "3f755e70",
+  "commit": "bed7c81d",
   "date": "2026-12-25",
   "at": "N9 is in progress: a thread's address space is now its own by construction; the general allocator, the glue of processes and the panic path are next",
   "crates": [
@@ -222,8 +222,13 @@
         "state": "done"
       },
       {
-        "slice": "N9.0.7",
-        "what": "The same check over the other 108 modules of definitions",
+        "slice": "N9.0.7a",
+        "what": "The same check over the 63 modules of definitions outside the network",
+        "state": "done"
+      },
+      {
+        "slice": "N9.0.7b",
+        "what": "The same check over the network's 45 modules",
         "state": "in progress"
       },
       {

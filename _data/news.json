@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T05:14:07-03:00",
+  "repo": "Kernel",
+  "title": "A C compiler now holds 69 modules of the kernel's definitions to OpenBSD's headers; the network's 45 are next",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-25T04:39:27-03:00",
   "repo": "Kernel",
   "title": "Each thread now owns the record of its address space, which no other thread can read by mistake",
