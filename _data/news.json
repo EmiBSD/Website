@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T00:13:07-03:00",
+  "repo": "Kernel",
+  "title": "Work starts on the last sysctl values that the old tree still answers",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-24T23:51:28-03:00",
   "repo": "Kernel",
   "title": "Work starts on a check, made with a C compiler, that the kernel's definitions and the headers programs compile against agree",

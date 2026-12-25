@@ -1,6 +1,6 @@
 {
   "commit": "d8f90abd",
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "at": "N9 is in progress: the clock's work and each processor's data are in the new kernel; memory pools, open files and the entry at boot are next",
   "crates": [
     {
@@ -249,7 +249,7 @@
       {
         "slice": "N9.6",
         "what": "The remaining sysctl values",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.7",
