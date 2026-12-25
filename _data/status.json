@@ -1,7 +1,7 @@
 {
-  "commit": "2371bdda",
+  "commit": "bc08ec12",
   "date": "2026-12-25",
-  "at": "N9 is in progress: the device and protocol tables are in the new kernel; the self-tests and the machine's setup are next",
+  "at": "N9 is in progress: the machine's setup and the self-tests are in their last checks, and the last of the old runtime is being removed",
   "crates": [
     {
       "name": "kernel",
@@ -189,7 +189,7 @@
       {
         "slice": "N9.PRE.8",
         "what": "Four fixes left over from the hardening, made beside the other work",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.0",

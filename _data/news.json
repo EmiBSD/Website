@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T19:40:41-03:00",
+  "repo": "Kernel",
+  "title": "The file systems now meet a damaged disk with an error and a read-only mount, and the kernel keeps running",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-25T16:23:16-03:00",
   "repo": "Kernel",
   "title": "The tables of devices, drivers and network protocols now live in the new kernel as plain constants; the old tree is down to 162 files and 227 unsafe",
