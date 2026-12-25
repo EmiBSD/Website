@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T23:51:28-03:00",
+  "repo": "Kernel",
+  "title": "Work starts on a check, made with a C compiler, that the kernel's definitions and the headers programs compile against agree",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-24T23:28:37-03:00",
   "repo": "Kernel",
   "title": "The clock's work and each processor's scheduling data now run from the safe kernel",

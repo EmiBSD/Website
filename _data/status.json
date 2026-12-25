@@ -217,6 +217,11 @@
         "state": "done"
       },
       {
+        "slice": "N9.0.6",
+        "what": "A C compiler checks that the kernel's definitions and the headers agree",
+        "state": "in progress"
+      },
+      {
         "slice": "N9.1",
         "what": "The device tables: which drivers exist and which devices they serve",
         "state": "pending"
