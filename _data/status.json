@@ -1,11 +1,11 @@
 {
-  "commit": "ef0cf3c8",
+  "commit": "6c359eb0",
   "date": "2026-12-25",
-  "at": "N9 is in progress: the memory pools are the safe layer's own; sysctl values, the glue of processes and the general allocator are next",
+  "at": "N9 is in progress: every sysctl value but four groups is the new kernel's; the general allocator, the glue of processes and the panic path are next",
   "crates": [
     {
       "name": "kernel",
-      "files": 677,
+      "files": 679,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 248,
-      "unsafe": 419,
+      "files": 246,
+      "unsafe": 416,
       "note": "shrinks as subsystems move out; deleted at N9"
     },
     {
@@ -249,7 +249,7 @@
       {
         "slice": "N9.3",
         "what": "The general memory allocator",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.4",
@@ -264,7 +264,7 @@
       {
         "slice": "N9.6",
         "what": "The remaining sysctl values",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.7",
