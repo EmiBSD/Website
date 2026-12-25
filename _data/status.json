@@ -1,19 +1,19 @@
 {
-  "commit": "a4d21213",
+  "commit": "04677f53",
   "date": "2026-12-25",
-  "at": "N9 is in progress: the general allocator is the new kernel's own; the system calls, the kernel debugger and the shipped headers are next",
+  "at": "N9 is in progress: every system call now reaches the new kernel directly; the kernel debugger and the device tables are next",
   "crates": [
     {
       "name": "kernel",
-      "files": 684,
+      "files": 687,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
     {
       "name": "abi",
-      "files": 13,
+      "files": 14,
       "unsafe": 0,
-      "note": "`#![forbid(unsafe_code)]`; 193 of the 331 system-call entries handled natively"
+      "note": "`#![forbid(unsafe_code)]`; 206 of the 331 system-call entries handled natively, the other 125 absent"
     },
     {
       "name": "entry",
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 237,
-      "unsafe": 387,
+      "files": 223,
+      "unsafe": 385,
       "note": "shrinks as subsystems move out; deleted at N9"
     },
     {
@@ -187,6 +187,11 @@
         "state": "done"
       },
       {
+        "slice": "N9.PRE.8",
+        "what": "Four fixes left over from the hardening, made beside the other work",
+        "state": "in progress"
+      },
+      {
         "slice": "N9.0",
         "what": "The ABI's headers, generated from one set of definitions",
         "state": "in progress"
@@ -239,12 +244,12 @@
       {
         "slice": "N9.0.9",
         "what": "The headers, shipped with the kernel",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.1",
         "what": "The device tables: which drivers exist and which devices they serve",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.2",
@@ -289,7 +294,7 @@
       {
         "slice": "N9.9",
         "what": "System calls reach the new kernel directly",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.10",

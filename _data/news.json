@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T11:36:39-03:00",
+  "repo": "Kernel",
+  "title": "Every system call now goes straight to the new kernel, with nothing of the old tree in between; releases will ship the headers and name the calls the kernel lacks",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-25T09:50:32-03:00",
   "repo": "Kernel",
   "title": "The kernel's general memory allocator is now native: each block has one owner, and Rust's own allocations use it too",
