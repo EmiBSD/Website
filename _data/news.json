@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T02:33:06-03:00",
+  "repo": "Kernel",
+  "title": "A C compiler now checks the kernel's own definitions against OpenBSD's headers, six modules so far",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-25T02:04:54-03:00",
   "repo": "Kernel",
   "title": "Open files, and the copies of data between programs and the kernel, are now the safe kernel's own",
