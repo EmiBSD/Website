@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T21:47:29-03:00",
+  "repo": "Kernel",
+  "title": "The amd64 tree is set aside until N10, and the old tree's code that nothing used any more is gone",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-24T19:06:26-03:00",
   "repo": "Kernel",
   "title": "N9's plan is decided: the removal of the old tree starts with the memory pools, the clock, the entry at boot and the amd64 tree",

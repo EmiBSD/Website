@@ -1,7 +1,7 @@
 {
-  "commit": "ca034ec1",
+  "commit": "e43f57a9",
   "date": "2026-12-24",
-  "at": "N9 is in progress: its plan is decided, and the first four parts of the old tree's removal have started",
+  "at": "N9 is in progress: the amd64 tree is set aside, the old tree's dead code is gone, and the glue of open files is next",
   "crates": [
     {
       "name": "kernel",
@@ -29,16 +29,23 @@
     },
     {
       "name": "lib",
-      "files": 194,
+      "files": 201,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern`, `libz` and `crypto`"
     },
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 508,
-      "unsafe": 2360,
+      "files": 264,
+      "unsafe": 557,
       "note": "shrinks as subsystems move out; deleted at N9"
+    },
+    {
+      "name": "frozen",
+      "label": "amd64's tree, set aside",
+      "files": 195,
+      "unsafe": 1749,
+      "note": "moved out of `bsd`, not compiled; rewritten at N10"
     }
   ],
   "milestones": [
@@ -202,12 +209,12 @@
       {
         "slice": "N9.0.4",
         "what": "The amd64 tree set aside until its own milestone, N10",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.0.5",
         "what": "The old tree's code that nothing uses any more",
-        "state": "pending"
+        "state": "done"
       },
       {
         "slice": "N9.1",
@@ -242,7 +249,7 @@
       {
         "slice": "N9.7",
         "what": "The last glue of open files",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.8",

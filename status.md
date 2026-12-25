@@ -13,7 +13,8 @@ N10. There is no release.
 
 The goal is a kernel with no `unsafe`: today the `kernel` and `abi` crates hold **0**, the
 hardware layer `hal` holds {{ hal.unsafe }} (each with a written proof), and the ported LandingZone tree,
-`bsd`, still holds {{ bsd.unsafe }}, falling as each subsystem moves out. Figures from the
+`bsd`, still holds {{ bsd.unsafe }}, falling as each subsystem moves out. Most of the fall of
+2026-12-24 is not a reduction: amd64's tree was set aside in `frozen` until N10. Figures from the
 [Kernel]({{ site.repo }}) repository at commit `{{ s.commit }}` ({{ s.date }}), {{ s.at }}; the
 [numbers per crate](#the-crates-today) are at the end of the page.
 
