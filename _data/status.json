@@ -1,7 +1,7 @@
 {
-  "commit": "df8a38b0",
+  "commit": "49498e0c",
   "date": "2026-12-25",
-  "at": "N9 is in progress: the glue of processes is the new kernel's; the general allocator, the system calls and the kernel debugger are next",
+  "at": "N9 is in progress: a C compiler checks every definition shared with programs; the general allocator, the system calls and the kernel debugger are next",
   "crates": [
     {
       "name": "kernel",
@@ -229,17 +229,17 @@
       {
         "slice": "N9.0.7b",
         "what": "The same check over the network's 45 modules",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.0.8",
         "what": "The ABI's records that only the old tree defines",
-        "state": "pending"
+        "state": "done"
       },
       {
         "slice": "N9.0.9",
         "what": "The headers, shipped with the kernel",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.1",

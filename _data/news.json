@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T08:12:19-03:00",
+  "repo": "Kernel",
+  "title": "A C compiler now holds all 114 modules of the kernel's shared definitions to OpenBSD's headers: 6,208 constants and 614 types",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-25T07:42:42-03:00",
   "repo": "Kernel",
   "title": "The new kernel now keeps its own tables of processes and open files, and starts init itself; the system calls are next",
