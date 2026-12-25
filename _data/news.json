@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T02:04:54-03:00",
+  "repo": "Kernel",
+  "title": "Open files, and the copies of data between programs and the kernel, are now the safe kernel's own",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-25T01:49:50-03:00",
   "repo": "Kernel",
   "title": "Work starts on the last glue of processes, with each thread owning its view of memory",

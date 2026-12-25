@@ -1,11 +1,11 @@
 {
-  "commit": "373a3f59",
+  "commit": "236ba0ad",
   "date": "2026-12-25",
-  "at": "N9 is in progress: the kernel's entry at boot is in the hardware layer; memory pools and open files are next",
+  "at": "N9 is in progress: open files are the new kernel's; memory pools, sysctl values and the glue of processes are next",
   "crates": [
     {
       "name": "kernel",
-      "files": 673,
+      "files": 674,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 255,
-      "unsafe": 512,
+      "files": 253,
+      "unsafe": 505,
       "note": "shrinks as subsystems move out; deleted at N9"
     },
     {
@@ -254,7 +254,7 @@
       {
         "slice": "N9.7",
         "what": "The last glue of open files",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.8",
@@ -274,7 +274,7 @@
       {
         "slice": "N9.11",
         "what": "Console messages, panics and the kernel debugger",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.12",
