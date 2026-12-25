@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T00:43:36-03:00",
+  "repo": "Kernel",
+  "title": "The kernel's first instructions at boot now belong to the hardware layer, no longer to the old tree",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-25T00:13:07-03:00",
   "repo": "Kernel",
   "title": "Work starts on the last sysctl values that the old tree still answers",

@@ -1,7 +1,7 @@
 {
-  "commit": "d8f90abd",
+  "commit": "373a3f59",
   "date": "2026-12-25",
-  "at": "N9 is in progress: the clock's work and each processor's data are in the new kernel; memory pools, open files and the entry at boot are next",
+  "at": "N9 is in progress: the kernel's entry at boot is in the hardware layer; memory pools and open files are next",
   "crates": [
     {
       "name": "kernel",
@@ -23,8 +23,8 @@
     },
     {
       "name": "hal",
-      "files": 155,
-      "unsafe": 281,
+      "files": 158,
+      "unsafe": 285,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 259,
-      "unsafe": 547,
+      "files": 255,
+      "unsafe": 512,
       "note": "shrinks as subsystems move out; deleted at N9"
     },
     {
@@ -269,7 +269,7 @@
       {
         "slice": "N9.10",
         "what": "The kernel's entry at boot",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.11",
