@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-24T23:28:37-03:00",
+  "repo": "Kernel",
+  "title": "The clock's work and each processor's scheduling data now run from the safe kernel",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-24T21:47:29-03:00",
   "repo": "Kernel",
   "title": "The amd64 tree is set aside until N10, and the old tree's code that nothing used any more is gone",

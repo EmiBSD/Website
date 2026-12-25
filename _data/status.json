@@ -1,11 +1,11 @@
 {
-  "commit": "e43f57a9",
+  "commit": "d8f90abd",
   "date": "2026-12-24",
-  "at": "N9 is in progress: the amd64 tree is set aside, the old tree's dead code is gone, and the glue of open files is next",
+  "at": "N9 is in progress: the clock's work and each processor's data are in the new kernel; memory pools, open files and the entry at boot are next",
   "crates": [
     {
       "name": "kernel",
-      "files": 671,
+      "files": 673,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -24,7 +24,7 @@
     {
       "name": "hal",
       "files": 155,
-      "unsafe": 280,
+      "unsafe": 281,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 264,
-      "unsafe": 557,
+      "files": 259,
+      "unsafe": 547,
       "note": "shrinks as subsystems move out; deleted at N9"
     },
     {
@@ -239,7 +239,7 @@
       {
         "slice": "N9.5",
         "what": "The clock's work and each processor's data",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.6",
