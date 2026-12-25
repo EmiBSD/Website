@@ -329,7 +329,7 @@
       {
         "slice": "N9.12",
         "what": "The machine's setup at boot",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.13",
