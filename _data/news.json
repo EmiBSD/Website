@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T04:39:27-03:00",
+  "repo": "Kernel",
+  "title": "Each thread now owns the record of its address space, which no other thread can read by mistake",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-25T03:51:53-03:00",
   "repo": "Kernel",
   "title": "The list of open files and the last system-wide sysctl values are answered by the safe kernel",

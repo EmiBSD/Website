@@ -1,7 +1,7 @@
 {
-  "commit": "6c359eb0",
+  "commit": "3f755e70",
   "date": "2026-12-25",
-  "at": "N9 is in progress: every sysctl value but four groups is the new kernel's; the general allocator, the glue of processes and the panic path are next",
+  "at": "N9 is in progress: a thread's address space is now its own by construction; the general allocator, the glue of processes and the panic path are next",
   "crates": [
     {
       "name": "kernel",
@@ -24,7 +24,7 @@
     {
       "name": "hal",
       "files": 162,
-      "unsafe": 295,
+      "unsafe": 299,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -37,7 +37,7 @@
       "name": "bsd",
       "label": "the LandingZone tree",
       "files": 246,
-      "unsafe": 416,
+      "unsafe": 414,
       "note": "shrinks as subsystems move out; deleted at N9"
     },
     {
@@ -269,6 +269,11 @@
       {
         "slice": "N9.7",
         "what": "The last glue of open files",
+        "state": "done"
+      },
+      {
+        "slice": "N9.8a",
+        "what": "Preparation: each thread owns its address space's slot",
         "state": "done"
       },
       {
