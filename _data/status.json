@@ -247,6 +247,21 @@
         "state": "done"
       },
       {
+        "slice": "N9.0.10a",
+        "what": "The ABI's names still defined in the kernel, moved beside the rest: terminals, quotas and memory statistics",
+        "state": "in progress"
+      },
+      {
+        "slice": "N9.0.10b",
+        "what": "The same for processes, files and time",
+        "state": "pending"
+      },
+      {
+        "slice": "N9.0.11",
+        "what": "Older checks that the C compiler's check repeats, removed",
+        "state": "pending"
+      },
+      {
         "slice": "N9.1",
         "what": "The device tables: which drivers exist and which devices they serve",
         "state": "in progress"
