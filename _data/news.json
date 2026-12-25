@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T06:11:07-03:00",
+  "repo": "Kernel",
+  "title": "Panics and console messages now come from the new kernel, and a panic needs nothing of the old tree to be reported",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-25T05:14:07-03:00",
   "repo": "Kernel",
   "title": "A C compiler now holds 69 modules of the kernel's definitions to OpenBSD's headers; the network's 45 are next",

@@ -1,11 +1,11 @@
 {
-  "commit": "bed7c81d",
+  "commit": "d948f0ed",
   "date": "2026-12-25",
-  "at": "N9 is in progress: a thread's address space is now its own by construction; the general allocator, the glue of processes and the panic path are next",
+  "at": "N9 is in progress: panics and console messages are the new kernel's; the general allocator, the glue of processes and the kernel debugger are next",
   "crates": [
     {
       "name": "kernel",
-      "files": 679,
+      "files": 680,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,7 +23,7 @@
     },
     {
       "name": "hal",
-      "files": 162,
+      "files": 163,
       "unsafe": 299,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 246,
-      "unsafe": 414,
+      "files": 243,
+      "unsafe": 410,
       "note": "shrinks as subsystems move out; deleted at N9"
     },
     {
@@ -297,8 +297,13 @@
         "state": "done"
       },
       {
-        "slice": "N9.11",
-        "what": "Console messages, panics and the kernel debugger",
+        "slice": "N9.11a",
+        "what": "Console messages and panics",
+        "state": "done"
+      },
+      {
+        "slice": "N9.11b",
+        "what": "The kernel debugger",
         "state": "in progress"
       },
       {
