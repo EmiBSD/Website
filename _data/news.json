@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T16:23:16-03:00",
+  "repo": "Kernel",
+  "title": "The tables of devices, drivers and network protocols now live in the new kernel as plain constants; the old tree is down to 162 files and 227 unsafe",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-25T13:28:57-03:00",
   "repo": "Kernel",
   "title": "The kernel debugger now lives in the new kernel, in safe Rust: it ends on damaged data and never waits for a lock that a stopped processor holds",

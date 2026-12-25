@@ -1,11 +1,11 @@
 {
-  "commit": "31346f87",
+  "commit": "2371bdda",
   "date": "2026-12-25",
-  "at": "N9 is in progress: the kernel debugger is in the new kernel; the device tables are next",
+  "at": "N9 is in progress: the device and protocol tables are in the new kernel; the self-tests and the machine's setup are next",
   "crates": [
     {
       "name": "kernel",
-      "files": 703,
+      "files": 707,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,8 +23,8 @@
     },
     {
       "name": "hal",
-      "files": 166,
-      "unsafe": 309,
+      "files": 167,
+      "unsafe": 311,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,15 +36,15 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 208,
-      "unsafe": 364,
+      "files": 162,
+      "unsafe": 227,
       "note": "shrinks as subsystems move out; deleted at N9"
     },
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 195,
-      "unsafe": 1749,
+      "files": 218,
+      "unsafe": 1850,
       "note": "moved out of `bsd`, not compiled; rewritten at N10"
     }
   ],
@@ -264,7 +264,7 @@
       {
         "slice": "N9.1",
         "what": "The device tables: which drivers exist and which devices they serve",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.2",
@@ -334,7 +334,7 @@
       {
         "slice": "N9.13",
         "what": "The self-tests",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.14",
