@@ -353,6 +353,11 @@
         "state": "in progress"
       },
       {
+        "slice": "N9.14b",
+        "what": "One crate fewer: the kernel image is built by the crate that already holds the trap entry, and its version moves into the kernel",
+        "state": "pending"
+      },
+      {
         "slice": "N9.16",
         "what": "Close: every test, the comparison with OpenBSD, the benchmarks",
         "state": "pending"
