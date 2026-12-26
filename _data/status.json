@@ -1,7 +1,7 @@
 {
-  "commit": "fbe82a03",
+  "commit": "98e494cc",
   "date": "2026-12-26",
-  "at": "N9's close: one boot test of the final run failed, and its cause is being looked for",
+  "at": "N9's close: the failed boot test is explained and its script corrected, and the final full run has started again",
   "crates": [
     {
       "name": "kernel",

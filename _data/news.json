@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-26T18:46:56-03:00",
+  "repo": "Kernel",
+  "title": "One boot test of N9's final run failed because it did not allow for something OpenBSD does too; the test's script is corrected, the kernel is unchanged, and the whole run starts again",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-26T16:49:30-03:00",
   "repo": "Kernel",
   "title": "Operations that had become slower during N9 were repaired, five more are now timed against OpenBSD, and the final full test run of the milestone starts on that code",
