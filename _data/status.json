@@ -1,11 +1,11 @@
 {
-  "commit": "01b51380",
+  "commit": "c99e25a6",
   "date": "2026-12-25",
-  "at": "N9 is in progress: the self-tests and the old runtime are in their last checks, and the main start-up is moving to the new kernel",
+  "at": "N9 is in progress: the old runtime is in its last checks, and the main start-up is moving to the new kernel",
   "crates": [
     {
       "name": "kernel",
-      "files": 708,
+      "files": 714,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -24,7 +24,7 @@
     {
       "name": "hal",
       "files": 163,
-      "unsafe": 311,
+      "unsafe": 313,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 125,
-      "unsafe": 148,
+      "files": 113,
+      "unsafe": 101,
       "note": "shrinks as subsystems move out; deleted at N9"
     },
     {
@@ -334,7 +334,7 @@
       {
         "slice": "N9.13",
         "what": "The self-tests",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.14",
