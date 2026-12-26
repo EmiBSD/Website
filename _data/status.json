@@ -1,7 +1,7 @@
 {
-  "commit": "cfac541c",
+  "commit": "05edaac8",
   "date": "2026-12-26",
-  "at": "N9's close: the whole test run is being repeated on the last fixes",
+  "at": "N9's close: the full test run is under way on the final code",
   "crates": [
     {
       "name": "kernel",

@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-26T11:53:00-03:00",
+  "repo": "Kernel",
+  "title": "All the code of N9 is now in the kernel, and the full test run that closes the milestone has started on it",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-26T11:06:13-03:00",
   "repo": "Kernel",
   "title": "The last fixes of N9, in how programs with several threads stop and end, are in the kernel, and the whole test run is being repeated on them",
