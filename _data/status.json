@@ -1,7 +1,7 @@
 {
   "commit": "d0d5465d",
   "date": "2026-12-26",
-  "at": "N9 is in progress: the kernel builds without the old tree, and the empty crate left of it is being deleted",
+  "at": "N9 is in progress: the old tree is an empty crate that is being deleted, and the kernel image loses a crate of its own",
   "crates": [
     {
       "name": "kernel",
@@ -25,7 +25,7 @@
       "name": "stand",
       "files": 3,
       "unsafe": 1,
-      "note": "the kernel image; its one `unsafe` is the attribute on the function the boot entry calls"
+      "note": "on its way out: its version strings move into `kernel`, and the one line that the boot entry calls into `entry`"
     },
     {
       "name": "hal",
@@ -355,7 +355,7 @@
       {
         "slice": "N9.14b",
         "what": "One crate fewer: the kernel image is built by the crate that already holds the trap entry, and its version moves into the kernel",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.16",
