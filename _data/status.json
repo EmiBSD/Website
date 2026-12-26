@@ -1,7 +1,7 @@
 {
   "commit": "98e494cc",
   "date": "2026-12-26",
-  "at": "N9's close: the failed boot test is explained and its script corrected, and the final full run has started again",
+  "at": "N9's close: the full test run passed on the final code; the comparison with OpenBSD and the benchmarks are under way",
   "crates": [
     {
       "name": "kernel",
