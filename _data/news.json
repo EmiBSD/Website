@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-26T05:49:07-03:00",
+  "repo": "Kernel",
+  "title": "The old tree is gone: the crate that held LandingZone's code is deleted, and on arm64 the kernel has no `unsafe` outside its hardware layer but the attributes on its two entry points",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-26T03:47:47-03:00",
   "repo": "Kernel",
   "title": "The kernel's definitions for processes, files and time now live in one place, and a C compiler holds them to OpenBSD's headers",

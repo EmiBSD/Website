@@ -1,7 +1,7 @@
 {
-  "commit": "4ac68f3b",
+  "commit": "47d69cab",
   "date": "2026-12-26",
-  "at": "N9 is in progress: the old tree is an empty crate, and its deletion is next",
+  "at": "the old tree is deleted; N9 has its last checks and its close left",
   "crates": [
     {
       "name": "kernel",
@@ -34,11 +34,11 @@
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern`, `libz` and `crypto`"
     },
     {
-      "name": "bsd",
-      "label": "the LandingZone tree",
-      "files": 3,
+      "name": "init",
+      "label": "the test program `init/`",
+      "files": 2,
       "unsafe": 11,
-      "note": "an empty crate, being deleted; the 11 `unsafe` are the test program `init/`'s, counted here"
+      "note": "not the kernel: the first program that the test boots run when there is no userland"
     },
     {
       "name": "frozen",
@@ -344,7 +344,7 @@
       {
         "slice": "N9.15",
         "what": "The old crate is deleted",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.14b",
