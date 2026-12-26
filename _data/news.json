@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-26T01:22:10-03:00",
+  "repo": "Kernel",
+  "title": "The kernel now builds and boots without the old tree: its main start-up is in the new kernel, and an empty crate is all that is left to delete",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-25T22:55:19-03:00",
   "repo": "Kernel",
   "title": "The old locks, lists and trees are gone; the old tree is down to 18 files and 12 unsafe",

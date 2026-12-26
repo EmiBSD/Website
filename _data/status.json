@@ -1,11 +1,11 @@
 {
-  "commit": "42da2521",
-  "date": "2026-12-25",
-  "at": "N9 is in progress: the main start-up is moving to the new kernel, the last step before the old tree is deleted",
+  "commit": "d0d5465d",
+  "date": "2026-12-26",
+  "at": "N9 is in progress: the kernel builds without the old tree, and the empty crate left of it is being deleted",
   "crates": [
     {
       "name": "kernel",
-      "files": 716,
+      "files": 717,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -22,6 +22,12 @@
       "note": "safe Rust under `#![deny(unsafe_code)]`; its one `unsafe` is the attribute on the symbol it exports to `hal`'s trap assembly"
     },
     {
+      "name": "stand",
+      "files": 3,
+      "unsafe": 1,
+      "note": "the kernel image; its one `unsafe` is the attribute on the function the boot entry calls"
+    },
+    {
       "name": "hal",
       "files": 163,
       "unsafe": 312,
@@ -36,9 +42,9 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 18,
-      "unsafe": 12,
-      "note": "shrinks as subsystems move out; deleted at N9"
+      "files": 3,
+      "unsafe": 11,
+      "note": "an empty crate, being deleted; the 11 `unsafe` are the test program `init/`'s, counted here"
     },
     {
       "name": "frozen",
@@ -339,12 +345,12 @@
       {
         "slice": "N9.14",
         "what": "The main start-up; the kernel builds without the old crate",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.15",
         "what": "The old crate is deleted",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.16",
