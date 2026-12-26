@@ -1,11 +1,11 @@
 {
-  "commit": "d0d5465d",
+  "commit": "bef80660",
   "date": "2026-12-26",
-  "at": "N9 is in progress: the old tree is an empty crate that is being deleted, and the kernel image loses a crate of its own",
+  "at": "N9 is in progress: the old tree is an empty crate, and its deletion is next",
   "crates": [
     {
       "name": "kernel",
-      "files": 717,
+      "files": 718,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -17,15 +17,9 @@
     },
     {
       "name": "entry",
-      "files": 4,
-      "unsafe": 1,
-      "note": "safe Rust under `#![deny(unsafe_code)]`; its one `unsafe` is the attribute on the symbol it exports to `hal`'s trap assembly"
-    },
-    {
-      "name": "stand",
-      "files": 3,
-      "unsafe": 1,
-      "note": "on its way out: its version strings move into `kernel`, and the one line that the boot entry calls into `entry`"
+      "files": 6,
+      "unsafe": 2,
+      "note": "safe Rust under `#![deny(unsafe_code)]`, and the package that builds the kernel image; its two `unsafe` are the attributes on the two symbols `hal`'s assembly calls, one for traps and one at boot"
     },
     {
       "name": "hal",
@@ -355,7 +349,7 @@
       {
         "slice": "N9.14b",
         "what": "One crate fewer: the kernel image is built by the crate that already holds the trap entry, and its version moves into the kernel",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.16",
