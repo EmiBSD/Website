@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-26T03:47:47-03:00",
+  "repo": "Kernel",
+  "title": "The kernel's definitions for processes, files and time now live in one place, and a C compiler holds them to OpenBSD's headers",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-26T03:06:25-03:00",
   "repo": "Kernel",
   "title": "The kernel image no longer needs a crate of its own: the boot's entry sits beside the traps' and the version lives in the kernel",

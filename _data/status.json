@@ -1,5 +1,5 @@
 {
-  "commit": "bef80660",
+  "commit": "4ac68f3b",
   "date": "2026-12-26",
   "at": "N9 is in progress: the old tree is an empty crate, and its deletion is next",
   "crates": [
@@ -23,13 +23,13 @@
     },
     {
       "name": "hal",
-      "files": 163,
+      "files": 162,
       "unsafe": 312,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
       "name": "lib",
-      "files": 210,
+      "files": 219,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern`, `libz` and `crypto`"
     },
@@ -254,7 +254,7 @@
       {
         "slice": "N9.0.10b",
         "what": "The same for processes, files and time",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.0.11",
