@@ -1,7 +1,7 @@
 {
   "commit": "ec6e9d34",
   "date": "2026-12-25",
-  "at": "N9 is in progress: the machine's setup and the self-tests are in their last checks, and the last of the old runtime is being removed",
+  "at": "N9 is in progress: the machine's setup, the self-tests and the old runtime are in their last checks, and the main start-up is moving to the new kernel",
   "crates": [
     {
       "name": "kernel",
@@ -339,7 +339,7 @@
       {
         "slice": "N9.14",
         "what": "The main start-up; the kernel builds without the old crate",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.15",
