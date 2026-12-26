@@ -258,8 +258,8 @@
       },
       {
         "slice": "N9.0.11",
-        "what": "Older checks that the C compiler's check repeats, removed",
-        "state": "pending"
+        "what": "The last names of the headers that programs see, compared too; older checks that the C compiler's check repeats, removed",
+        "state": "in progress"
       },
       {
         "slice": "N9.1",
