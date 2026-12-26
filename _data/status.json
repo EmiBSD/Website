@@ -1,7 +1,7 @@
 {
-  "commit": "69b99483",
+  "commit": "cfac541c",
   "date": "2026-12-26",
-  "at": "N9's close is running: every test, the comparison with OpenBSD, the benchmarks",
+  "at": "N9's close: the whole test run is being repeated on the last fixes",
   "crates": [
     {
       "name": "kernel",

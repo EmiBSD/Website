@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-26T11:06:13-03:00",
+  "repo": "Kernel",
+  "title": "The last fixes of N9, in how programs with several threads stop and end, are in the kernel, and the whole test run is being repeated on them",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-26T08:05:42-03:00",
   "repo": "Kernel",
   "title": "The first full test run without the old tree passed, 81 of 81 arm64 boot tests, and 2,214 hand-written comparisons that a C compiler now makes were removed",
