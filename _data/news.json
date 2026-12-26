@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-26T16:49:30-03:00",
+  "repo": "Kernel",
+  "title": "Operations that had become slower during N9 were repaired, five more are now timed against OpenBSD, and the final full test run of the milestone starts on that code",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-26T12:53:00-03:00",
   "repo": "Kernel",
   "title": "The full test run passed on the final code of N9: 16,461 host tests, 81 of 81 arm64 boot tests on four CPUs, and the installer from start to finish",

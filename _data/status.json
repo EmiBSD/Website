@@ -1,7 +1,7 @@
 {
-  "commit": "05edaac8",
+  "commit": "fbe82a03",
   "date": "2026-12-26",
-  "at": "N9's close: every test passed; a few operations that got slower are being repaired before the last run",
+  "at": "N9's close: the last code is in, and the final full test run is under way",
   "crates": [
     {
       "name": "kernel",
