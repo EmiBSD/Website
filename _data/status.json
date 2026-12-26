@@ -1,5 +1,5 @@
 {
-  "commit": "0709e3ea",
+  "commit": "69b99483",
   "date": "2026-12-26",
   "at": "N9's close is running: every test, the comparison with OpenBSD, the benchmarks",
   "crates": [
@@ -251,8 +251,8 @@
       },
       {
         "slice": "N9.0.11",
-        "what": "The last names of the headers that programs see, compared too (done); older checks that the C compiler repeats, removed (after the first full test run)",
-        "state": "in progress"
+        "what": "The last names of the headers that programs see, compared too; older checks that the C compiler repeats, removed",
+        "state": "done"
       },
       {
         "slice": "N9.1",

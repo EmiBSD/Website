@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-26T08:05:42-03:00",
+  "repo": "Kernel",
+  "title": "The first full test run without the old tree passed, 81 of 81 arm64 boot tests, and 2,214 hand-written comparisons that a C compiler now makes were removed",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-26T06:58:59-03:00",
   "repo": "Kernel",
   "title": "The constants that OpenBSD's headers show to programs now have one definition in the kernel, and a check refuses a second one",

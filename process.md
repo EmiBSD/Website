@@ -19,7 +19,7 @@ The repositories live in the [EmiBSD organisation]({{ site.repo_org }}) on GitHu
 | Repository | What it holds |
 |---|---|
 | [LandingZone]({{ site.repo_lz }}) | the faithful port of the OpenBSD kernel, one C file to one Rust file |
-| [Kernel]({{ site.repo }}) | the redesign of that port into four crates, subsystem by subsystem |
+| [Kernel]({{ site.repo }}) | the redesign of that port into a few crates with one purpose each, subsystem by subsystem |
 | [Userland]({{ site.repo_userland }}) | the base system above the kernel: every program, library and configuration file placed by what it does, not by where history left it |
 | [DevTools]({{ site.repo_devtools }}) | the toolchains, imported and built once from the forks alone: upstream LLVM for the C and as rustc's backend, and a pinned stable Rust with its `std` for `aarch64-emibsd-emibsd` and `x86_64-emibsd-emibsd`, the project's own targets, for arm64 and amd64 |
 | [OS]({{ site.repo_os }}) | the assembly and the releases: a manifest pins each of the three, the recipes take Kernel's and Userland's releases by tag and sum, make the install ISO and USB image, install them in QEMU and tag `YEAR.MONTH`; the releases so far, `2026.11` to `2026.11.4`, are pre-releases, signed from `2026.11.2` on |
@@ -39,19 +39,21 @@ arm64, with DevTools' toolchains since 2026-11-02, one pair per architecture.
 
 ### Kernel, the redesign
 
-[Kernel]({{ site.repo }}) started from LandingZone's tree on 2026-10-09 and has been rebuilding it since. The target is
-four pieces:
+[Kernel]({{ site.repo }}) started from LandingZone's tree on 2026-10-09 and has been rebuilding it since. On
+arm64 it is these pieces:
 
 | Crate | Path | What it holds | `unsafe` |
 |---|---|---|---|
 | `kernel` | `sys/kernel/` | every decision of the OS | forbidden by the compiler |
-| `abi` | `sys/abi/` | OpenBSD's system-call interface, loaded as the module `abi_openbsd.ko` | forbidden by the compiler |
+| `abi` | `sys/abi/` | OpenBSD's system-call interface | forbidden by the compiler |
+| `entry` | `sys/entry/` | the way in, for a trap and for the boot; it builds the kernel image | two attributes, on the two symbols the assembly calls |
 | `hal` | `sys/hal/` | the hardware and the runtime (locks, pools, user copies) | allowed, each site proved |
-| `bsd` | `sys/` | the LandingZone tree still being replaced | inherited from LandingZone, deleted at the end |
+| `lib` | `sys/lib/` | shared definitions and primitives: OpenBSD's types and constants, cryptography, compression, strings | forbidden by the compiler |
 
-A subsystem leaves `bsd` when it is redesigned into `kernel`, written from the C's behaviour with
-LandingZone's code as the reference. What it still needs from code that has not moved goes through a
-narrow, registered bridge, never a direct call.
+LandingZone's tree was the crate `bsd`. Each subsystem left it when it was redesigned into `kernel`,
+written from the C's behaviour with LandingZone's code as the reference, and on 2026-12-26 the crate,
+empty by then, was deleted. LandingZone's code for amd64 is set aside in `sys/frozen/`, not compiled, until
+milestone N10.
 
 LandingZone keeps porting after the split. Every LandingZone commit is triaged in Kernel: applied, re-implemented in
 the new shape, already covered by the redesign, or not applicable, with the reason recorded.
