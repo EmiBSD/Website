@@ -1,7 +1,7 @@
 {
   "commit": "05edaac8",
   "date": "2026-12-26",
-  "at": "N9's close: the full test run is under way on the final code",
+  "at": "N9's close: the full test run passed on the final code; the comparison with OpenBSD is running",
   "crates": [
     {
       "name": "kernel",
