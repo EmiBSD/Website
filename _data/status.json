@@ -1,11 +1,11 @@
 {
-  "commit": "ec6e9d34",
+  "commit": "01b51380",
   "date": "2026-12-25",
-  "at": "N9 is in progress: the machine's setup, the self-tests and the old runtime are in their last checks, and the main start-up is moving to the new kernel",
+  "at": "N9 is in progress: the self-tests and the old runtime are in their last checks, and the main start-up is moving to the new kernel",
   "crates": [
     {
       "name": "kernel",
-      "files": 706,
+      "files": 708,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,7 +23,7 @@
     },
     {
       "name": "hal",
-      "files": 167,
+      "files": 163,
       "unsafe": 311,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
@@ -36,14 +36,14 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 162,
-      "unsafe": 227,
+      "files": 125,
+      "unsafe": 148,
       "note": "shrinks as subsystems move out; deleted at N9"
     },
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 218,
+      "files": 222,
       "unsafe": 1850,
       "note": "moved out of `bsd`, not compiled; rewritten at N10"
     }
@@ -329,7 +329,7 @@
       {
         "slice": "N9.12",
         "what": "The machine's setup at boot",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.13",

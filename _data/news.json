@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T21:36:17-03:00",
+  "repo": "Kernel",
+  "title": "The new kernel now sets up the arm64 machine at boot by itself; the old tree is down to 125 files and 148 unsafe",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-25T21:16:11-03:00",
   "repo": "Kernel",
   "title": "The kernel's definitions for terminals, disk quotas and memory statistics are now checked against OpenBSD's own headers by a C compiler, like the rest",
