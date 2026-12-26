@@ -1,7 +1,7 @@
 {
-  "commit": "47d69cab",
+  "commit": "0709e3ea",
   "date": "2026-12-26",
-  "at": "the old tree is deleted; N9 has its last checks and its close left",
+  "at": "N9's close is running: every test, the comparison with OpenBSD, the benchmarks",
   "crates": [
     {
       "name": "kernel",
@@ -258,7 +258,7 @@
       },
       {
         "slice": "N9.0.11",
-        "what": "The last names of the headers that programs see, compared too; older checks that the C compiler's check repeats, removed",
+        "what": "The last names of the headers that programs see, compared too (done); older checks that the C compiler repeats, removed (after the first full test run)",
         "state": "in progress"
       },
       {
@@ -354,7 +354,7 @@
       {
         "slice": "N9.16",
         "what": "Close: every test, the comparison with OpenBSD, the benchmarks",
-        "state": "pending"
+        "state": "in progress"
       }
     ]
   }
