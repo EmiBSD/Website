@@ -1,7 +1,7 @@
 {
   "commit": "fbe82a03",
   "date": "2026-12-26",
-  "at": "N9's close: the last code is in, and the final full test run is under way",
+  "at": "N9's close: one boot test of the final run failed, and its cause is being looked for",
   "crates": [
     {
       "name": "kernel",
