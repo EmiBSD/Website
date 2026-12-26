@@ -1,11 +1,11 @@
 {
-  "commit": "c99e25a6",
+  "commit": "42da2521",
   "date": "2026-12-25",
-  "at": "N9 is in progress: the old runtime is in its last checks, and the main start-up is moving to the new kernel",
+  "at": "N9 is in progress: the main start-up is moving to the new kernel, the last step before the old tree is deleted",
   "crates": [
     {
       "name": "kernel",
-      "files": 714,
+      "files": 716,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -24,7 +24,7 @@
     {
       "name": "hal",
       "files": 163,
-      "unsafe": 313,
+      "unsafe": 312,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,15 +36,15 @@
     {
       "name": "bsd",
       "label": "the LandingZone tree",
-      "files": 113,
-      "unsafe": 101,
+      "files": 18,
+      "unsafe": 12,
       "note": "shrinks as subsystems move out; deleted at N9"
     },
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 222,
-      "unsafe": 1850,
+      "files": 261,
+      "unsafe": 1859,
       "note": "moved out of `bsd`, not compiled; rewritten at N10"
     }
   ],
@@ -279,7 +279,7 @@
       {
         "slice": "N9.4",
         "what": "What is left of the old runtime: locks, lists and trees",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.5",
