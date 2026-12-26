@@ -1,11 +1,11 @@
 {
-  "commit": "bc08ec12",
+  "commit": "ec6e9d34",
   "date": "2026-12-25",
   "at": "N9 is in progress: the machine's setup and the self-tests are in their last checks, and the last of the old runtime is being removed",
   "crates": [
     {
       "name": "kernel",
-      "files": 707,
+      "files": 706,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -29,7 +29,7 @@
     },
     {
       "name": "lib",
-      "files": 205,
+      "files": 210,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern`, `libz` and `crypto`"
     },
@@ -249,12 +249,12 @@
       {
         "slice": "N9.0.10a",
         "what": "The ABI's names still defined in the kernel, moved beside the rest: terminals, quotas and memory statistics",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N9.0.10b",
         "what": "The same for processes, files and time",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N9.0.11",

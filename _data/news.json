@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-25T21:16:11-03:00",
+  "repo": "Kernel",
+  "title": "The kernel's definitions for terminals, disk quotas and memory statistics are now checked against OpenBSD's own headers by a C compiler, like the rest",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-25T19:40:41-03:00",
   "repo": "Kernel",
   "title": "The file systems now meet a damaged disk with an error and a read-only mount, and the kernel keeps running",
