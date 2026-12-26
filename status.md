@@ -1,20 +1,19 @@
 ---
 title: Status
-description: Where the EmiBSD redesign stands, subsystem by subsystem - moved into the safe kernel crate, in progress, or still in the ported LandingZone tree.
+description: Where the EmiBSD redesign stands, milestone by milestone, with the unsafe left in each crate.
 ---
 {%- assign s = site.data.status -%}
 {%- assign hal = s.crates | where: "name", "hal" | first -%}
-{%- assign bsd = s.crates | where: "name", "bsd" | first %}
+{%- assign frozen = s.crates | where: "name", "frozen" | first %}
 # Status
 
-**Pre-alpha.** EmiBSD boots in QEMU on arm64 and runs OpenBSD's userland, but most of the
-kernel is still the 1:1 port inherited from LandingZone. amd64 builds are frozen until milestone
-N10. There is no release.
+**Pre-alpha.** EmiBSD boots in QEMU on arm64 and runs OpenBSD's userland. On
+arm64 the kernel no longer links the tree ported from LandingZone: its crate, `bsd`, was deleted on
+2026-12-26. amd64 is frozen until milestone N10. There is no release.
 
-The goal is a kernel with no `unsafe`: today the `kernel` and `abi` crates hold **0**, the
-hardware layer `hal` holds {{ hal.unsafe }} (each with a written proof), and the ported LandingZone tree,
-`bsd`, still holds {{ bsd.unsafe }}, falling as each subsystem moves out. Most of the fall of
-2026-12-24 is not a reduction: amd64's tree was set aside in `frozen` until N10. Figures from the
+The goal is a kernel with no `unsafe`: today the `kernel` and `abi` crates hold **0**, and the
+hardware layer `hal` holds {{ hal.unsafe }} (each with a written proof). Another {{ frozen.unsafe }} are in amd64's tree,
+which was set aside in `frozen`, not reduced, and is not compiled until N10 rewrites it. Figures from the
 [Kernel]({{ site.repo }}) repository at commit `{{ s.commit }}` ({{ s.date }}), {{ s.at }}; the
 [numbers per crate](#the-crates-today) are at the end of the page.
 
@@ -41,8 +40,8 @@ Each line is checked by a scripted QEMU boot, the smoke tests, at every mileston
 
 ## {{ s.next.name }}, the milestone in progress
 
-N9 deletes what is left of the LandingZone tree, on arm64: the last glue, the kernel debugger's
-connections and the boot code move, and the kernel no longer links the old crate. It began with a
+N9 deleted what was left of the LandingZone tree on arm64: the last glue, the kernel debugger's
+connections and the boot code moved, and the kernel no longer links the old crate. It began with a
 hardening, N9.PRE, which made the system sturdier under load and under limits.
 
 N9.0 to N9.16 are the plan of 2026-12-24. The preparation, N9.0.1 to N9.0.3,
@@ -73,6 +72,9 @@ Files and `unsafe` counts printed by `cargo xtask unsafe-report` at `{{ s.commit
 | `{{ c.name }}`{% if c.label %} ({{ c.label }}){% endif %} | {{ c.files }} | {{ c.unsafe }} | {{ c.note }} |
 {%- endfor %}
 {: .numbers}
+
+Programs of their own, not part of the kernel, are left out: the boot loaders (574 `unsafe`) and
+the small test program that some boot tests run in place of OpenBSD's init(8) (11).
 
 The detailed plan, with each milestone's exit criterion, is
 [ROADMAP.md]({{ site.repo }}/blob/main/docs/ROADMAP.md) in the Kernel repository; the day-to-day state

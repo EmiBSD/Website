@@ -34,18 +34,11 @@
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern`, `libz` and `crypto`"
     },
     {
-      "name": "init",
-      "label": "the test program `init/`",
-      "files": 2,
-      "unsafe": 11,
-      "note": "not the kernel: the first program that the test boots run when there is no userland"
-    },
-    {
       "name": "frozen",
       "label": "amd64's tree, set aside",
       "files": 261,
       "unsafe": 1859,
-      "note": "moved out of `bsd`, not compiled; rewritten at N10"
+      "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
   "milestones": [
