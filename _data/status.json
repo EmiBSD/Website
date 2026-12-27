@@ -1,7 +1,7 @@
 {
   "commit": "fba11790",
   "date": "2026-12-26",
-  "at": "N9 is met on arm64; N10, amd64, has started with its preparation",
+  "at": "N9 is met on arm64; N10, amd64, has started with its build tools and boot loader",
   "crates": [
     {
       "name": "kernel",
@@ -144,12 +144,12 @@
       {
         "slice": "N10.1",
         "what": "The kernel's definitions checked against OpenBSD's C headers for amd64 too",
-        "state": "in progress"
+        "state": "pending"
       },
       {
         "slice": "N10.2",
         "what": "The shared code names the machine, not arm64",
-        "state": "in progress"
+        "state": "pending"
       },
       {
         "slice": "N10.3",
