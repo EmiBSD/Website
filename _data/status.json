@@ -157,8 +157,28 @@
         "state": "pending"
       },
       {
-        "slice": "N10.4",
-        "what": "NTFS volumes",
+        "slice": "Boot",
+        "what": "amd64 prints its first line, runs its first program, reaches login: and uses every processor",
+        "state": "pending"
+      },
+      {
+        "slice": "Tests",
+        "what": "The boot tests, the installer and the comparison with OpenBSD, on amd64 too",
+        "state": "pending"
+      },
+      {
+        "slice": "Drivers",
+        "what": "The devices of a PC, the console on its screen, memory above 4 GB, and NTFS volumes",
+        "state": "pending"
+      },
+      {
+        "slice": "Protections",
+        "what": "The processor's protections that OpenBSD turns on",
+        "state": "pending"
+      },
+      {
+        "slice": "Close",
+        "what": "The benchmarks, then the full test run (ci-full) on both machines, and the comparison with OpenBSD",
         "state": "pending"
       }
     ]
