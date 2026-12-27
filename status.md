@@ -9,11 +9,11 @@ description: Where the EmiBSD redesign stands, milestone by milestone, with the 
 
 **Pre-alpha.** EmiBSD boots in QEMU on arm64 and runs OpenBSD's userland. On
 arm64 the kernel no longer links the tree ported from LandingZone: its crate, `bsd`, was deleted on
-2026-12-26. amd64 is frozen until milestone N10. There is no release.
+2026-12-26. amd64 is being brought back at milestone N10, under way. There is no release.
 
 The goal is a kernel with no `unsafe`: today the `kernel` and `abi` crates hold **0**, and the
 hardware layer `hal` holds {{ hal.unsafe }} (each with a written proof). Another {{ frozen.unsafe }} are in amd64's tree,
-which was set aside in `frozen`, not reduced, and is not compiled until N10 rewrites it. Figures from the
+which was set aside in `frozen`, not reduced, and is not compiled: N10 is rewriting it. Figures from the
 [Kernel]({{ site.repo }}) repository at commit `{{ s.commit }}` ({{ s.date }}), {{ s.at }}; the
 [numbers per crate](#the-crates-today) are at the end of the page.
 
@@ -38,14 +38,11 @@ Each line is checked by a scripted QEMU boot, the smoke tests, at every mileston
 | {{ m.name }} {{ m.title }} | {{ m.scope }} | {% if m.date %}<span class="state state-done">done</span> {{ m.date | slice: 0, 10 }}{% elsif m.state %}<span class="state state-wip">{{ m.state }}</span>{% else %}<span class="state state-todo">pending</span>{% endif %} |
 {%- endfor %}
 
-## {{ s.next.name }}, the last milestone met
+## {{ s.next.name }}, under way
 
-N9 deleted what was left of the LandingZone tree on arm64: the last glue, the kernel debugger's
-connections and the boot code moved, and the kernel no longer links the old crate. It began with a
-hardening, N9.PRE, which made the system sturdier under load and under limits, and closed on
-2026-12-26. The slices were not done in the order of their numbers.
-
-N10, amd64, comes next; its plan is being written, before any code.
+N10 brings amd64 up to where arm64 is: the kernel first boots to `login:`, then every test runs on it,
+then come the devices of a PC and the protections of its processor. It began on 2026-12-26 with the
+preparation below; the slices after it are listed as the plan is settled.
 
 | Slice | What moves | State |
 |---|---|---|
@@ -55,7 +52,8 @@ N10, amd64, comes next; its plan is being written, before any code.
 
 N12.1, a performance slice brought forward, made the walks over a process's memory map 36-80 % faster.
 
-N8, the milestone before, closed on 2026-12-24: the crypto framework, softraid's encryption,
+N9, the milestone before, closed on 2026-12-26: it deleted what was left of the LandingZone tree on
+arm64, after a hardening that made the system sturdier under load and under limits. N8 closed on 2026-12-24: the crypto framework, softraid's encryption,
 WireGuard, pf, IPsec, unveil, exec and pledge now run from the safe kernel. N7, every arm64
 driver, closed on 2026-12-20
 ([tag n7-devices](https://github.com/EmiBSD/Kernel/releases/tag/n7-devices)).
