@@ -1,7 +1,7 @@
 {
-  "commit": "fba11790",
-  "date": "2026-12-26",
-  "at": "N9 is met on arm64; N10, amd64, has started with its build tools and boot loader",
+  "commit": "c3ed87ff",
+  "date": "2026-12-27",
+  "at": "N9 is met on arm64; N10, amd64, has its build tools and its boot loader",
   "crates": [
     {
       "name": "kernel",
@@ -29,15 +29,15 @@
     },
     {
       "name": "lib",
-      "files": 219,
+      "files": 220,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern`, `libz` and `crypto`"
     },
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 261,
-      "unsafe": 1859,
+      "files": 260,
+      "unsafe": 1858,
       "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
@@ -139,7 +139,7 @@
       {
         "slice": "N10.0",
         "what": "The build tools and OpenBSD's boot loader work for amd64 again",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.1",

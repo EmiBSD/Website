@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-27T00:34:54-03:00",
+  "repo": "Kernel",
+  "title": "N10.0 done: the boot loader works on amd64 again, and it boots OpenBSD 8.0's own kernel up to the login prompt",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-26T22:38:27-03:00",
   "repo": "Kernel",
   "title": "N9's benchmarks are done: on the booted development kernel no measured operation is 10 % slower than at N8",
