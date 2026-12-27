@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-27T18:49:43-03:00",
+  "repo": "Kernel",
+  "title": "N10.4.3 done: amd64's kernel serves its own exceptions or says what they were, and its debugger answers from boot -d",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-27T16:13:13-03:00",
   "repo": "Kernel",
   "title": "N10.4.2 done: amd64's kernel reads the machine's memory map, uses all of its memory and passes its own memory tests",

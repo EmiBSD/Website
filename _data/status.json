@@ -1,11 +1,11 @@
 {
-  "commit": "5b861a2d",
+  "commit": "a8b9d997",
   "date": "2026-12-27",
-  "at": "N9 is met on arm64; at N10, amd64's kernel starts from our boot loader and uses all the machine's memory, and its traps and debugger come next",
+  "at": "N9 is met on arm64; at N10, amd64's kernel uses all the machine's memory and answers for its own faults, and the root of its device tree comes next",
   "crates": [
     {
       "name": "kernel",
-      "files": 744,
+      "files": 746,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,8 +23,8 @@
     },
     {
       "name": "hal",
-      "files": 182,
-      "unsafe": 344,
+      "files": 187,
+      "unsafe": 362,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 251,
-      "unsafe": 1832,
+      "files": 242,
+      "unsafe": 1807,
       "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
@@ -174,12 +174,12 @@
       {
         "slice": "N10.4.3",
         "what": "The kernel's own traps, and the kernel debugger",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.4.4",
         "what": "The root of the device tree, and the machine's description from its firmware",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.4.5",
