@@ -4,7 +4,7 @@ description: Where the EmiBSD redesign stands, milestone by milestone, with the 
 ---
 {%- assign s = site.data.status -%}
 {%- assign hal = s.crates | where: "name", "hal" | first -%}
-{%- assign frozen = s.crates | where: "name", "frozen" | first %}
+{%- assign frozen = s.frozen %}
 # Status
 
 **Pre-alpha.** EmiBSD boots in QEMU on arm64 and runs OpenBSD's userland. On
@@ -13,7 +13,7 @@ arm64 the kernel no longer links the tree ported from LandingZone: its crate, `b
 
 The goal is a kernel with no `unsafe`: today the `kernel` and `abi` crates hold **0**, and the
 hardware layer `hal` holds {{ hal.unsafe }} (each with a written proof). Another {{ frozen.unsafe }} are in amd64's tree,
-which was set aside in `frozen`, not reduced, and is not compiled: N10 is rewriting it. Figures from the
+which was set aside in the directory `sys/frozen/`, not reduced, and is not compiled: N10 is rewriting it. Figures from the
 [Kernel]({{ site.repo }}) repository at commit `{{ s.commit }}` ({{ s.date }}), {{ s.at }}; the
 [numbers per crate](#the-crates-today) are at the end of the page.
 
@@ -71,7 +71,9 @@ Files and `unsafe` counts printed by `cargo xtask unsafe-report` at `{{ s.commit
 {: .numbers}
 
 Programs of their own, not part of the kernel, are left out: the boot loaders (574 `unsafe`) and
-the small test program that some boot tests run in place of OpenBSD's init(8) (11).
+the small test program that some boot tests run in place of OpenBSD's init(8) (11). `sys/frozen/` is not a
+crate: it is the directory of LandingZone's code for amd64, {{ frozen.files }} files and {{ frozen.unsafe }} `unsafe`, compiled by nothing;
+N10 rewrites it into the crates above and it is gone at the end of N10.6.
 
 The detailed plan, with each milestone's exit criterion, is
 [ROADMAP.md]({{ site.repo }}/blob/main/docs/ROADMAP.md) in the Kernel repository; the day-to-day state
