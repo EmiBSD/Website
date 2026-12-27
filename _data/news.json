@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-26T22:38:27-03:00",
+  "repo": "Kernel",
+  "title": "N9's benchmarks are done: on the booted development kernel no measured operation is 10 % slower than at N8",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-26T19:33:43-03:00",
   "repo": "Kernel",
   "title": "The full test run passed on N9's final code: 16,468 host tests, 81 of 81 arm64 boot tests on four CPUs, and the installer from start to finish",

@@ -38,16 +38,14 @@ Each line is checked by a scripted QEMU boot, the smoke tests, at every mileston
 | {{ m.name }} {{ m.title }} | {{ m.scope }} | {% if m.date %}<span class="state state-done">done</span> {{ m.date | slice: 0, 10 }}{% elsif m.state %}<span class="state state-wip">{{ m.state }}</span>{% else %}<span class="state state-todo">pending</span>{% endif %} |
 {%- endfor %}
 
-## {{ s.next.name }}, the milestone in progress
+## {{ s.next.name }}, the last milestone met
 
 N9 deleted what was left of the LandingZone tree on arm64: the last glue, the kernel debugger's
 connections and the boot code moved, and the kernel no longer links the old crate. It began with a
-hardening, N9.PRE, which made the system sturdier under load and under limits.
+hardening, N9.PRE, which made the system sturdier under load and under limits, and closed on
+2026-12-26. The slices were not done in the order of their numbers.
 
-N9.0 to N9.16 are the plan of 2026-12-24. The preparation, N9.0.1 to N9.0.3,
-deleted nothing and is done; the rest does not go in the order of the numbers, and a slice may
-still be split, renumbered or changed.
-"Planning" means its design is being written, before any code.
+N10, amd64, comes next; its plan is not written yet.
 
 | Slice | What moves | State |
 |---|---|---|
