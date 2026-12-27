@@ -32,12 +32,15 @@
       "files": 219,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern`, `libz` and `crypto`"
+    },
+    {
+      "name": "frozen",
+      "label": "amd64's tree, set aside",
+      "files": 261,
+      "unsafe": 1859,
+      "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
-  "frozen": {
-    "files": 261,
-    "unsafe": 1859
-  },
   "milestones": [
     {
       "name": "N0",
