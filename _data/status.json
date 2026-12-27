@@ -1,7 +1,7 @@
 {
   "commit": "c3ed87ff",
   "date": "2026-12-27",
-  "at": "N9 is met on arm64; N10, amd64, has its build tools and its boot loader",
+  "at": "N9 is met on arm64; N10, amd64, has its boot loader, and its definitions are being checked against OpenBSD's headers",
   "crates": [
     {
       "name": "kernel",
@@ -144,7 +144,7 @@
       {
         "slice": "N10.1",
         "what": "The kernel's definitions checked against OpenBSD's C headers for amd64 too",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.2",
