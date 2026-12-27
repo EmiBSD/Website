@@ -1,7 +1,7 @@
 {
   "commit": "f7601bd1",
   "date": "2026-12-27",
-  "at": "N9 is met on arm64; N10, amd64, has its boot loader and its definitions checked against OpenBSD's headers",
+  "at": "N9 is met on arm64; N10, amd64, has its boot loader and its checked definitions, and the shared code is being freed of arm64's name",
   "crates": [
     {
       "name": "kernel",
@@ -149,7 +149,7 @@
       {
         "slice": "N10.2",
         "what": "The shared code names the machine, not arm64",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.3",
