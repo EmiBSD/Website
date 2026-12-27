@@ -45,7 +45,7 @@ connections and the boot code moved, and the kernel no longer links the old crat
 hardening, N9.PRE, which made the system sturdier under load and under limits, and closed on
 2026-12-26. The slices were not done in the order of their numbers.
 
-N10, amd64, comes next; its plan is not written yet.
+N10, amd64, comes next; its plan is being written, before any code.
 
 | Slice | What moves | State |
 |---|---|---|

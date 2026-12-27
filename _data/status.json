@@ -1,7 +1,7 @@
 {
   "commit": "fba11790",
   "date": "2026-12-26",
-  "at": "N9 is met on arm64; N10, amd64, comes next",
+  "at": "N9 is met on arm64; N10, amd64, is being planned",
   "crates": [
     {
       "name": "kernel",
@@ -118,7 +118,8 @@
     {
       "name": "N10",
       "title": "amd64",
-      "scope": "the frozen amd64 tree brought up to date, and ntfs with it"
+      "scope": "the frozen amd64 tree brought up to date, and ntfs with it",
+      "state": "planning"
     },
     {
       "name": "N11",
