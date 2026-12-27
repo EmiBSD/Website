@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-27T01:14:17-03:00",
+  "repo": "Kernel",
+  "title": "N10.1 done: a C compiler now checks the kernel's definitions against OpenBSD's own headers for amd64 too, and none of the values the two machines share differs",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-27T00:34:54-03:00",
   "repo": "Kernel",
   "title": "N10.0 done: the boot loader works on amd64 again, and it boots OpenBSD 8.0's own kernel up to the login prompt",

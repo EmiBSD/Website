@@ -1,7 +1,7 @@
 {
-  "commit": "c3ed87ff",
+  "commit": "f7601bd1",
   "date": "2026-12-27",
-  "at": "N9 is met on arm64; N10, amd64, has its boot loader, and its definitions are being checked against OpenBSD's headers",
+  "at": "N9 is met on arm64; N10, amd64, has its boot loader and its definitions checked against OpenBSD's headers",
   "crates": [
     {
       "name": "kernel",
@@ -23,13 +23,13 @@
     },
     {
       "name": "hal",
-      "files": 162,
+      "files": 161,
       "unsafe": 312,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
       "name": "lib",
-      "files": 220,
+      "files": 223,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern`, `libz` and `crypto`"
     },
@@ -144,7 +144,7 @@
       {
         "slice": "N10.1",
         "what": "The kernel's definitions checked against OpenBSD's C headers for amd64 too",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.2",
