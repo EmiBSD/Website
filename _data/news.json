@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-27T02:17:21-03:00",
+  "repo": "Kernel",
+  "title": "N10.2 done: the kernel's shared code no longer names arm64, so amd64 can use the same code, and arm64 behaves as before",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-27T01:14:17-03:00",
   "repo": "Kernel",
   "title": "N10.1 done: a C compiler now checks the kernel's definitions against OpenBSD's own headers for amd64 too, and none of the values the two machines share differs",
