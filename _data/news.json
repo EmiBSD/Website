@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-27T16:13:13-03:00",
+  "repo": "Kernel",
+  "title": "N10.4.2 done: amd64's kernel reads the machine's memory map, uses all of its memory and passes its own memory tests",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-27T13:45:07-03:00",
   "repo": "Kernel",
   "title": "N10.4.1 done: amd64's kernel starts from our own boot loader and prints its first lines, on one processor and on two",

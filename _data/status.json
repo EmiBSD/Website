@@ -1,11 +1,11 @@
 {
-  "commit": "b95ad77e",
+  "commit": "5b861a2d",
   "date": "2026-12-27",
-  "at": "N9 is met on arm64; at N10, amd64's kernel starts from our boot loader and prints its first lines, and its memory comes next",
+  "at": "N9 is met on arm64; at N10, amd64's kernel starts from our boot loader and uses all the machine's memory, and its traps and debugger come next",
   "crates": [
     {
       "name": "kernel",
-      "files": 743,
+      "files": 744,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -24,7 +24,7 @@
     {
       "name": "hal",
       "files": 182,
-      "unsafe": 337,
+      "unsafe": 344,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,7 +36,7 @@
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 252,
+      "files": 251,
       "unsafe": 1832,
       "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
@@ -169,12 +169,12 @@
       {
         "slice": "N10.4.2",
         "what": "Memory: the map the boot loader hands over, the page tables and the kernel's allocators",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.4.3",
         "what": "The kernel's own traps, and the kernel debugger",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.4.4",
