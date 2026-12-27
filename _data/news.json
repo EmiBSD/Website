@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-27T13:45:07-03:00",
+  "repo": "Kernel",
+  "title": "N10.4.1 done: amd64's kernel starts from our own boot loader and prints its first lines, on one processor and on two",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-27T11:03:16-03:00",
   "repo": "Kernel",
   "title": "N10.3 done: the kernel reaches a device through memory or through amd64's I/O ports with the same safe types, and arm64 runs as before",

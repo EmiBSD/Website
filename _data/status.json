@@ -1,30 +1,30 @@
 {
-  "commit": "50f2244f",
+  "commit": "b95ad77e",
   "date": "2026-12-27",
-  "at": "N9 is met on arm64; N10, amd64, has its boot loader, its checked definitions and shared code ready for a second machine, and now starts to boot",
+  "at": "N9 is met on arm64; at N10, amd64's kernel starts from our boot loader and prints its first lines, and its memory comes next",
   "crates": [
     {
       "name": "kernel",
-      "files": 722,
+      "files": 743,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
     {
       "name": "abi",
-      "files": 14,
+      "files": 15,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`; 206 of the 331 system-call entries handled natively, the other 125 absent"
     },
     {
       "name": "entry",
-      "files": 6,
+      "files": 9,
       "unsafe": 2,
       "note": "safe Rust under `#![deny(unsafe_code)]`, and the package that builds the kernel image; its two `unsafe` are the attributes on the two symbols `hal`'s assembly calls, one for traps and one at boot"
     },
     {
       "name": "hal",
-      "files": 166,
-      "unsafe": 324,
+      "files": 182,
+      "unsafe": 337,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 259,
-      "unsafe": 1834,
+      "files": 252,
+      "unsafe": 1832,
       "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
@@ -164,12 +164,12 @@
       {
         "slice": "N10.4.1",
         "what": "The first line: the kernel compiles for amd64, starts from our boot loader and writes to the serial port",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.4.2",
         "what": "Memory: the map the boot loader hands over, the page tables and the kernel's allocators",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.4.3",
