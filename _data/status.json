@@ -1,7 +1,7 @@
 {
   "commit": "fba11790",
   "date": "2026-12-26",
-  "at": "N9 is met on arm64; N10, amd64, is being planned",
+  "at": "N9 is met on arm64; N10, amd64, has started with its preparation",
   "crates": [
     {
       "name": "kernel",
@@ -118,8 +118,8 @@
     {
       "name": "N10",
       "title": "amd64",
-      "scope": "the frozen amd64 tree brought up to date, and ntfs with it",
-      "state": "planning"
+      "scope": "amd64 redesigned from the frozen tree: boot, every test, the PC's drivers and the processor's protections",
+      "state": "in progress"
     },
     {
       "name": "N11",
@@ -134,222 +134,32 @@
     }
   ],
   "next": {
-    "name": "N9",
+    "name": "N10",
     "slices": [
       {
-        "slice": "N9.PRE",
-        "what": "The hardening: robustness work found during N8, before the old tree is deleted",
-        "state": "done"
+        "slice": "N10.0",
+        "what": "The build tools and OpenBSD's boot loader work for amd64 again",
+        "state": "in progress"
       },
       {
-        "slice": "N9.PRE.0",
-        "what": "Process creation and program start",
-        "state": "done"
+        "slice": "N10.1",
+        "what": "The kernel's definitions checked against OpenBSD's C headers for amd64 too",
+        "state": "in progress"
       },
       {
-        "slice": "N9.PRE.1",
-        "what": "The limits on a process's memory, and raw disk transfers",
-        "state": "done"
+        "slice": "N10.2",
+        "what": "The shared code names the machine, not arm64",
+        "state": "in progress"
       },
       {
-        "slice": "N9.PRE.2",
-        "what": "File renames",
-        "state": "done"
+        "slice": "N10.3",
+        "what": "The hardware layer's interface, ready for a second machine",
+        "state": "pending"
       },
       {
-        "slice": "N9.PRE.3",
-        "what": "The NFS server, UDF and long memory operations",
-        "state": "done"
-      },
-      {
-        "slice": "N9.PRE.4",
-        "what": "Copies between a file and memory",
-        "state": "done"
-      },
-      {
-        "slice": "N9.PRE.5",
-        "what": "Per-user limits",
-        "state": "done"
-      },
-      {
-        "slice": "N9.PRE.6",
-        "what": "The page daemon",
-        "state": "done"
-      },
-      {
-        "slice": "N9.PRE.7",
-        "what": "The last fixes, and one check of the whole hardening",
-        "state": "done"
-      },
-      {
-        "slice": "N9.PRE.8",
-        "what": "Four fixes left over from the hardening, made beside the other work",
-        "state": "done"
-      },
-      {
-        "slice": "N9.0",
-        "what": "The ABI's headers, generated from one set of definitions",
-        "state": "done"
-      },
-      {
-        "slice": "N9.0.1",
-        "what": "Preparation: the ABI's names that only the old crate defines",
-        "state": "done"
-      },
-      {
-        "slice": "N9.0.2",
-        "what": "Preparation: benchmarks of the old memory, clock and copy code, to compare with later",
-        "state": "done"
-      },
-      {
-        "slice": "N9.0.3",
-        "what": "Preparation: the old crate's tests with no equivalent in the new kernel",
-        "state": "done"
-      },
-      {
-        "slice": "N9.0.4",
-        "what": "The amd64 tree set aside until its own milestone, N10",
-        "state": "done"
-      },
-      {
-        "slice": "N9.0.5",
-        "what": "The old tree's code that nothing uses any more",
-        "state": "done"
-      },
-      {
-        "slice": "N9.0.6",
-        "what": "A C compiler checks that the kernel's definitions and the headers agree",
-        "state": "done"
-      },
-      {
-        "slice": "N9.0.7a",
-        "what": "The same check over the 63 modules of definitions outside the network",
-        "state": "done"
-      },
-      {
-        "slice": "N9.0.7b",
-        "what": "The same check over the network's 45 modules",
-        "state": "done"
-      },
-      {
-        "slice": "N9.0.8",
-        "what": "The ABI's records that only the old tree defines",
-        "state": "done"
-      },
-      {
-        "slice": "N9.0.9",
-        "what": "The headers, shipped with the kernel",
-        "state": "done"
-      },
-      {
-        "slice": "N9.0.10a",
-        "what": "The ABI's names still defined in the kernel, moved beside the rest: terminals, quotas and memory statistics",
-        "state": "done"
-      },
-      {
-        "slice": "N9.0.10b",
-        "what": "The same for processes, files and time",
-        "state": "done"
-      },
-      {
-        "slice": "N9.0.11",
-        "what": "The last names of the headers that programs see, compared too; older checks that the C compiler repeats, removed",
-        "state": "done"
-      },
-      {
-        "slice": "N9.1",
-        "what": "The device tables: which drivers exist and which devices they serve",
-        "state": "done"
-      },
-      {
-        "slice": "N9.2",
-        "what": "The kernel's memory pools",
-        "state": "done"
-      },
-      {
-        "slice": "N9.3",
-        "what": "The general memory allocator",
-        "state": "done"
-      },
-      {
-        "slice": "N9.4",
-        "what": "What is left of the old runtime: locks, lists and trees",
-        "state": "done"
-      },
-      {
-        "slice": "N9.5",
-        "what": "The clock's work and each processor's data",
-        "state": "done"
-      },
-      {
-        "slice": "N9.6",
-        "what": "The remaining sysctl values",
-        "state": "done"
-      },
-      {
-        "slice": "N9.7",
-        "what": "The last glue of open files",
-        "state": "done"
-      },
-      {
-        "slice": "N9.8a",
-        "what": "Preparation: each thread owns its address space's slot",
-        "state": "done"
-      },
-      {
-        "slice": "N9.8",
-        "what": "The last glue of processes",
-        "state": "done"
-      },
-      {
-        "slice": "N9.9",
-        "what": "System calls reach the new kernel directly",
-        "state": "done"
-      },
-      {
-        "slice": "N9.10",
-        "what": "The kernel's entry at boot",
-        "state": "done"
-      },
-      {
-        "slice": "N9.11a",
-        "what": "Console messages and panics",
-        "state": "done"
-      },
-      {
-        "slice": "N9.11b",
-        "what": "The kernel debugger",
-        "state": "done"
-      },
-      {
-        "slice": "N9.12",
-        "what": "The machine's setup at boot",
-        "state": "done"
-      },
-      {
-        "slice": "N9.13",
-        "what": "The self-tests",
-        "state": "done"
-      },
-      {
-        "slice": "N9.14",
-        "what": "The main start-up; the kernel builds without the old crate",
-        "state": "done"
-      },
-      {
-        "slice": "N9.15",
-        "what": "The old crate is deleted",
-        "state": "done"
-      },
-      {
-        "slice": "N9.14b",
-        "what": "One crate fewer: the kernel image is built by the crate that already holds the trap entry, and its version moves into the kernel",
-        "state": "done"
-      },
-      {
-        "slice": "N9.16",
-        "what": "Close: every test, the comparison with OpenBSD, the benchmarks",
-        "state": "done"
+        "slice": "N10.4",
+        "what": "NTFS volumes",
+        "state": "pending"
       }
     ]
   }
