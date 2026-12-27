@@ -158,8 +158,83 @@
       },
       {
         "slice": "N10.4",
-        "what": "Boot: amd64 prints its first line, runs its first program, reaches login: and uses every processor",
+        "what": "Boot, in fifteen steps: from amd64's first line to login: on every processor",
         "state": "in progress"
+      },
+      {
+        "slice": "N10.4.1",
+        "what": "The first line: the kernel compiles for amd64, starts from our boot loader and writes to the serial port",
+        "state": "in progress"
+      },
+      {
+        "slice": "N10.4.2",
+        "what": "Memory: the map the boot loader hands over, the page tables and the kernel's allocators",
+        "state": "pending"
+      },
+      {
+        "slice": "N10.4.3",
+        "what": "The kernel's own traps, and the kernel debugger",
+        "state": "pending"
+      },
+      {
+        "slice": "N10.4.4",
+        "what": "The root of the device tree, and the machine's description from its firmware",
+        "state": "pending"
+      },
+      {
+        "slice": "N10.4.5",
+        "what": "ACPI and the first processor",
+        "state": "pending"
+      },
+      {
+        "slice": "N10.4.6",
+        "what": "Kernel threads",
+        "state": "pending"
+      },
+      {
+        "slice": "N10.4.7",
+        "what": "Interrupts and the clock's tick",
+        "state": "pending"
+      },
+      {
+        "slice": "N10.4.8",
+        "what": "Timers and the date",
+        "state": "pending"
+      },
+      {
+        "slice": "N10.4.9",
+        "what": "PCI and the virtio devices",
+        "state": "pending"
+      },
+      {
+        "slice": "N10.4.10",
+        "what": "Memory shared with devices (DMA), and the first disk",
+        "state": "pending"
+      },
+      {
+        "slice": "N10.4.11",
+        "what": "The first program, through the one door between programs and the kernel",
+        "state": "pending"
+      },
+      {
+        "slice": "N10.4.12",
+        "what": "Signals and a program's registers",
+        "state": "pending"
+      },
+      {
+        "slice": "N10.4.13",
+        "what": "The serial port's full driver, as the console",
+        "state": "pending"
+      },
+      {
+        "slice": "N10.4.14",
+        "what": "OpenBSD's userland to login:, on one processor",
+        "state": "pending"
+      },
+      {
+        "slice": "N10.4.15",
+        "what": "Every processor",
+        "state": "pending"
       },
       {
         "slice": "N10.5",

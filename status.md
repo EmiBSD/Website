@@ -42,8 +42,8 @@ Each line is checked by a scripted QEMU boot, the smoke tests, at every mileston
 
 N10 brings amd64 up to where arm64 is: the kernel first boots to `login:`, then every test runs on it,
 then come the devices of a PC and the protections of its processor. It began on 2026-12-26 with the
-preparation, N10.0 to N10.3. The larger slices after it will be split into numbered steps (N10.4.1, N10.4.2...)
-when their turn comes.
+preparation, N10.0 to N10.3. The boot, N10.4, goes in fifteen numbered steps, each one taking amd64 further than
+the one before; N10.5 to N10.7 will be split the same way when their turn comes.
 
 | Slice | What moves | State |
 |---|---|---|
