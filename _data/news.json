@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-27T11:03:16-03:00",
+  "repo": "Kernel",
+  "title": "N10.3 done: the kernel reaches a device through memory or through amd64's I/O ports with the same safe types, and arm64 runs as before",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-27T03:35:23-03:00",
   "repo": "Kernel",
   "title": "N10.3, first half: the kernel's shared memory, PCI and scheduler code no longer holds arm64-only conditions, and arm64 runs the same code as before",

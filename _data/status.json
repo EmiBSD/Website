@@ -1,11 +1,11 @@
 {
-  "commit": "b3916f54",
+  "commit": "50f2244f",
   "date": "2026-12-27",
-  "at": "N9 is met on arm64; N10, amd64, has its boot loader and its checked definitions, and the shared code is nearly ready for a second machine",
+  "at": "N9 is met on arm64; N10, amd64, has its boot loader, its checked definitions and shared code ready for a second machine, and now starts to boot",
   "crates": [
     {
       "name": "kernel",
-      "files": 721,
+      "files": 722,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,8 +23,8 @@
     },
     {
       "name": "hal",
-      "files": 161,
-      "unsafe": 312,
+      "files": 166,
+      "unsafe": 324,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 260,
-      "unsafe": 1858,
+      "files": 259,
+      "unsafe": 1834,
       "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
@@ -154,12 +154,12 @@
       {
         "slice": "N10.3",
         "what": "The hardware layer's interface, ready for a second machine",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.4",
         "what": "Boot: amd64 prints its first line, runs its first program, reaches login: and uses every processor",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.5",
