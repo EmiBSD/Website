@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-27T03:35:23-03:00",
+  "repo": "Kernel",
+  "title": "N10.3, first half: the kernel's shared memory, PCI and scheduler code no longer holds arm64-only conditions, and arm64 runs the same code as before",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-27T02:17:21-03:00",
   "repo": "Kernel",
   "title": "N10.2 done: the kernel's shared code no longer names arm64, so amd64 can use the same code, and arm64 behaves as before",

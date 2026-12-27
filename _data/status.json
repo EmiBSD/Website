@@ -1,11 +1,11 @@
 {
-  "commit": "5d758e56",
+  "commit": "b3916f54",
   "date": "2026-12-27",
-  "at": "N9 is met on arm64; N10, amd64, has its boot loader and its checked definitions, and the shared code is ready for a second machine's name",
+  "at": "N9 is met on arm64; N10, amd64, has its boot loader and its checked definitions, and the shared code is nearly ready for a second machine",
   "crates": [
     {
       "name": "kernel",
-      "files": 718,
+      "files": 721,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
