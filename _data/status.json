@@ -189,7 +189,7 @@
       {
         "slice": "N10.4.6",
         "what": "Kernel threads",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.4.7",
