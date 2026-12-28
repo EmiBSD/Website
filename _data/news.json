@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-28T13:51:12-03:00",
+  "repo": "Kernel",
+  "title": "N10.4.9 done: amd64's kernel finds its PCI devices and takes their interrupts",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-28T11:54:31-03:00",
   "repo": "Kernel",
   "title": "N10.4.7 done: amd64's kernel takes its interrupts, the clock's among them",

@@ -1,11 +1,11 @@
 {
-  "commit": "95d83274",
+  "commit": "4ebfdd0d",
   "date": "2026-12-28",
-  "at": "N9 is met on arm64; at N10, amd64's kernel takes its interrupts, and PCI, the first disk, the first program and the serial console are under way",
+  "at": "N9 is met on arm64; at N10, amd64's kernel attaches its PCI devices, and the first disk, the first program and the serial console are under way",
   "crates": [
     {
       "name": "kernel",
-      "files": 772,
+      "files": 775,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,7 +23,7 @@
     },
     {
       "name": "hal",
-      "files": 192,
+      "files": 191,
       "unsafe": 386,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
@@ -36,8 +36,8 @@
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 220,
-      "unsafe": 1683,
+      "files": 215,
+      "unsafe": 1631,
       "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
@@ -204,7 +204,7 @@
       {
         "slice": "N10.4.9",
         "what": "PCI and the virtio devices",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.4.10",
