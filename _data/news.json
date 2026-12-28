@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-28T18:20:45-03:00",
+  "repo": "Kernel",
+  "title": "N10.4.10 done: amd64's kernel shares memory with its devices and boots from its first disk",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-28T14:38:58-03:00",
   "repo": "Kernel",
   "title": "N10.4.11 done: amd64's kernel runs its first program",
