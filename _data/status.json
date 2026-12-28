@@ -199,12 +199,12 @@
       {
         "slice": "N10.4.8",
         "what": "Timers and the date",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.4.9",
         "what": "PCI and the virtio devices",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.4.10",
