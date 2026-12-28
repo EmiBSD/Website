@@ -1,11 +1,11 @@
 {
-  "commit": "a8b9d997",
+  "commit": "fd00e392",
   "date": "2026-12-27",
-  "at": "N9 is met on arm64; at N10, amd64's kernel uses all the machine's memory and answers for its own faults, and the root of its device tree comes next",
+  "at": "N9 is met on arm64; at N10, amd64's kernel reads what machine it runs on, and ACPI and its first processor come next",
   "crates": [
     {
       "name": "kernel",
-      "files": 746,
+      "files": 749,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -29,15 +29,15 @@
     },
     {
       "name": "lib",
-      "files": 223,
+      "files": 224,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern`, `libz` and `crypto`"
     },
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 242,
-      "unsafe": 1807,
+      "files": 240,
+      "unsafe": 1805,
       "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
@@ -179,12 +179,12 @@
       {
         "slice": "N10.4.4",
         "what": "The root of the device tree, and the machine's description from its firmware",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.4.5",
         "what": "ACPI and the first processor",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.4.6",
