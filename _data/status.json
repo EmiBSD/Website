@@ -229,7 +229,7 @@
       {
         "slice": "N10.4.14",
         "what": "OpenBSD's userland to login:, on one processor",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.4.15",
