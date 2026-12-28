@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-28T02:44:59-03:00",
+  "repo": "Kernel",
+  "title": "N10.4.5 done: amd64's kernel reads the ACPI tables, finds its first processor and measures its clock",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-27T22:02:54-03:00",
   "repo": "Kernel",
   "title": "N10.4.4 done: amd64's kernel starts its device tree and reads from the firmware what machine it is, line for line as OpenBSD",

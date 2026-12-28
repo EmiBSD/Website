@@ -1,11 +1,11 @@
 {
-  "commit": "fd00e392",
-  "date": "2026-12-27",
-  "at": "N9 is met on arm64; at N10, amd64's kernel reads what machine it runs on, and ACPI and its first processor come next",
+  "commit": "297fddda",
+  "date": "2026-12-28",
+  "at": "N9 is met on arm64; at N10, amd64's kernel finds and identifies its first processor, and threads, interrupts, clocks and PCI are under way",
   "crates": [
     {
       "name": "kernel",
-      "files": 749,
+      "files": 758,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,8 +23,8 @@
     },
     {
       "name": "hal",
-      "files": 187,
-      "unsafe": 362,
+      "files": 189,
+      "unsafe": 367,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 240,
-      "unsafe": 1805,
+      "files": 236,
+      "unsafe": 1791,
       "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
@@ -184,7 +184,7 @@
       {
         "slice": "N10.4.5",
         "what": "ACPI and the first processor",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.4.6",
