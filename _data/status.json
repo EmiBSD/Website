@@ -1,11 +1,11 @@
 {
-  "commit": "4ebfdd0d",
+  "commit": "a8b441ca",
   "date": "2026-12-28",
-  "at": "N9 is met on arm64; at N10, amd64's kernel attaches its PCI devices, and the first disk, the first program, its signals and the serial console are under way",
+  "at": "N9 is met on arm64; at N10, amd64's kernel runs its first program, and the first disk, signals and the serial console are under way",
   "crates": [
     {
       "name": "kernel",
-      "files": 775,
+      "files": 776,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,8 +23,8 @@
     },
     {
       "name": "hal",
-      "files": 191,
-      "unsafe": 386,
+      "files": 193,
+      "unsafe": 392,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 215,
-      "unsafe": 1631,
+      "files": 212,
+      "unsafe": 1610,
       "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
@@ -214,7 +214,7 @@
       {
         "slice": "N10.4.11",
         "what": "The first program, through the one door between programs and the kernel",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.4.12",

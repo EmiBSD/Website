@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-28T14:38:58-03:00",
+  "repo": "Kernel",
+  "title": "N10.4.11 done: amd64's kernel runs its first program",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-28T13:51:12-03:00",
   "repo": "Kernel",
   "title": "N10.4.9 done: amd64's kernel finds its PCI devices and takes their interrupts",
