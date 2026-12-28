@@ -1,7 +1,7 @@
 {
   "commit": "4ebfdd0d",
   "date": "2026-12-28",
-  "at": "N9 is met on arm64; at N10, amd64's kernel attaches its PCI devices, and the first disk, the first program and the serial console are under way",
+  "at": "N9 is met on arm64; at N10, amd64's kernel attaches its PCI devices, and the first disk, the first program, its signals and the serial console are under way",
   "crates": [
     {
       "name": "kernel",
@@ -219,7 +219,7 @@
       {
         "slice": "N10.4.12",
         "what": "Signals and a program's registers",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.4.13",
