@@ -209,7 +209,7 @@
       {
         "slice": "N10.4.10",
         "what": "Memory shared with devices (DMA), and the first disk",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.4.11",
