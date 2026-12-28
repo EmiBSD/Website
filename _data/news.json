@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-28T11:54:31-03:00",
+  "repo": "Kernel",
+  "title": "N10.4.7 done: amd64's kernel takes its interrupts, the clock's among them",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-28T07:31:32-03:00",
   "repo": "Kernel",
   "title": "N10.4.8 done: amd64's kernel tells the time and the date, by the best clock it finds",

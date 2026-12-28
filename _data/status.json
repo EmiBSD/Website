@@ -1,11 +1,11 @@
 {
-  "commit": "632e6110",
+  "commit": "95d83274",
   "date": "2026-12-28",
-  "at": "N9 is met on arm64; at N10, amd64's kernel tells the time, and interrupts, PCI and the first program are under way",
+  "at": "N9 is met on arm64; at N10, amd64's kernel takes its interrupts, and PCI, the first disk, the first program and the serial console are under way",
   "crates": [
     {
       "name": "kernel",
-      "files": 768,
+      "files": 772,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,8 +23,8 @@
     },
     {
       "name": "hal",
-      "files": 191,
-      "unsafe": 384,
+      "files": 192,
+      "unsafe": 386,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 229,
-      "unsafe": 1758,
+      "files": 220,
+      "unsafe": 1683,
       "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
@@ -194,7 +194,7 @@
       {
         "slice": "N10.4.7",
         "what": "Interrupts and the clock's tick",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.4.8",
@@ -224,7 +224,7 @@
       {
         "slice": "N10.4.13",
         "what": "The serial port's full driver, as the console",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.4.14",
