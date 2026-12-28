@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-28T07:31:32-03:00",
+  "repo": "Kernel",
+  "title": "N10.4.8 done: amd64's kernel tells the time and the date, by the best clock it finds",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-28T04:12:05-03:00",
   "repo": "Kernel",
   "title": "N10.4.6 done: amd64's kernel runs its own threads, each with its own registers",
