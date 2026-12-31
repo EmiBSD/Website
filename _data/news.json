@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-31T06:33:23-03:00",
+  "repo": "Kernel",
+  "title": "N10.4.15 done: amd64's kernel puts every processor to work",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-31T03:52:22-03:00",
   "repo": "Kernel",
   "title": "N10.4.12 done: amd64's kernel delivers signals to its programs",

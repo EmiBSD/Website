@@ -1,11 +1,11 @@
 {
-  "commit": "73a8bec0",
+  "commit": "897daf54",
   "date": "2026-12-31",
-  "at": "N9 is met on arm64; at N10, amd64's kernel runs programs to their end, with their signals, and the login and every processor are under way",
+  "at": "N9 is met on arm64; at N10, amd64's kernel runs programs on every processor, and the login is in its last tests",
   "crates": [
     {
       "name": "kernel",
-      "files": 788,
+      "files": 790,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -23,8 +23,8 @@
     },
     {
       "name": "hal",
-      "files": 193,
-      "unsafe": 393,
+      "files": 195,
+      "unsafe": 396,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 199,
-      "unsafe": 1537,
+      "files": 189,
+      "unsafe": 1431,
       "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
@@ -234,7 +234,7 @@
       {
         "slice": "N10.4.15",
         "what": "Every processor",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.5",
