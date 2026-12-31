@@ -1,7 +1,7 @@
 {
   "commit": "eb718470",
   "date": "2026-12-31",
-  "at": "N9 is met on arm64; at N10, amd64's kernel finds its root on its first disk, and signals, the serial console and the login are under way",
+  "at": "N9 is met on arm64; at N10, amd64's kernel boots from its disk and gives programs its serial port, and signals, the login and every processor are under way",
   "crates": [
     {
       "name": "kernel",
