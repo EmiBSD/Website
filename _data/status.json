@@ -239,12 +239,12 @@
       {
         "slice": "N10.5",
         "what": "Tests, in eight steps: everything arm64 is tested with, on amd64 too",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.5.1",
         "what": "The boot, shell, login, clock and multiprocessor tests",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.5.2",
