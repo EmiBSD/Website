@@ -1,7 +1,7 @@
 {
-  "commit": "218a59eb",
+  "commit": "f4777bf0",
   "date": "2026-12-31",
-  "at": "N9 is met on arm64; at N10, amd64 runs OpenBSD's userland to `login:` and passes the first of arm64's tests",
+  "at": "N9 is met on arm64; at N10, amd64 runs OpenBSD's userland to `login:` and passes the boot, disk and file system tests",
   "crates": [
     {
       "name": "kernel",
@@ -254,7 +254,7 @@
       {
         "slice": "N10.5.2",
         "what": "Disks, file systems and encrypted volumes",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.5.3",
