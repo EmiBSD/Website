@@ -158,7 +158,7 @@
       },
       {
         "slice": "N10.4",
-        "what": "Boot, in fifteen steps: from amd64's first line to login: on every processor",
+        "what": "Boot, in sixteen steps: from amd64's first line to login: on every processor",
         "state": "in progress"
       },
       {
@@ -235,6 +235,11 @@
         "slice": "N10.4.15",
         "what": "Every processor",
         "state": "done"
+      },
+      {
+        "slice": "N10.4.16",
+        "what": "Every kernel stack fits in its pages, with a guard page under it",
+        "state": "in progress"
       },
       {
         "slice": "N10.5",
