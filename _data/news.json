@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-31T02:17:03-03:00",
+  "repo": "Kernel",
+  "title": "N10.4.13 done: amd64's kernel gives programs its serial port",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-28T18:20:45-03:00",
   "repo": "Kernel",
   "title": "N10.4.10 done: amd64's kernel shares memory with its devices and boots from its first disk",

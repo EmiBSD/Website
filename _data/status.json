@@ -1,11 +1,11 @@
 {
-  "commit": "19666984",
-  "date": "2026-12-28",
+  "commit": "eb718470",
+  "date": "2026-12-31",
   "at": "N9 is met on arm64; at N10, amd64's kernel finds its root on its first disk, and signals, the serial console and the login are under way",
   "crates": [
     {
       "name": "kernel",
-      "files": 781,
+      "files": 788,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,8 +36,8 @@
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 208,
-      "unsafe": 1575,
+      "files": 201,
+      "unsafe": 1538,
       "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
@@ -224,7 +224,7 @@
       {
         "slice": "N10.4.13",
         "what": "The serial port's full driver, as the console",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.4.14",
