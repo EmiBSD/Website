@@ -1,7 +1,7 @@
 {
   "commit": "897daf54",
   "date": "2026-12-31",
-  "at": "N9 is met on arm64; at N10, amd64's kernel runs programs on every processor, and the login is in its last tests",
+  "at": "N9 is met on arm64; at N10, amd64's kernel runs programs on every processor, and the login is being finished",
   "crates": [
     {
       "name": "kernel",
@@ -284,12 +284,12 @@
       {
         "slice": "N10.6",
         "what": "Drivers, in nineteen steps: the devices of a PC; at its end the frozen tree is gone",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.6.1",
         "what": "PS/2 keyboard and mouse, and the PC speaker",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.6.2",
