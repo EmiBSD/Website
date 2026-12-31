@@ -1,7 +1,7 @@
 {
-  "commit": "eb718470",
+  "commit": "73a8bec0",
   "date": "2026-12-31",
-  "at": "N9 is met on arm64; at N10, amd64's kernel boots from its disk and gives programs its serial port, and signals, the login and every processor are under way",
+  "at": "N9 is met on arm64; at N10, amd64's kernel runs programs to their end, with their signals, and the login and every processor are under way",
   "crates": [
     {
       "name": "kernel",
@@ -24,7 +24,7 @@
     {
       "name": "hal",
       "files": 193,
-      "unsafe": 392,
+      "unsafe": 393,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -36,8 +36,8 @@
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 201,
-      "unsafe": 1538,
+      "files": 199,
+      "unsafe": 1537,
       "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
@@ -219,7 +219,7 @@
       {
         "slice": "N10.4.12",
         "what": "Signals and a program's registers",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.4.13",
