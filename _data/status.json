@@ -249,7 +249,7 @@
       {
         "slice": "N10.5.2",
         "what": "Disks, file systems and encrypted volumes",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.5.3",
