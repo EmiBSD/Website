@@ -1,5 +1,5 @@
 {
-  "commit": "c9ec9169",
+  "commit": "f63a934b",
   "date": "2026-12-31",
   "at": "N9 is met on arm64; at N10, amd64 runs OpenBSD's userland to `login:`, and its tests are being brought over",
   "crates": [

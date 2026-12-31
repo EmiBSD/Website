@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-31T14:15:45-03:00",
+  "repo": "Kernel",
+  "title": "Disks with an MBR offer all the logical partitions of their extended one",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-31T14:09:01-03:00",
   "repo": "Kernel",
   "title": "N10.4.14 done: amd64 runs OpenBSD's userland to login:",
