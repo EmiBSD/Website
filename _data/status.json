@@ -1,11 +1,11 @@
 {
-  "commit": "897daf54",
+  "commit": "c9ec9169",
   "date": "2026-12-31",
-  "at": "N9 is met on arm64; at N10, amd64's kernel runs programs on every processor, and the login is being finished",
+  "at": "N9 is met on arm64; at N10, amd64 runs OpenBSD's userland to `login:`, and its tests are being brought over",
   "crates": [
     {
       "name": "kernel",
-      "files": 790,
+      "files": 792,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -24,7 +24,7 @@
     {
       "name": "hal",
       "files": 195,
-      "unsafe": 396,
+      "unsafe": 399,
       "note": "the only crate allowed `unsafe`, each site with a written proof"
     },
     {
@@ -229,7 +229,7 @@
       {
         "slice": "N10.4.14",
         "what": "OpenBSD's userland to login:, on one processor",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.4.15",

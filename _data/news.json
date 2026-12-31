@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-31T14:09:01-03:00",
+  "repo": "Kernel",
+  "title": "N10.4.14 done: amd64 runs OpenBSD's userland to login:",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-31T06:33:23-03:00",
   "repo": "Kernel",
   "title": "N10.4.15 done: amd64's kernel puts every processor to work",
