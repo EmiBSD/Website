@@ -1,5 +1,11 @@
 [
  {
+  "date": "2026-12-31T16:30:12-03:00",
+  "repo": "Kernel",
+  "title": "N10.5.1 done: amd64 passes arm64's boot, shell, login, clock and multiprocessor tests",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-31T14:15:45-03:00",
   "repo": "Kernel",
   "title": "Disks with an MBR offer all the logical partitions of their extended one",

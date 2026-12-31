@@ -1,7 +1,7 @@
 {
-  "commit": "f63a934b",
+  "commit": "218a59eb",
   "date": "2026-12-31",
-  "at": "N9 is met on arm64; at N10, amd64 runs OpenBSD's userland to `login:`, and its tests are being brought over",
+  "at": "N9 is met on arm64; at N10, amd64 runs OpenBSD's userland to `login:` and passes the first of arm64's tests",
   "crates": [
     {
       "name": "kernel",
@@ -249,7 +249,7 @@
       {
         "slice": "N10.5.1",
         "what": "The boot, shell, login, clock and multiprocessor tests",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.5.2",
