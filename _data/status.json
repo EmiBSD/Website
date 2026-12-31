@@ -254,7 +254,7 @@
       {
         "slice": "N10.5.3",
         "what": "Network: interfaces, the firewall, IPsec and WireGuard",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.5.4",
