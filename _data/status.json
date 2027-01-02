@@ -1,11 +1,11 @@
 {
-  "commit": "9072b605",
+  "commit": "608a10cc",
   "date": "2027-01-02",
-  "at": "N9 is met on arm64; at N10, amd64 passes the boot, disk, network, USB and sound tests, and keeps a program's registers whole",
+  "at": "N9 is met on arm64; at N10, amd64 passes the boot, disk, network, USB and sound tests, and drives serial and parallel port cards",
   "crates": [
     {
       "name": "kernel",
-      "files": 809,
+      "files": 819,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,8 +36,8 @@
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 172,
-      "unsafe": 1333,
+      "files": 163,
+      "unsafe": 1302,
       "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
@@ -309,7 +309,7 @@
       {
         "slice": "N10.6.4",
         "what": "Serial and parallel port cards",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.6.5",
@@ -324,7 +324,7 @@
       {
         "slice": "N10.6.7",
         "what": "SCSI controllers: siop(4) and VMware's",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.6.8",

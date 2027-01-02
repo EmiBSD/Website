@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-02T11:41:03-03:00",
+  "repo": "Kernel",
+  "title": "N10.6.4 done: cards with serial and parallel ports work on amd64, in safe Rust",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2027-01-02T09:42:15-03:00",
   "repo": "Kernel",
   "title": "The PC's own keyboard opens every time on amd64, also while keys are being typed",
