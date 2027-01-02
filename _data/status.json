@@ -299,7 +299,7 @@
       {
         "slice": "N10.6.2",
         "what": "The console on the firmware's screen",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.6.3",
