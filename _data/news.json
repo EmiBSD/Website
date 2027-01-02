@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01T21:57:37-03:00",
+  "repo": "Kernel",
+  "title": "N10.5.3 done: amd64 passes arm64's network, firewall, IPsec and WireGuard tests",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2026-12-31T17:50:30-03:00",
   "repo": "Kernel",
   "title": "N10.5.2 done: amd64 passes arm64's disk, file system and encrypted volume tests",

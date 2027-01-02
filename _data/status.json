@@ -1,7 +1,7 @@
 {
-  "commit": "f4777bf0",
-  "date": "2026-12-31",
-  "at": "N9 is met on arm64; at N10, amd64 runs OpenBSD's userland to `login:` and passes the boot, disk and file system tests",
+  "commit": "3dca6a04",
+  "date": "2027-01-01",
+  "at": "N9 is met on arm64; at N10, amd64 runs OpenBSD's userland to `login:` and passes the boot, disk and network tests",
   "crates": [
     {
       "name": "kernel",
@@ -259,7 +259,7 @@
       {
         "slice": "N10.5.3",
         "what": "Network: interfaces, the firewall, IPsec and WireGuard",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.5.4",
