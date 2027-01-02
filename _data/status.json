@@ -264,7 +264,7 @@
       {
         "slice": "N10.5.4",
         "what": "USB, sound, and the network and disk cards both machines share",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.5.5",
