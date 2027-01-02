@@ -309,7 +309,7 @@
       {
         "slice": "N10.6.4",
         "what": "Serial and parallel port cards",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.6.5",
