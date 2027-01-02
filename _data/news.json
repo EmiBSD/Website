@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-02T04:57:03-03:00",
+  "repo": "Kernel",
+  "title": "N10.5.5 done: on amd64, a program gets every register back whole after each call, fault, interrupt and signal",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2027-01-02T03:06:37-03:00",
   "repo": "Kernel",
   "title": "N10.6.2 done: amd64's console is on the firmware's screen, with the PC's own keyboard",

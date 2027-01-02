@@ -1,7 +1,7 @@
 {
-  "commit": "1824239e",
+  "commit": "9b775db2",
   "date": "2027-01-02",
-  "at": "N9 is met on arm64; at N10, amd64 passes the boot, disk, network, USB and sound tests, and has its console on the screen",
+  "at": "N9 is met on arm64; at N10, amd64 passes the boot, disk, network, USB and sound tests, and keeps a program's registers whole",
   "crates": [
     {
       "name": "kernel",
@@ -269,7 +269,7 @@
       {
         "slice": "N10.5.5",
         "what": "A program's registers come back whole from every system call, fault, interrupt and signal",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.5.6",
