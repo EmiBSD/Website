@@ -274,7 +274,7 @@
       {
         "slice": "N10.5.6",
         "what": "The installer: from the network, from a USB stick and from a CD",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.5.7",
