@@ -329,7 +329,7 @@
       {
         "slice": "N10.6.8",
         "what": "Network cards: fxp(4) and dc(4)",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.6.9",
@@ -339,7 +339,7 @@
       {
         "slice": "N10.6.10",
         "what": "Sound cards: auich(4) and eap(4), with MIDI",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.6.11",
