@@ -1,7 +1,7 @@
 {
-  "commit": "f7faf5e9",
-  "date": "2027-01-01",
-  "at": "N9 is met on arm64; at N10, amd64 passes the boot, disk and network tests, and the PC's first drivers are in the kernel",
+  "commit": "d6f481b3",
+  "date": "2027-01-02",
+  "at": "N9 is met on arm64; at N10, amd64 passes the boot, disk, network, USB and sound tests, and the PC's first drivers are in the kernel",
   "crates": [
     {
       "name": "kernel",
@@ -264,12 +264,12 @@
       {
         "slice": "N10.5.4",
         "what": "USB, sound, and the network and disk cards both machines share",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.5.5",
         "what": "A program's registers come back whole from every system call, fault, interrupt and signal",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.5.6",
