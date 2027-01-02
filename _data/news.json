@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-01T23:08:44-03:00",
+  "repo": "Kernel",
+  "title": "N10.6.1 done: the PC's keyboard, mouse, touchpad and speaker drivers work on amd64, in safe Rust",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2027-01-01T21:57:37-03:00",
   "repo": "Kernel",
   "title": "N10.5.3 done: amd64 passes arm64's network, firewall, IPsec and WireGuard tests",

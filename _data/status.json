@@ -1,11 +1,11 @@
 {
-  "commit": "3dca6a04",
+  "commit": "f7faf5e9",
   "date": "2027-01-01",
-  "at": "N9 is met on arm64; at N10, amd64 runs OpenBSD's userland to `login:` and passes the boot, disk and network tests",
+  "at": "N9 is met on arm64; at N10, amd64 passes the boot, disk and network tests, and the PC's first drivers are in the kernel",
   "crates": [
     {
       "name": "kernel",
-      "files": 792,
+      "files": 807,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -29,15 +29,15 @@
     },
     {
       "name": "lib",
-      "files": 224,
+      "files": 225,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the leaf crates `sysdefs`, `libkern`, `libz` and `crypto`"
     },
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 189,
-      "unsafe": 1431,
+      "files": 173,
+      "unsafe": 1362,
       "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
@@ -294,7 +294,7 @@
       {
         "slice": "N10.6.1",
         "what": "PS/2 keyboard and mouse, and the PC speaker",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.6.2",
