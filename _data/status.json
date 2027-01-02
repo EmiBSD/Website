@@ -1,5 +1,5 @@
 {
-  "commit": "9b775db2",
+  "commit": "9072b605",
   "date": "2027-01-02",
   "at": "N9 is met on arm64; at N10, amd64 passes the boot, disk, network, USB and sound tests, and keeps a program's registers whole",
   "crates": [
@@ -314,7 +314,7 @@
       {
         "slice": "N10.6.5",
         "what": "IDE disks: the controller's core and wd(4)",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.6.6",

@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-02T09:42:15-03:00",
+  "repo": "Kernel",
+  "title": "The PC's own keyboard opens every time on amd64, also while keys are being typed",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2027-01-02T04:57:03-03:00",
   "repo": "Kernel",
   "title": "N10.5.5 done: on amd64, a program gets every register back whole after each call, fault, interrupt and signal",
