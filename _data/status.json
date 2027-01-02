@@ -1,11 +1,11 @@
 {
-  "commit": "d6f481b3",
+  "commit": "1824239e",
   "date": "2027-01-02",
-  "at": "N9 is met on arm64; at N10, amd64 passes the boot, disk, network, USB and sound tests, and the PC's first drivers are in the kernel",
+  "at": "N9 is met on arm64; at N10, amd64 passes the boot, disk, network, USB and sound tests, and has its console on the screen",
   "crates": [
     {
       "name": "kernel",
-      "files": 807,
+      "files": 809,
       "unsafe": 0,
       "note": "`#![forbid(unsafe_code)]`: the compiler refuses any"
     },
@@ -36,8 +36,8 @@
     {
       "name": "frozen",
       "label": "amd64's tree, set aside",
-      "files": 173,
-      "unsafe": 1362,
+      "files": 172,
+      "unsafe": 1333,
       "note": "LandingZone's code for amd64, not compiled; rewritten at N10"
     }
   ],
@@ -299,12 +299,12 @@
       {
         "slice": "N10.6.2",
         "what": "The console on the firmware's screen",
-        "state": "in progress"
+        "state": "done"
       },
       {
         "slice": "N10.6.3",
         "what": "Memory above 4 GB, also for devices that cannot reach it",
-        "state": "pending"
+        "state": "in progress"
       },
       {
         "slice": "N10.6.4",

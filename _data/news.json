@@ -1,5 +1,11 @@
 [
  {
+  "date": "2027-01-02T03:06:37-03:00",
+  "repo": "Kernel",
+  "title": "N10.6.2 done: amd64's console is on the firmware's screen, with the PC's own keyboard",
+  "url": "https://github.com/EmiBSD/Kernel"
+ },
+ {
   "date": "2027-01-02T00:57:58-03:00",
   "repo": "Kernel",
   "title": "N10.5.4 done: amd64 passes arm64's USB, sound, and shared disk and network card tests",
